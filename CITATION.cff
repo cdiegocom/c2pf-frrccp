@@ -3,7 +3,6 @@ message: If you use this package, please cite it.
 title: "Replication package: From Reliability Requirements to Cloud Capacity Plans"
 type: software
 license: MIT
-version: cibse2027-1
 repository-code: https://github.com/cdiegocom/c2pf-frrccp
 authors:
   - family-names: Pereira

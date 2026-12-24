@@ -2,7 +2,7 @@
 
 Data, protocols, code and results of "From Reliability Requirements to Cloud Capacity Plans: An Empirical and Analytical Study of Architecture-Aware Sizing", by Carlos Diego Cavalcanti Pereira. The version is the one prepared for submission to CIbSE 2027.
 
-Repository: https://github.com/cdiegocom/c2pf-frrccp. The tag `cibse2027-1` marks the version that goes with the submission.
+Repository: https://github.com/cdiegocom/c2pf-frrccp. The paper links to the commit that goes with its submission.
 
 ## Install
 Python 3.13, gcc and git. Linux or macOS.
