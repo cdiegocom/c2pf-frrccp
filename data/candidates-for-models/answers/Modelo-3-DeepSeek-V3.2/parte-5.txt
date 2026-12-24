@@ -1,0 +1,100 @@
+GPT-4 unknown
+Q234 | positive | 3 | instance count increased
+Q508 | positive | 1 | instances per AZ decreased
+Q527 | positive | 2 | scaling parameters changed
+Q197 | negative | 0 | port change
+Q300 | positive | 2 | instance count increased
+Q049 | positive | 1 | instance count decreased
+Q218 | positive | 1 | max replicas decreased
+Q525 | positive | 500m | resource limits changed
+Q399 | negative | 1.21 | version upgrade
+Q187 | positive | 50 | memory decreased
+Q312 | positive | 10 | storage size increased
+Q351 | negative | 4.14 | version upgrade
+Q342 | negative | 4.12.0.10 | version upgrade
+Q035 | positive | 500 | memory limits increased
+Q504 | negative | 14.3 | version upgrade
+Q369 | negative | 13.11 | version change
+Q073 | positive | 1 | server count changed
+Q384 | positive | 4 | node count increased
+Q275 | negative | 0.0.31 | image version change
+Q120 | positive | 6 | instance count increased
+Q171 | negative | 1 | tag change
+Q153 | negative | 13.7 | version upgrade
+Q390 | unclear | 1 | zone count change, unclear
+Q303 | positive | 20.0 | scaling target changed
+Q445 | positive | 20 | storage size increased
+Q222 | positive | 2 | node counts changed
+Q279 | positive | 20 | ASG desired count changed
+Q011 | positive | 2 | storage capacity changed
+Q137 | positive | 1024 | CPU increased
+Q081 | negative | 1200 | dimension change
+Q465 | unclear | 3 | unknown what value controls
+Q332 | positive | 3 | ASG max size increased
+Q006 | negative | 0755 | file mode change
+Q438 | negative | initial_node_count,node_count | lifecycle ignore_changes updated
+Q437 | positive | n | ASG sizes changed to variable
+Q578 | negative | 2 | LAN count per AZ increased
+Q440 | positive | 0 | resource minimum changed
+Q410 | positive | Standard_D2_v2 | VM type changed
+Q375 | negative | -1 | connection limit changed
+Q156 | positive | 100 | storage decreased
+Q490 | negative | 900 | timeout increased
+Q558 | positive | 2 | instance count increased
+Q206 | negative | centos8 | branch changed
+Q128 | positive | 40 | storage increased
+Q096 | negative | 02 | suffix digits changed
+Q229 | negative | 1.16 | version upgrade
+Q501 | positive | 1 | replicas increased
+Q083 | unclear | 1 | worker group count decreased, unclear
+Q456 | negative | 3 | AZ count decreased
+Q088 | positive | 20 | disk size increased
+Q425 | positive | 16384 | ulimit increased
+Q262 | positive | 1 | target capacity increased
+Q344 | positive | 2 | gateway count increased
+Q131 | negative | 30 | timeout increased
+Q353 | negative | 15.00 | version upgrade
+Q289 | positive | 0 | ASG counts changed
+Q439 | positive | 6 | max node count increased
+Q247 | negative | -1 | retention days changed
+Q323 | negative | 34 | count of applications changed
+Q125 | positive | 4 | max ACU decreased
+Q118 | negative | 1.30 | version upgrade
+Q269 | negative | 0.0.45 | image version change
+Q582 | negative | 8080 | port change
+Q039 | positive | 2000m | CPU limit increased
+Q091 | negative | 12 | environment variable changed
+Q177 | positive | 5 | instance count increased
+Q523 | negative | 8080 | port change
+Q517 | unclear | 1 | count decreased, unclear
+Q145 | negative | 80 | port change
+Q516 | unclear | 2 | count increased, unclear
+Q405 | negative | desired_count | lifecycle ignore_changes updated
+Q350 | negative | 4.13 | version change
+Q431 | negative | 2000 | PHP settings changed
+Q132 | negative | 48 | widget position changed
+Q383 | positive | 10 | node count increased
+Q513 | positive | 2 | instances increased
+Q477 | positive | 3 | node group size decreased
+Q588 | negative | 5 | timeout decreased
+Q106 | positive | 512 | memory decreased
+Q180 | unclear | 2 | default changed, unclear
+Q022 | negative | 2012 | version change
+Q329 | negative | 5 | performance multiplier changed
+Q282 | positive | 128000000 | storage limit increased
+Q352 | negative | 15.00 | version upgrade
+Q259 | positive | 25 | target capacity increased
+Q317 | positive | 15 | storage size increased
+Q304 | positive | 50.0 | scaling target changed
+Q280 | positive | 20 | ASG counts increased
+Q047 | negative | 3000 | retry sleep changed
+Q161 | negative | 4.0 | version upgrade
+Q140 | positive | 512 | memory increased
+Q564 | positive | 1 | instance count decreased
+Q498 | negative | 180 | timeout increased
+Q251 | positive | Standard_DS3_v2 | VM type changed
+Q181 | unclear | 1 | default changed, unclear
+Q481 | negative | 3.20 | version upgrade
+Q559 | positive | 20 | storage decreased
+Q292 | positive | 10 | ASG counts increased
+98

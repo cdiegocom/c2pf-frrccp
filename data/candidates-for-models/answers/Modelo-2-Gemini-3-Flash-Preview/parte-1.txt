@@ -1,0 +1,103 @@
+gpt-4o-2024-08-06
+
+Q140 | positive | 512 | replaces memory size of a compute resource
+Q020 | positive | 3 | replaces number of instances
+Q392 | positive | 2 | replaces cluster size of a compute resource
+Q135 | negative | 2 | generation is an application setting or version
+Q204 | negative | azurerm_storage_container.cdp_backup_storage.id | changing scope of role assignment is not size
+Q275 | negative | 0.0.31 | image version is a version setting
+Q510 | positive | 20 | replaces storage volume size
+Q402 | positive | 10 | replaces storage disk size
+Q145 | negative | 80 | port is a networking setting
+Q331 | negative | 0002 | cost center tag is an application setting
+Q033 | negative | amazon | image owner is not a size
+Q576 | positive | 2500 | replaces volume size and IOPS
+Q007 | positive | 100 | replaces volume IOPS performance
+Q358 | negative | 3000 | port range is a networking setting
+Q328 | negative | 5 | performance multiplier is a setting, not size
+Q154 | positive | 2Gi | replaces memory and CPU limits
+Q503 | negative | 1.30 | cluster version is a version setting
+Q469 | positive | 128 | replaces storage volume size
+Q336 | negative | ~>1.10 | provider version is not a size
+Q093 | negative | 5 | debug level is an application setting
+Q277 | negative | 0.0.20 | image version is a version setting
+Q584 | positive | 2 | replaces number of drives and compute units
+Q484 | negative | 3.17 | swarm version is a version setting
+Q284 | positive | 0 | replaces scaling limits and desired count
+Q069 | positive | 1 | replaces scaling limits of servers
+Q014 | positive | 2 | replaces number of nodes
+Q082 | negative | 1.12 | cluster version is a version setting
+Q182 | positive | 500m | replaces processor request of a compute resource
+Q074 | negative | 1.26 | cluster version is a version setting
+Q520 | positive | 20 | replaces capacity limits of node groups
+Q564 | positive | 1 | replaces number of instances
+Q386 | positive | 8 | replaces number of nodes
+Q252 | positive | Standard_D2s_v3 | replaces instance type and scaling limits
+Q187 | positive | 50 | replaces memory size
+Q265 | positive | 8192 | replaces memory size of a compute resource
+Q103 | positive | 3 | replaces cluster size from 0 to 3
+Q315 | positive | 15 | replaces storage volume size
+Q442 | negative | 600 | grace period is a time setting
+Q480 | negative | 3.21 | swarm version is a version setting
+Q126 | positive | 50 | replaces instance count
+Q050 | positive | 50Gi | replaces storage volume size
+Q487 | negative | 3 | count of strings is not compute resource
+Q410 | positive | Standard_D2_v2 | replaces instance type of a node pool
+Q575 | negative | 13.3 | database engine version is a version
+Q471 | negative | 1 | rule order is a setting
+Q189 | negative | 14 | retention days is a time setting
+Q367 | negative | 16.1 | database version is a version setting
+Q247 | negative | -1 | retention days is a time setting
+Q550 | negative | 3.8 | runtime version is a version setting
+Q018 | negative | 200 | spend limit is a budget setting
+Q006 | negative | 0755 | file mode is a permission setting
+Q220 | negative | 0444 | file mode is a permission setting
+Q294 | positive | 3 | replaces task count from 0 to 3
+Q214 | negative | 1 | instance count switched from 0 to 1
+Q329 | negative | 5 | performance multiplier is not a size
+Q494 | negative | 1 | instance count switched from 0 to 1
+Q269 | negative | 0.0.45 | image version is a version setting
+Q430 | negative | 300 | grace period is a time setting
+Q094 | positive | 500,15 | replaces storage volume sizes
+Q346 | positive | 1 | replaces number of gateway instances
+Q539 | negative | StorageV2 | storage account kind is a setting
+Q355 | positive | m6i.large | replaces instance type
+Q426 | negative | 12345678910 | account ID is not a size
+Q281 | negative | 1000000 | file count limit is an application setting
+Q557 | positive | 2 | replaces scaling capacity limits
+Q438 | negative | initial_node_count,node_count | lifecycle ignore_changes is a setting
+Q500 | negative | 0 | instance count switched from 1 to 0
+Q395 | positive | 2 | replaces scaling capacity limits
+Q092 | negative | 10 | max players is an application setting
+Q460 | positive | 2 | replaces worker group and instance count
+Q097 | positive | 3 | replaces volume size and count
+Q586 | negative | 600 | ttl is a time setting
+Q171 | negative | 1 | tag value is not a size
+Q390 | negative | 1 | availability zone count is a location setting
+Q227 | negative | 80 | port is a networking setting
+Q547 | negative | 0 | instance count switched from 1 to 0
+Q588 | negative | 5 | timeout is a time setting
+Q232 | negative | 384 | key bit size is not compute resource
+Q041 | positive | 4000 | replaces memory limit of compute resource
+Q353 | negative | 15.00 | database engine version is a version
+Q226 | negative | 1.1 | config version is a version setting
+Q063 | positive | 3 | replaces number of master nodes
+Q555 | positive | 2 | replaces IOPS, volume size and instance count
+Q556 | negative | 3 | availability zone count is a location setting
+Q038 | positive | 250 | replaces memory requests and limits
+Q141 | positive | 20 | replaces allocated database storage
+Q280 | positive | 20 | replaces scaling limits from 0 to 20
+Q356 | negative | 5 | burst limit is a throttle setting
+Q201 | negative | 563873274798 | account ID is not a size
+Q421 | negative | 2 | availability zone count is a location setting
+Q108 | positive | 4 | replaces scaling capacity limits
+Q455 | negative | 4 | availability zone count is a location setting
+Q485 | negative | 0.04 | spot price bid is a price setting
+Q518 | positive | 1 | replaces instance count
+Q028 | positive | 5 | replaces database scale
+Q091 | negative | 12 | hatching time is an application setting
+Q256 | negative | 4000 | port is a networking setting
+Q109 | positive | 3 | replaces desired instance count
+Q262 | negative | 1 | target capacity switched from 0 to 1
+
+99 commits.

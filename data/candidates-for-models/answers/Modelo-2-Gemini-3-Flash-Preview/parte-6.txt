@@ -1,0 +1,102 @@
+gpt-4o-2024-08-06
+
+Q511 | positive | 1 | replaces instance count and storage size
+Q562 | positive | 1 | replaces number of instances
+Q282 | positive | 128000000 | replaces storage scaling limit
+Q462 | positive | 10 | replaces instance scaling limit
+Q258 | positive | 1 | replaces number of instances
+Q089 | positive | 44 | replaces storage size
+Q283 | positive | 0 | replaces instance scaling limits
+Q361 | unclear | 20% | block and attribute do not tell
+Q157 | positive | 5 | replaces number of compute agents
+Q174 | negative | 1 | security setting change
+Q176 | positive | 5 | replaces node scaling limit
+Q429 | negative | 1000 | application process manager settings
+Q004 | positive | 1 | replaces number of nodes
+Q023 | positive | 1 | replaces instance scaling limits
+Q278 | negative | 0.0.19 | version change
+Q169 | positive | 10 | replaces storage size
+Q382 | positive | 2 | replaces number of nodes
+Q589 | positive | 32 | replaces storage size
+Q571 | positive | 50 | replaces storage scaling limits
+Q120 | positive | 6 | replaces number of instances
+Q512 | positive | 100 | replaces storage size
+Q506 | positive | 4096 | replaces processor allocation
+Q058 | positive | 2 | replaces number of nodes
+Q368 | negative | 14.9 | version change
+Q314 | positive | 17 | replaces storage size
+Q118 | negative | 1.30 | version change
+Q011 | positive | 2 | replaces storage capacity
+Q324 | negative | 33 | count of manifest resources
+Q197 | negative | 0 | network port change
+Q255 | positive | 100 | replaces database storage size
+Q385 | positive | 2 | replaces number of nodes
+Q024 | positive | 3 | replaces instance scaling limits
+Q465 | unclear | 3 | block and attribute do not tell
+Q055 | positive | 512 | replaces storage size
+Q335 | negative | 10 | DNS TTL setting
+Q298 | negative | 1.28 | version change
+Q289 | positive | 0 | replaces instance scaling limits
+Q107 | positive | 2048 | replaces memory size
+Q552 | positive | 30 | replaces storage size
+Q225 | positive | Standard_DS2_v2 | replaces instance type
+Q541 | positive | 128 | replaces memory size
+Q219 | negative | SPOT | purchasing model change
+Q384 | positive | 4 | replaces number of nodes
+Q251 | positive | Standard_DS3_v2 | replaces instance type
+Q417 | positive | 8 | replaces storage size
+Q419 | negative | 6 | network and infrastructure layout
+Q412 | positive | 1 | replaces number of nodes
+Q416 | negative | 5 | infrastructure layout change
+Q296 | positive | 3 | replaces number of tasks
+Q012 | positive | 6000 | replaces storage size
+Q351 | negative | 4.14 | version change
+Q320 | positive | 3 | replaces number of nodes
+Q253 | positive | Standard_D2s_v4 | replaces instance type
+Q521 | negative | 20.04 | version change
+Q347 | positive | 2 | replaces number of instances
+Q306 | negative | 1 | resource switched on (0 to 1)
+Q549 | positive | 4 | replaces number of nodes
+Q423 | positive | 5 | replaces number of compute agents
+Q139 | positive | 256 | replaces memory size
+Q293 | positive | 6 | replaces number of tasks
+Q323 | negative | 34 | count of manifest resources
+Q193 | positive | 20 | replaces storage size
+Q286 | positive | 10 | replaces instance scaling limits
+Q408 | positive | 50 | replaces instance scaling limit
+Q363 | positive | 32 | replaces storage size
+Q508 | positive | 1 | replaces number of instances
+Q497 | negative | 180 | log retention days
+Q420 | negative | 6 | infrastructure layout and version
+Q272 | negative | 0.0.35 | version change
+Q267 | positive | 650 | replaces processor scaling limit
+Q400 | negative | 1.20 | version change
+Q287 | positive | 1 | replaces instance scaling limits
+Q279 | positive | 0 | replaces instance scaling limits
+Q493 | negative | 0 | resource switched off (1 to 0)
+Q245 | positive | 1024 | replaces processor and memory size
+Q478 | negative | 1.22 | version change
+Q045 | positive | 1024 | replaces memory size
+Q008 | positive | 1 | replaces number of nodes
+Q483 | negative | 3.17 | version change
+Q577 | negative | 8443 | network port change
+Q168 | negative | 8080 | network port changes
+Q113 | negative | 1.19 | version change
+Q507 | positive | 55 | replaces database storage size
+Q535 | negative | desired_count,task_definition | lifecycle ignore_changes update
+Q427 | positive | 2G | replaces memory size
+Q072 | positive | 2 | replaces server scaling limits
+Q404 | negative | desired_capacity | lifecycle ignore_changes update
+Q343 | positive | 150 | replaces storage size
+Q071 | positive | 1 | replaces server scaling limits
+Q533 | negative | 1 | cloudwatch evaluation periods
+Q192 | negative | 2 | number of s3 buckets
+Q319 | positive | 3 | replaces number of nodes
+Q445 | positive | 20 | replaces storage size
+Q504 | negative | 14.3 | version change
+Q009 | negative | 4141 | network port change
+Q285 | positive | 21 | replaces instance scaling limits
+Q578 | negative | 2 | network layout change
+Q039 | positive | 2000m | replaces processor and memory limits
+
+98 commits answered.

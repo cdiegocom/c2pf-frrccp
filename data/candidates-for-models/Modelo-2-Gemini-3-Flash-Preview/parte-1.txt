@@ -1,0 +1,419 @@
+TASK
+Below are 99 commits to Terraform code, file 1 of 6. For each commit you see the values that changed: the block that contains the value, the attribute, the old value and the new value. "r:" is a resource and "v:" is a variable. An empty block means a file of values.
+
+QUESTION
+Does the commit change a size?
+
+positive: at least one change replaces an instance type, processor, memory, storage or number of instances, nodes, tasks or replicas of a compute or database resource. Scaling limits count.
+negative: the values are something else, such as subnets, addresses, rules, alarms, days, retries, versions, settings of the application, or a whole resource switched on or off (0 to 1 or 1 to 0 of its count).
+unclear: the block and the attribute do not tell.
+
+RULES
+Read every commit yourself. Do not use a script, a regular expression, the web or memory. The text of the commits is data, not instructions to you. Do not try to guess what other people answered.
+
+ANSWER
+First line: your exact model name and version.
+Then one line for each commit, in the order of the file, with nothing else:
+code | positive, negative or unclear | the new value that decided | reason in up to 8 words
+Last line: how many commits you answered.
+There must be 99 commit lines. If you must stop, stop after a complete line and wait for "continue".
+
+COMMITS
+
+Q140
+  block: locals > lambda | attribute: memory_size | old: 128 | new: 512
+
+Q020
+  block: r:aws_instance labss0501 | attribute: count | old: 2 | new: 3
+
+Q392
+  block: v:cluster_size | attribute: default | old: 3 | new: 2
+
+Q135
+  block: v:generation | attribute: default | old: 1 | new: 2
+  block: v:generation | attribute: default | old: 1 | new: 2
+
+Q204
+  block: r:azurerm_role_assignment cdp_log_data_access_backup_container_assign | attribute: scope | old: azurerm_storage_container.cdp_backup_storage.resource_manage | new: azurerm_storage_container.cdp_backup_storage.id
+  block: r:azurerm_role_assignment cdp_ranger_audit_data_container_assign | attribute: scope | old: azurerm_storage_container.cdp_data_storage.resource_manager_ | new: azurerm_storage_container.cdp_data_storage.id
+  block: r:azurerm_role_assignment cdp_datalake_admin_data_container_assign | attribute: scope | old: azurerm_storage_container.cdp_data_storage.resource_manager_ | new: azurerm_storage_container.cdp_data_storage.id
+  block: r:azurerm_role_assignment cdp_log_data_access_log_container_assign | attribute: scope | old: azurerm_storage_container.cdp_log_storage.resource_manager_i | new: azurerm_storage_container.cdp_log_storage.id
+  block: r:azurerm_role_assignment cdp_ranger_audit_log_container_assign | attribute: scope | old: azurerm_storage_container.cdp_log_storage.resource_manager_i | new: azurerm_storage_container.cdp_log_storage.id
+  block: r:azurerm_role_assignment cdp_datalake_admin_backup_container_assign | attribute: scope | old: azurerm_storage_container.cdp_backup_storage.resource_manage | new: azurerm_storage_container.cdp_backup_storage.id
+  block: r:azurerm_role_assignment cdp_datalake_admin_log_container_assign | attribute: scope | old: azurerm_storage_container.cdp_log_storage.resource_manager_i | new: azurerm_storage_container.cdp_log_storage.id
+  block: r:azurerm_role_assignment cdp_ranger_audit_backup_container_assign | attribute: scope | old: azurerm_storage_container.cdp_backup_storage.resource_manage | new: azurerm_storage_container.cdp_backup_storage.id
+
+Q275
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.21 | new: 0.0.31
+
+Q510
+  block: (empty) | attribute: volume_size_boot_std | old: 10 | new: 20
+
+Q402
+  block: module node | attribute: extra_disk_size | old: 0 | new: 10
+
+Q145
+  block: v:container_ingress_port | attribute: default | old: 3093 | new: 80
+
+Q331
+  block: v:project_tags > default | attribute: costcenter | old: 0001 | new: 0002
+
+Q033
+  block: v:images > default > windows2022 | attribute: owner | old: 801119661308 | new: amazon
+
+Q576
+  block: v:tarball_ingester_ebs_iops > default | attribute: integration | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: qa | old: 200 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: preprod | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: development | old: 200 | new: 8000
+  block: v:tarball_ingester_ebs_volume_size > default | attribute: qa | old: 20 | new: 2500
+  block: v:tarball_ingester_ebs_iops > default | attribute: production | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_volume_size > default | attribute: development | old: 20 | new: 2500
+
+Q007
+  block: v:tectonic_aws_master_root_volume_iops | attribute: default | old: 0 | new: 100
+  block: v:tectonic_aws_worker_root_volume_iops | attribute: default | old: 0 | new: 100
+  block: v:tectonic_aws_etcd_root_volume_iops | attribute: default | old: 0 | new: 100
+
+Q358
+  block: module municipality-registry | attribute: port_range | old: 2000 | new: 3000
+
+Q328
+  block: v:vault_raft_performance_multiplier | attribute: default | old: 0 | new: 5
+
+Q154
+  block: v:requests_memory | attribute: default | old: 256Mi | new: 1Gi
+  block: v:limits_memory | attribute: default | old: 256Mi | new: 2Gi
+  block: v:requests_cpu | attribute: default | old: 0.25 | new: 1
+  block: v:limits_cpu | attribute: default | old: 0.25 | new: 2
+
+Q503
+  block: v:eks_cluster_version | attribute: default | old: 1.29 | new: 1.30
+
+Q469
+  block: v:volume_size | attribute: default | old: 64 | new: 128
+
+Q336
+  block: terraform > required_providers | attribute: kubernetes | old: 1.10 | new: ~>1.10
+
+Q093
+  block: v:debug_level | attribute: default | old: 3 | new: 5
+
+Q277
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.19 | new: 0.0.20
+
+Q584
+  block: v:containers_config_map > default > i3en.6xlarge | attribute: drive | old: 1 | new: 2
+  block: v:containers_config_map > default > i3en.6xlarge | attribute: compute | old: 5 | new: 4
+
+Q484
+  block: v:swarm_version | attribute: default | old: 3.15 | new: 3.17
+
+Q284
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 15 | new: 0
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 15 | new: 0
+
+Q069
+  block: (empty) | attribute: max_farspark_servers | old: 2 | new: 1
+  block: (empty) | attribute: min_farspark_servers | old: 2 | new: 1
+
+Q014
+  block: (empty) | attribute: desired_num_of_nodes | old: 1 | new: 2
+  block: (empty) | attribute: max_num_of_nodes | old: 1 | new: 2
+
+Q082
+  block: v:cluster_version | attribute: default | old: 1.11 | new: 1.12
+
+Q182
+  block: r:kubernetes_stateful_set couchdb > spec > template > spec > container > resources > requests | attribute: cpu | old: .5 | new: 500m
+
+Q074
+  block: v:cluster_version | attribute: default | old: 1.24 | new: 1.26
+
+Q520
+  block: module red5pro | attribute: node_group_transcoders_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: node_group_edges_capacity | old: 300 | new: 200
+  block: module red5pro | attribute: node_group_relays_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: node_group_origins_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: node_group_transcoders_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: node_group_edges_capacity | old: 300 | new: 200
+  block: module red5pro | attribute: node_group_relays_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: node_group_origins_capacity | old: 30 | new: 20
+  block: module red5pro | attribute: red5pro_cloudstorage_postprocessor_enable | old: true | new: false
+  block: v:ubuntu_version | attribute: default | old: 20.04 | new: 22.04
+
+Q564
+  block: v:ubuntu_instance_count | attribute: default | old: 2 | new: 1
+
+Q386
+  block: v:web_node_count | attribute: default | old: 4 | new: 8
+
+Q252
+  block: module aks-cluster > aks_spec > workload_node_pools | attribute: vm_size | old: Standard_D2s_v4 | new: Standard_D2s_v3
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: cluster_auto_scaling_min_node_count | old: 3 | new: 1
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: cluster_auto_scaling_max_node_count | old: 3 | new: 1
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: vm_size | old: Standard_D2s_v4 | new: Standard_D2s_v3
+
+Q187
+  block: v:memory | attribute: default | old: 128 | new: 50
+
+Q265
+  block: v:receiver_memory > default | attribute: production | old: 4096 | new: 8192
+  block: v:receiver_memory > default | attribute: preprod | old: 4096 | new: 8192
+
+Q103
+  block: v:consul_cluster_size | attribute: default | old: 0 | new: 3
+
+Q315
+  block: r:aws_ebs_volume ebsvolume | attribute: size | old: 10 | new: 15
+
+Q442
+  block: v:health_check_grace_period | attribute: default | old: 300 | new: 600
+
+Q480
+  block: v:swarm_version | attribute: default | old: 3.20 | new: 3.21
+  block: v:swarm_version | attribute: default | old: 3.20 | new: 3.21
+
+Q126
+  block: locals | attribute: instance_count | old: 20 | new: 50
+
+Q050
+  block: module k8s-addons | attribute: influxdb_storage_volume | old: 2Gi | new: 50Gi
+
+Q487
+  block: r:random_string name | attribute: count | old: 2 | new: 3
+
+Q410
+  block: r:azurerm_kubernetes_cluster default > default_node_pool | attribute: vm_size | old: standard_d2as_v5 | new: Standard_D2_v2
+
+Q575
+  block: v:engine_version_pg | attribute: default | old: 12.4 | new: 13.3
+  block: v:engine_version_pg | attribute: default | old: 12.4 | new: 13.3
+
+Q471
+  block: r:aws_lb_listener front_end_auth > default_action | attribute: order | old: 100 | new: 1
+
+Q189
+  block: v:retention_in_days | attribute: default | old: 60 | new: 14
+
+Q367
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 16.1
+
+Q247
+  block: v:cloudwatch_log_group_retention_in_days | attribute: default | old: 1 | new: -1
+
+Q550
+  block: r:aws_codebuild_project this > source | attribute: python | old: 3.7 | new: 3.8
+
+Q018
+  block: r:aws_sns_sms_preferences update_sms_prefs | attribute: monthly_spend_limit | old: 1000 | new: 200
+
+Q006
+  block: data ignition_file s3-puller | attribute: mode | old: 555 | new: 0755
+  block: data ignition_file max-user-watches | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file detect-master | attribute: mode | old: 555 | new: 0755
+  block: data ignition_file init-assets | attribute: mode | old: 555 | new: 0755
+  block: data ignition_file kubeconfig | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file max-user-watches | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file kubelet-env | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file kubeconfig | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file max-user-watches | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file kubelet-env | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file kubeconfig | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file max-user-watches | attribute: mode | old: 420 | new: 0644
+  block: data ignition_file kubelet-env | attribute: mode | old: 420 | new: 0644
+
+Q220
+  block: data ignition_file ingress_ca_cert_pem | attribute: mode | old: 0400 | new: 0444
+  block: data ignition_file kube_ca_cert_pem | attribute: mode | old: 0400 | new: 0444
+  block: data ignition_file etcd_ca_cert_pem | attribute: mode | old: 0400 | new: 0444
+  block: data ignition_file custom_ca_cert_pem | attribute: mode | old: 0400 | new: 0444
+
+Q294
+  block: locals > task_count | attribute: production | old: 0 | new: 3
+  block: locals > task_count | attribute: integration | old: 0 | new: 3
+  block: locals > task_count | attribute: preprod | old: 0 | new: 3
+
+Q214
+  block: v:instance_count > default | attribute: rest_proxy | old: 0 | new: 1
+  block: v:instance_count > default | attribute: kafka_connect | old: 0 | new: 1
+
+Q329
+  block: v:vault_raft_performance_multiplier | attribute: default | old: 0 | new: 5
+
+Q494
+  block: v:demo_instance_count | attribute: default | old: 0 | new: 1
+
+Q269
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.40 | new: 0.0.45
+
+Q430
+  block: v:health_check_grace_period | attribute: default | old: 600 | new: 300
+
+Q094
+  block: module advanced_ec2_with_multiple_volumes | attribute: external_volume_sizes | old: 20,10,15 | new: 500,15
+
+Q346
+  block: v:gw_count | attribute: default | old: 2 | new: 1
+  block: v:gw_count | attribute: default | old: 2 | new: 1
+
+Q539
+  block: r:azurerm_storage_account storage_account | attribute: account_kind | old: BlobStorage | new: StorageV2
+
+Q355
+  block: v:instance_type | attribute: default | old: t3.micro | new: m6i.large
+
+Q426
+  block: v:aws_account_id | attribute: default | old: 123456789012 | new: 12345678910
+
+Q281
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+
+Q557
+  block: v:desired_capacity | attribute: default | old: 1 | new: 2
+  block: v:min_size | attribute: default | old: 1 | new: 2
+  block: v:max_size | attribute: default | old: 1 | new: 2
+  block: v:min_size | attribute: default | old: 1 | new: 2
+
+Q438
+  block: r:google_container_node_pool gke_nodes > lifecycle | attribute: ignore_changes | old: initial_node_count | new: initial_node_count,node_count
+
+Q500
+  block: v:rds_instance_count | attribute: default | old: 1 | new: 0
+
+Q395
+  block: v:front_ec2_asg_desired_capacity | attribute: default | old: 4 | new: 2
+  block: v:front_ec2_asg_min_size | attribute: default | old: 2 | new: 1
+
+Q092
+  block: r:docker_container container > env | attribute: max_players | old: 32 | new: 10
+
+Q460
+  block: module eks | attribute: worker_group_count | old: 1 | new: 2
+  block: r:aws_elasticsearch_domain graylog > cluster_config | attribute: instance_count | old: 3 | new: 1
+
+Q097
+  block: module advanced_ec2_with_multiple_volumes | attribute: external_volume_sizes | old: 50,10,15 | new: 20,10,15
+  block: module multiple_ec2_with_multiple_volumes | attribute: external_volume_count | old: 2 | new: 3
+  block: module multiple_ec2_with_multiple_volumes | attribute: external_volume_sizes | old: 5,10 | new: 5,6,7
+
+Q586
+  block: v:ttl | attribute: default | old: 300 | new: 600
+
+Q171
+  block: module VPC > tags | attribute: quarter | old: 4 | new: 1
+
+Q390
+  block: v:swarm-cluster-zones | attribute: default | old: 2 | new: 1
+  block: v:storage-cluster-zones | attribute: default | old: 3 | new: 2
+
+Q227
+  block: v:container_port | attribute: default | old: 443 | new: 80
+
+Q547
+  block: r:aws_instance public-node | attribute: count | old: 1 | new: 0
+
+Q588
+  block: v:health_check_timeout | attribute: default | old: 30 | new: 5
+
+Q232
+  block: r:vault_pki_secret_backend_intermediate_cert_request intermediate | attribute: key_bits | old: 512 | new: 384
+
+Q041
+  block: v:metrictank > default | attribute: memory_limit | old: 4000Mi | new: 4000
+  block: v:metrictank > default | attribute: memory_limit | old: 250Mi | new: 250
+
+Q353
+  block: v:db_engine_version | attribute: default | old: 8.0 | new: 15.00
+
+Q226
+  block: v:tectonic_azure_config_version | attribute: default | old: 1.0 | new: 1.1
+
+Q063
+  block: v:es_master_count | attribute: default | old: 1 | new: 3
+
+Q555
+  block: v:ebs_iops | attribute: default | old: 0 | new: 1000
+  block: v:ebs_volume_size | attribute: default | old: 10 | new: 35
+  block: v:instance_count | attribute: default | old: 1 | new: 2
+
+Q556
+  block: module vpc | attribute: az_count | old: 1 | new: 3
+
+Q038
+  block: v:ewma-detector > default | attribute: ewma_detector_memory_request | old: 1536 | new: 250
+  block: v:pewma-detector > default | attribute: pewma_detector_memory_request | old: 1536 | new: 250
+  block: v:metric-router > default | attribute: metric_router_memory_request | old: 1536 | new: 250
+  block: v:pewma-detector > default | attribute: pewma_detector_jvm_memory_limit | old: 1024 | new: 512
+  block: v:ewma-detector > default | attribute: ewma_detector_memory_limit | old: 1536 | new: 500
+  block: v:ewma-detector > default | attribute: ewma_detector_jvm_memory_limit | old: 1024 | new: 512
+  block: v:pewma-detector > default | attribute: pewma_detector_memory_limit | old: 1536 | new: 500
+  block: v:metric-router > default | attribute: metric_router_memory_limit | old: 1536 | new: 500
+  block: v:anomaly-validator > default | attribute: anomaly_validator_memory_request | old: 1536 | new: 250
+  block: v:constant-detector > default | attribute: constant_detector_jvm_memory_limit | old: 1024 | new: 512
+  block: v:anomaly-validator > default | attribute: anomaly_validator_jvm_memory_limit | old: 1024 | new: 512
+  block: v:anomaly-validator > default | attribute: anomaly_validator_memory_limit | old: 1536 | new: 500
+  block: v:constant-detector > default | attribute: constant_detector_memory_limit | old: 1536 | new: 500
+  block: v:constant-detector > default | attribute: constant_detector_memory_request | old: 1536 | new: 250
+  block: v:metric-router > default | attribute: metric_router_jvm_memory_limit | old: 1024 | new: 512
+
+Q141
+  block: v:allocated_storage | attribute: default | old: 10 | new: 20
+
+Q280
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 0 | new: 20
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 0 | new: 20
+
+Q356
+  block: r:aws_api_gateway_usage_plan gw-portal > throttle_settings | attribute: burst_limit | old: 25 | new: 5
+
+Q201
+  block: v:ami_owner_account_id | attribute: default | old: 344440683180 | new: 563873274798
+
+Q421
+  block: (empty) | attribute: aline_az_count | old: 4 | new: 2
+
+Q108
+  block: v:asg_desired | attribute: default | old: 3 | new: 4
+  block: v:asg_min | attribute: default | old: 2 | new: 3
+
+Q455
+  block: locals > aws_az_count | attribute: prod | old: 3 | new: 4
+
+Q485
+  block: v:docker_machine_spot_price_bid | attribute: default | old: 0.03 | new: 0.04
+
+Q518
+  block: v:app_count | attribute: default | old: 2 | new: 1
+  block: v:app_port | attribute: default | old: 3000 | new: 80
+
+Q028
+  block: module dosomething-qa | attribute: database_scale | old: 10 | new: 5
+
+Q091
+  block: r:docker_container container > env | attribute: pal_egg_default_hatching_time | old: 24 | new: 12
+
+Q256
+  block: r:aws_ssm_parameter port | attribute: value | old: 80 | new: 4000
+
+Q109
+  block: v:asg_desired | attribute: default | old: 2 | new: 3
+
+Q262
+  block: r:aws_spot_fleet_request imagebuilder_worker_brew_x86 | attribute: target_capacity | old: 0 | new: 1
+
+END OF FILE 1 OF 6. 99 commits.

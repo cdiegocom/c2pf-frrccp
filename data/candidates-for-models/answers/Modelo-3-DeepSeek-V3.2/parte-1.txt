@@ -1,0 +1,101 @@
+Claude 3.5 Sonnet
+Q343 | positive | 150 | storage size increase
+Q305 | positive | 1.0 | scaling target value change
+Q078 | positive | 20 | increased worker count
+Q557 | positive | 2 | autoscaling group size parameters
+Q184 | positive | null | memory configuration changed
+Q528 | positive | 5 | instance count increased
+Q460 | positive | 2 | worker group count increased
+Q146 | positive | 2 | CPU cores changed
+Q123 | negative | 1 | boolean flag change
+Q204 | negative | azurerm_storage_container.cdp_backup_storage.id | scope reference change
+Q117 | negative | 1.31 | version upgrade
+Q102 | positive | 8 | root volume size increased
+Q374 | negative | 14.9 | database version upgrade
+Q107 | positive | 2048 | lambda memory increased
+Q480 | negative | 3.21 | version upgrade
+Q567 | negative | 15 | image retention count change
+Q032 | positive | Standard_D8s_v5 | VM size increased
+Q297 | negative | 1.29 | cluster version upgrade
+Q452 | positive | 1 | autoscaling group size decreased
+Q037 | positive | 1024 | memory limits increased
+Q554 | positive | 30 | volume size increased
+Q105 | positive | 2 | instance count increased
+Q246 | positive | 10 | database storage decreased
+Q515 | negative | 443 | port change
+Q499 | negative | 53 | port change
+Q543 | positive | 1 | node group max size decreased
+Q166 | positive | 2 | replicas decreased
+Q019 | negative | ON_DEMAND | capacity type change
+Q250 | positive | 100 | database storage increased
+Q026 | unclear | 17476 | database parameter change
+Q207 | negative | 1024 | port range change
+Q316 | positive | 10 | volume size decreased
+Q169 | positive | 10 | storage size decreased
+Q160 | positive | null | memory configuration changed
+Q018 | negative | 200 | spending limit change
+Q179 | positive | 5 | database storage increased
+Q165 | negative | 1.21 | version upgrade
+Q110 | positive | 5 | autoscaling group max size increased
+Q264 | negative | 0 | turning off spot fleet
+Q435 | negative | 8080 | port change
+Q443 | negative | 30 | timeout change
+Q576 | positive | 8000 | storage performance and size changes
+Q408 | positive | 50 | on-demand base capacity increased
+Q052 | positive | 1 | Elasticsearch node count decreased
+Q397 | positive | r6a.xlarge,r6a.2xlarge,r6a.4xlarge,r6a.9xlarge | instance types changed
+Q025 | unclear | 120000 | database parameter change
+Q002 | positive | 3 | replicas increased
+Q038 | positive | 250 | memory configuration changed
+Q311 | positive | 1 | volume size decreased
+Q495 | positive | 8 | volume size increased
+Q239 | positive | 256 | CPU allocation decreased
+Q008 | positive | 1 | master count decreased
+Q062 | positive | 2 | Cassandra node count increased
+Q335 | negative | 10 | TTL change
+Q003 | positive | 2 | replicas decreased
+Q446 | negative | `wc-c<.analytics/attributes.json.orig|tr-d` | command change
+Q327 | negative | 5 | performance multiplier change
+Q223 | positive | Standard_D2_v2 | VM size changed
+Q220 | negative | 0444 | file permissions change
+Q044 | positive | 400 | memory limit increased
+Q004 | positive | 1 | node counts decreased
+Q017 | positive | 3 | master count increased
+Q571 | positive | 50 | database storage limits increased
+Q388 | positive | 3 | app count increased
+Q143 | positive | 2 | desired count increased
+Q066 | negative | 123456789012 | account ID change
+Q429 | negative | 1000 | PHP PM settings change
+Q097 | positive | 20,10,15 | volume sizes and count changed
+Q028 | positive | 5 | database scale decreased
+Q555 | positive | 2 | instance count and storage changes
+Q464 | negative | desired_count,task_definition | lifecycle ignore_changes update
+Q225 | positive | Standard_DS2_v2 | VM size decreased
+Q506 | positive | 4096 | CPU allocation increased
+Q585 | positive | 1 | CPU cores decreased
+Q341 | negative | 4.13 | version upgrade
+Q114 | negative | 0.036 | spot price change
+Q322 | positive | 4 | instance count increased
+Q457 | negative | 9 | subnet count change
+Q152 | negative | 65535 | process limit change
+Q414 | negative | 1 | availability zone count change
+Q103 | positive | 3 | cluster size increased
+Q488 | positive | 32 | maximum pods per node decreased
+Q496 | negative | 0 | wait time change
+Q053 | positive | m4.large.elasticsearch | instance type changed
+Q472 | negative | 1 | Elastic IP count change
+Q532 | positive | 4 | instance count increased
+Q471 | negative | 1 | action order change
+Q421 | negative | 2 | availability zone count change
+Q276 | negative | 0.0.21 | image version change
+Q483 | negative | 3.17 | version upgrade
+Q162 | negative | 1.24 | version upgrade
+Q364 | positive | 200 | backup size decreased
+Q159 | negative | SPOT | capacity type change
+Q237 | positive | 3 | node counts changed
+Q441 | positive | 5 | node count and resource limits changed
+Q534 | positive | 30 | CPU threshold for scaling changed
+Q302 | positive | 30.0 | scaling target value changed
+Q526 | negative | false | boolean flag and file content change
+Q164 | unclear | 8 | default value change
+99

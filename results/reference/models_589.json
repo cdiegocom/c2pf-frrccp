@@ -1,0 +1,61 @@
+{
+ "models": {
+  "Modelo-1-GPT-6.2": {
+   "answers": 589,
+   "missing": 0,
+   "positive": 309,
+   "negative": 257,
+   "unclear": 23,
+   "failed_quotes": 0,
+   "excluded": false,
+   "agree_with_reading": 546
+  },
+  "Modelo-2-Gemini-3-Flash-Preview": {
+   "answers": 589,
+   "missing": 0,
+   "positive": 315,
+   "negative": 268,
+   "unclear": 6,
+   "failed_quotes": 0,
+   "excluded": false,
+   "agree_with_reading": 541
+  },
+  "Modelo-3-DeepSeek-V3.2": {
+   "answers": 589,
+   "missing": 0,
+   "positive": 332,
+   "negative": 242,
+   "unclear": 15,
+   "failed_quotes": 0,
+   "excluded": false,
+   "agree_with_reading": 525
+  }
+ },
+ "used": [
+  "Modelo-1-GPT-6.2",
+  "Modelo-2-Gemini-3-Flash-Preview",
+  "Modelo-3-DeepSeek-V3.2"
+ ],
+ "common": 589,
+ "raw_agreement": 0.8879456706281834,
+ "fleiss": [
+  0.8525796475927738,
+  0.8194932559311365,
+  0.8844331824768319
+ ],
+ "positives": {
+  "all three": {
+   "changes": 292,
+   "share": 0.02716953496887587
+  },
+  "at least two": {
+   "changes": 315,
+   "share": 0.02773098986940071
+  },
+  "at least one": {
+   "changes": 349,
+   "share": 0.02856096667887221
+  }
+ },
+ "majority_against_reading": 0.843963176369296
+}

@@ -1,0 +1,23 @@
+FILE 1 OF 7 | deepseek-chat (DeepSeek V3.2)
+P086 | no | | | | 8_bootstrap/installer.tf
+P033 | no | | | | contrib/govcloud/vars.tf
+P074 | no | | | | main.tf
+P053 | no | | | | kubernetes.tf
+P058 | yes | both | "31796436575B" | ["32.9GB","32.64GB"] | variables.tf
+P083 | no | | | | variables.tf
+P022 | no | | | | main.tf
+P021 | yes | down | t3.2xlarge | t3.xlarge | main.tf
+P075 | no | | | | modules/gcp/kubernetes/variables.tf
+P054 | yes | up | t2.micro | t2.medium | vslurm/variables.tf
+P096 | no | | | | variables.tf
+P037 | yes | down | 1 | 0 | modules/ecs/output.tf
+P051 | yes | up | db.t2.small | db.t3.medium | tools/csw/variables.tf
+P055 | yes | up | 9 | 18 | lab2/mesh-microservice-app/aws_appautoscaling_target__ecs__service_container-demo_ecsdemo-crystal__ecs_service_DesiredCount.tf
+P063 | no | | | | variables.tf
+P065 | no | | | | google-cloud/container-linux/kubernetes/workers/workers.tf
+P015 | no | | | | solutions/delivery/application_delivery_controller/nginx/kic/aws/main.tf
+P059 | no | | | | net.tf
+P038 | yes | up | t2.micro | t3.medium | variable.tf
+P014 | no | | | | terraform/modules/apps/frontend/main.tf
+P084 | no | | | | variable.tf
+Commits read in full: 21 | NOT READ: none

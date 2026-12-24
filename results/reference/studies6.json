@@ -1,0 +1,238 @@
+{
+ "plans": [
+  {
+   "rlo": 95.0,
+   "variant": "MinClass",
+   "nodes": 8.12759,
+   "rev": [
+    0.09661,
+    0.0,
+    0.333475
+   ],
+   "zone_ok": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "by_class": {
+    "small": 1.0,
+    "medium": 0.0,
+    "large": 0.0
+   },
+   "above_bound": 0.85671,
+   "max": 24
+  },
+  {
+   "rlo": 95.0,
+   "variant": "MinNodes",
+   "nodes": 8.12759,
+   "rev": [
+    0.09661,
+    0.0,
+    0.333475
+   ],
+   "zone_ok": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "by_class": {
+    "small": 1.0,
+    "medium": 0.0,
+    "large": 0.0
+   },
+   "above_bound": 0.85671,
+   "max": 24
+  },
+  {
+   "rlo": 99.0,
+   "variant": "MinClass",
+   "nodes": 16.25518,
+   "rev": [
+    0.0,
+    0.0,
+    0.01489
+   ],
+   "zone_ok": [
+    0.90339,
+    0.666525,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 1.0,
+    "large": 0.0
+   },
+   "above_bound": 0.605385,
+   "max": 48
+  },
+  {
+   "rlo": 99.0,
+   "variant": "MinNodes",
+   "nodes": 12.57047,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060915
+   ],
+   "zone_ok": [
+    0.90339,
+    0.666525,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.14329,
+    "large": 0.85671
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  },
+  {
+   "rlo": 99.5,
+   "variant": "MinClass",
+   "nodes": 16.25518,
+   "rev": [
+    0.0,
+    0.0,
+    0.01489
+   ],
+   "zone_ok": [
+    0.90339,
+    0.666525,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 1.0,
+    "large": 0.0
+   },
+   "above_bound": 0.605385,
+   "max": 48
+  },
+  {
+   "rlo": 99.5,
+   "variant": "MinNodes",
+   "nodes": 12.57047,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060915
+   ],
+   "zone_ok": [
+    0.90339,
+    0.666525,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.14329,
+    "large": 0.85671
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  },
+  {
+   "rlo": 99.9,
+   "variant": "MinClass",
+   "nodes": 12.71376,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060285
+   ],
+   "zone_ok": [
+    0.910205,
+    0.696975,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.0,
+    "large": 1.0
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  },
+  {
+   "rlo": 99.9,
+   "variant": "MinNodes",
+   "nodes": 12.71376,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060285
+   ],
+   "zone_ok": [
+    0.910205,
+    0.696975,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.0,
+    "large": 1.0
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  },
+  {
+   "rlo": 99.95,
+   "variant": "MinClass",
+   "nodes": 12.71376,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060285
+   ],
+   "zone_ok": [
+    0.910205,
+    0.696975,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.0,
+    "large": 1.0
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  },
+  {
+   "rlo": 99.95,
+   "variant": "MinNodes",
+   "nodes": 12.71376,
+   "rev": [
+    0.000365,
+    0.0,
+    0.060285
+   ],
+   "zone_ok": [
+    0.910205,
+    0.696975,
+    1.0
+   ],
+   "by_class": {
+    "small": 0.0,
+    "medium": 0.0,
+    "large": 1.0
+   },
+   "above_bound": 0.29068,
+   "max": 36
+  }
+ ],
+ "portfolio": {
+  "MinClass": 13.462906538461539,
+  "MinNodes": 12.68344865384615
+ },
+ "test_n8": {
+  "MinClass": [
+   "medium",
+   16
+  ],
+  "MinNodes": [
+   "large",
+   12
+  ]
+ }
+}

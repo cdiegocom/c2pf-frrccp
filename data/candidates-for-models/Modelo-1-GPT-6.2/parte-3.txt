@@ -1,0 +1,433 @@
+TASK
+Below are 98 commits to Terraform code, file 3 of 6. For each commit you see the values that changed: the block that contains the value, the attribute, the old value and the new value. "r:" is a resource and "v:" is a variable. An empty block means a file of values.
+
+QUESTION
+Does the commit change a size?
+
+positive: at least one change replaces an instance type, processor, memory, storage or number of instances, nodes, tasks or replicas of a compute or database resource. Scaling limits count.
+negative: the values are something else, such as subnets, addresses, rules, alarms, days, retries, versions, settings of the application, or a whole resource switched on or off (0 to 1 or 1 to 0 of its count).
+unclear: the block and the attribute do not tell.
+
+RULES
+Read every commit yourself. Do not use a script, a regular expression, the web or memory. The text of the commits is data, not instructions to you. Do not try to guess what other people answered.
+
+ANSWER
+First line: your exact model name and version.
+Then one line for each commit, in the order of the file, with nothing else:
+code | positive, negative or unclear | the new value that decided | reason in up to 8 words
+Last line: how many commits you answered.
+There must be 98 commit lines. If you must stop, stop after a complete line and wait for "continue".
+
+COMMITS
+
+Q150
+  block: v:web_cpu | attribute: default | old: 64 | new: 128
+  block: v:web_memory | attribute: default | old: 128 | new: 256
+
+Q277
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.19 | new: 0.0.20
+
+Q117
+  block: v:cluster_version | attribute: default | old: 1.30 | new: 1.31
+
+Q003
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+
+Q576
+  block: v:tarball_ingester_ebs_iops > default | attribute: integration | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: qa | old: 200 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: preprod | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_iops > default | attribute: development | old: 200 | new: 8000
+  block: v:tarball_ingester_ebs_volume_size > default | attribute: qa | old: 20 | new: 2500
+  block: v:tarball_ingester_ebs_iops > default | attribute: production | old: 5000 | new: 8000
+  block: v:tarball_ingester_ebs_volume_size > default | attribute: development | old: 20 | new: 2500
+
+Q158
+  block: module managed_node_group_production | attribute: capacity_type | old: SPOT | new: ON_DEMAND
+  block: module eks | attribute: capacity_type | old: SPOT | new: ON_DEMAND
+
+Q162
+  block: v:kubernetes_version | attribute: default | old: 1.23 | new: 1.24
+
+Q271
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.35 | new: 0.0.36
+
+Q473
+  block: r:aws_eip vpc_subnet_nats | attribute: count | old: 2 | new: 5
+
+Q036
+  block: v:aquila-detector > default | attribute: jvm_memory_limit | old: 200 | new: 300
+  block: v:aquila-trainer > default | attribute: memory_request | old: 250 | new: 500
+  block: v:aquila-trainer > default | attribute: memory_limit | old: 250 | new: 500
+  block: v:aquila-trainer > default | attribute: jvm_memory_limit | old: 200 | new: 300
+  block: v:aquila-detector > default | attribute: memory_limit | old: 250 | new: 500
+  block: v:aquila-detector > default | attribute: memory_request | old: 250 | new: 500
+
+Q537
+  block: v:spot_instance_above_market_percentage | attribute: default | old: 2 | new: 3
+
+Q099
+  block: v:names > default > prod | attribute: rds_instance_count | old: 1 | new: 3
+  block: v:names > default > oat | attribute: rds_instance_count | old: 1 | new: 3
+
+Q536
+  block: v:log_retention_in_days | attribute: default | old: 10 | new: 7
+
+Q129
+  block: r:aws_appautoscaling_policy service_up > step_scaling_policy_configuration > step_adjustment | attribute: scaling_adjustment | old: 1 | new: 3
+
+Q253
+  block: module aks-cluster > aks_spec > workload_node_pools | attribute: vm_size | old: Standard_A2_v2 | new: Standard_D2s_v4
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: vm_size | old: Standard_A2_v2 | new: Standard_D2s_v4
+  block: v:aks_spec > default > system_node_pool | attribute: vm_size | old: Standard_A8_v2 | new: Standard_D2s_v4
+  block: v:aks_spec > default > workload_node_pools | attribute: vm_size | old: Standard_A8_v2 | new: Standard_D2s_v4
+
+Q274
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.31 | new: 0.0.32
+
+Q376
+  block: v:postgres_db_version | attribute: default | old: 13.11 | new: 14.9
+
+Q486
+  block: v:runners_limit | attribute: default | old: 1 | new: 0
+
+Q335
+  block: v:service_discovery_dns_ttl | attribute: default | old: 60 | new: 10
+
+Q286
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 1 | new: 10
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 1 | new: 10
+
+Q188
+  block: v:retention_in_days | attribute: default | old: 60 | new: 14
+
+Q139
+  block: v:lambda_memory_MB | attribute: default | old: 128 | new: 256
+  block: v:lambda_memory_MB | attribute: default | old: 128 | new: 256
+
+Q337
+  block: data template_file install_config_yaml | attribute: replicas | old: 0 | new: 1
+
+Q475
+  block: r:aws_eip vpc_subnet_nats | attribute: count | old: 1 | new: 2
+
+Q345
+  block: v:gw_count | attribute: default | old: 1 | new: 2
+
+Q029
+  block: r:heroku_formation northstar | attribute: quantity | old: 10 | new: 1
+
+Q263
+  block: r:aws_spot_fleet_request imagebuilder_worker_brew_x86 | attribute: target_capacity | old: 1 | new: 0
+
+Q102
+  block: v:ebs_root_volume_size | attribute: default | old: 2 | new: 8
+
+Q341
+  block: v:sonar_version | attribute: default | old: 4.12 | new: 4.13
+  block: v:sonar_version | attribute: default | old: 4.12 | new: 4.13
+
+Q431
+  block: data template_file ecs_web_task_container_definitions > vars | attribute: php_pm_max_requests | old: 1000 | new: 2000
+  block: data template_file ecs_web_task_container_definitions > vars | attribute: php_pm_max_children | old: 175 | new: 200
+  block: data template_file ecs_web_task_container_definitions > vars | attribute: php_pm_min_spare_servers | old: 5 | new: 20
+  block: data template_file ecs_web_task_container_definitions > vars | attribute: php_pm_start_servers | old: 10 | new: 20
+  block: data template_file ecs_web_task_container_definitions > vars | attribute: php_pm_max_spare_servers | old: 15 | new: 60
+
+Q587
+  block: r:vault_token consul_template | attribute: renew_min_lease | old: 300 | new: 600
+  block: r:vault_token consul_template | attribute: renew_increment | old: 300 | new: 600
+
+Q255
+  block: v:db_storage | attribute: default | old: 20 | new: 100
+
+Q061
+  block: v:kafka_broker_count | attribute: default | old: 4 | new: 1
+
+Q347
+  block: v:gw_count | attribute: default | old: 1 | new: 2
+
+Q362
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 1024 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 2048 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 3072 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 4096 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 5120 | new: 100%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 0 | new: 1
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 1025 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 2049 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 3073 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 4097 | new: 80%
+
+Q041
+  block: v:metrictank > default | attribute: memory_limit | old: 4000Mi | new: 4000
+  block: v:metrictank > default | attribute: memory_limit | old: 250Mi | new: 250
+
+Q543
+  block: v:eks_nodegroup_max_size | attribute: default | old: 2 | new: 1
+
+Q340
+  block: v:dra_version | attribute: default | old: 4.12 | new: 4.13
+
+Q562
+  block: v:ubuntu_instance_count | attribute: default | old: 2 | new: 1
+
+Q585
+  block: v:smb_protocol_gateway_fe_cores_num | attribute: default | old: 2 | new: 1
+  block: v:client_frontend_cores | attribute: default | old: 2 | new: 1
+  block: v:nfs_protocol_gateway_fe_cores_num | attribute: default | old: 2 | new: 1
+
+Q505
+  block: v:polytomic_tx_buffer_size | attribute: default | old: 10000 | new: 50000
+
+Q497
+  block: v:logging_retention_in_days | attribute: default | old: 7 | new: 180
+  block: v:logging_retention_in_days | attribute: default | old: 7 | new: 180
+
+Q054
+  block: v:haystack_index_store_es_version | attribute: default | old: 5.5 | new: 6.0
+
+Q583
+  block: v:autoscale_desired | attribute: default | old: 4 | new: 2
+
+Q569
+  block: v:max_allocated_storage | attribute: default | old: 20 | new: 50
+  block: v:allocated_storage | attribute: default | old: 10 | new: 20
+
+Q453
+  block: locals > private_subnet_range | attribute: train | old: 4 | new: 2
+  block: locals > public_subnet_range | attribute: prod | old: 5 | new: 2
+  block: locals > cluster_name > worker_desired_capacity | attribute: default | old: 1 | new: 2
+  block: locals > aws_az_count | attribute: default | old: 2 | new: 3
+  block: locals > private_subnet_range | attribute: prod | old: 6 | new: 4
+  block: locals > cluster_name > worker_max_size | attribute: train | old: 4 | new: 6
+  block: locals > public_subnet_range | attribute: train | old: 3 | new: 1
+  block: locals > cluster_name > worker_max_size | attribute: prod | old: 4 | new: 6
+
+Q048
+  block: locals | attribute: default_memory_limit | old: 100Mi | new: 250Mi
+
+Q361
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 1024 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 2048 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 3072 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 4096 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 5120 | new: 100%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 0 | new: 1
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 1025 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 2049 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 3073 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 4097 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 1024 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 2048 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 3072 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 4096 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 5120 | new: 100%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 0 | new: 1
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 1025 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 2049 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 3073 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 4097 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 1024 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 2048 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 3072 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 4096 | new: 80%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: end | old: 5120 | new: 100%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 0 | new: 1
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 1025 | new: 20%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 2049 | new: 40%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 3073 | new: 60%
+  block: r:null_resource iscsi_provisioner > provisioner file | attribute: start | old: 4097 | new: 80%
+
+Q023
+  block: (empty) | attribute: min_size_asg | old: 3 | new: 1
+  block: (empty) | attribute: desired_capacity_asg | old: 3 | new: 1
+
+Q092
+  block: r:docker_container container > env | attribute: max_players | old: 32 | new: 10
+
+Q046
+  block: locals | attribute: k8s_datastores_heap_memory_in_mb | old: 250 | new: 512
+
+Q401
+  block: r:aws_instance EC2 | attribute: count | old: 2 | new: 3
+
+Q034
+  block: v:arcgis_version | attribute: default | old: 11.2 | new: 11.3
+  block: v:arcgis_version | attribute: default | old: 11.2 | new: 11.3
+
+Q035
+  block: v:modelservice > default | attribute: modelservice_memory_limit | old: 250 | new: 500
+  block: v:modelservice > default | attribute: modelservice_memory_request | old: 250 | new: 500
+  block: v:modelservice > default | attribute: modelservice_jvm_memory_limit | old: 200 | new: 300
+
+Q052
+  block: module k8s-addons | attribute: logging_es_nodes | old: 2 | new: 1
+  block: module k8s-addons | attribute: logging_es_nodes | old: 2 | new: 1
+
+Q183
+  block: r:kubernetes_stateful_set couchdb > spec | attribute: replicas | old: 1 | new: 3
+
+Q296
+  block: locals > task_count | attribute: production | old: 0 | new: 3
+  block: locals > task_count | attribute: integration | old: 0 | new: 3
+  block: locals > task_count | attribute: preprod | old: 0 | new: 3
+
+Q176
+  block: r:azurerm_kubernetes_cluster default > default_node_pool | attribute: max_count | old: 10 | new: 5
+  block: r:azurerm_kubernetes_cluster default > default_node_pool | attribute: max_pods | old: 200 | new: 250
+
+Q532
+  block: (empty) | attribute: num_instances | old: 2 | new: 4
+
+Q119
+  block: r:aws_instance cloudgoat_instance | attribute: count | old: 6 | new: 1
+
+Q518
+  block: v:app_count | attribute: default | old: 2 | new: 1
+  block: v:app_port | attribute: default | old: 3000 | new: 80
+
+Q496
+  block: v:codedeploy_wait_time_for_cutover | attribute: default | old: 5 | new: 0
+
+Q462
+  block: module eks-cluster-production-01 | attribute: instance_max | old: 3 | new: 10
+
+Q482
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+
+Q491
+  block: v:k8s_version | attribute: default | old: 1.13 | new: 1.14
+
+Q205
+  block: v:ansible_branch | attribute: default | old: 5 | new: 6
+
+Q155
+  block: v:jira_cpu | attribute: default | old: 2 | new: 1
+
+Q465
+  block: r:helm_release istio_egress > set | attribute: value | old: 2 | new: 3
+  block: r:helm_release istio_ingress > set | attribute: value | old: 2 | new: 3
+
+Q315
+  block: r:aws_ebs_volume ebsvolume | attribute: size | old: 10 | new: 15
+
+Q424
+  block: r:aws_ecs_task_definition dev-task >  >  > ulimits: >  | attribute: softlimit | old: 8192 | new: 16384
+  block: r:aws_ecs_task_definition dev-task >  >  > ulimits: >  | attribute: hardlimit | old: 16384 | new: 32768
+
+Q161
+  block: v:mongodb_version | attribute: default | old: 3.6 | new: 4.0
+
+Q449
+  block: locals > cluster_name > aws_ebs_size | attribute: train | old: 10 | new: 15
+  block: locals > cluster_name > aws_ebs_size | attribute: prod | old: 10 | new: 15
+  block: locals > cluster_name > aws_ebs_size | attribute: default | old: 10 | new: 15
+
+Q381
+  block: v:web_node_count | attribute: default | old: 2 | new: 3
+
+Q455
+  block: locals > aws_az_count | attribute: prod | old: 3 | new: 4
+
+Q494
+  block: v:demo_instance_count | attribute: default | old: 0 | new: 1
+
+Q321
+  block: (empty) | attribute: client_count | old: 1 | new: 3
+
+Q130
+  block:  > widgets: >  | attribute: y | old: 0 | new: 12
+
+Q413
+  block: r:docker_container ethereum_miner | attribute: count | old: 2 | new: 0
+
+Q008
+  block: (empty) | attribute: master_count | old: 3 | new: 1
+  block: (empty) | attribute: master_count | old: 3 | new: 1
+
+Q124
+  block: module db | attribute: instances_no | old: 1 | new: 2
+
+Q526
+  block: r:local_file config | attribute: value | old: 0 | new: 587
+  block: v:datadog_enabled | attribute: default | old: 0 | new: false
+
+Q527
+  block: module ecs-cluster | attribute: desired_instances | old: 0 | new: 2
+  block: module ecs-cluster | attribute: max_instances | old: 0 | new: 8
+  block: module ecs-cluster | attribute: min_instances | old: 0 | new: 2
+
+Q387
+  block: v:web_node_count | attribute: default | old: 2 | new: 4
+
+Q403
+  block: r:aws_ecs_capacity_provider cluster_cp > auto_scaling_group_provider > managed_scaling | attribute: maximum_scaling_step_size | old: 100 | new: 1000
+  block: r:aws_ecs_capacity_provider cluster_cp > auto_scaling_group_provider > managed_scaling | attribute: target_capacity | old: 10 | new: 100
+
+Q039
+  block: v:trends > default | attribute: span_timeseries_transformer_cpu_limit | old: 500m | new: 2000m
+  block: v:trends > default | attribute: span_timeseries_transformer_memory_limit | old: 1500 | new: 1536
+
+Q267
+  block: locals > batch_coalescer_compute_environment_max_cpus | attribute: preprod | old: 100 | new: 650
+
+Q451
+  block: locals > cluster_name > worker_desired_capacity | attribute: default | old: 2 | new: 1
+  block: locals > cluster_name > worker_desired_capacity | attribute: train | old: 2 | new: 1
+
+Q342
+  block: v:dra_version | attribute: default | old: 4.11 | new: 4.12.0.10
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:dra_version | attribute: default | old: 4.11 | new: 4.12.0.10
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:dra_version | attribute: default | old: 4.11 | new: 4.12
+  block: v:sonar_version | attribute: default | old: 4.11 | new: 4.12
+
+Q524
+  block: v:instance_port | attribute: default | old: 8080 | new: 5000
+
+Q441
+  block: r:google_container_node_pool gke_nodes > autoscaling | attribute: max_node_count | old: 3 | new: 5
+  block: r:google_container_cluster gke > cluster_autoscaling > resource_limits | attribute: minimum | old: 1 | new: 2
+  block: r:google_container_cluster gke > cluster_autoscaling > resource_limits | attribute: minimum | old: 1 | new: 4
+  block: r:google_container_cluster gke > cluster_autoscaling > resource_limits | attribute: maximum | old: 1 | new: 24
+  block: r:google_container_cluster gke > cluster_autoscaling > resource_limits | attribute: maximum | old: 1 | new: 48
+
+Q508
+  block: (empty) | attribute: instances_per_az | old: 3 | new: 1
+
+Q377
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q264
+  block: r:aws_spot_fleet_request imagebuilder_worker_x86 | attribute: target_capacity | old: 1 | new: 0
+
+Q579
+  block: v:evil_minion_count | attribute: default | old: 200 | new: 500
+
+Q353
+  block: v:db_engine_version | attribute: default | old: 8.0 | new: 15.00
+
+Q051
+  block: v:haystack_index_store_worker_instance_type | attribute: default | old: r3.large.elasticsearch | new: i3.2xlarge.elasticsearch
+  block: v:haystack_index_store_instance_count | attribute: default | old: 3 | new: 8
+
+Q391
+  block: v:swarm-cluster-zones | attribute: default | old: 2 | new: 3
+  block: v:storage-cluster-zones | attribute: default | old: 2 | new: 3
+
+Q564
+  block: v:ubuntu_instance_count | attribute: default | old: 2 | new: 1
+
+END OF FILE 3 OF 6. 98 commits.

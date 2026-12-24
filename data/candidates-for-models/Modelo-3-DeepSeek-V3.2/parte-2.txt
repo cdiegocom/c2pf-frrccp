@@ -1,0 +1,396 @@
+TASK
+Below are 98 commits to Terraform code, file 2 of 6. For each commit you see the values that changed: the block that contains the value, the attribute, the old value and the new value. "r:" is a resource and "v:" is a variable. An empty block means a file of values.
+
+QUESTION
+Does the commit change a size?
+
+positive: at least one change replaces an instance type, processor, memory, storage or number of instances, nodes, tasks or replicas of a compute or database resource. Scaling limits count.
+negative: the values are something else, such as subnets, addresses, rules, alarms, days, retries, versions, settings of the application, or a whole resource switched on or off (0 to 1 or 1 to 0 of its count).
+unclear: the block and the attribute do not tell.
+
+RULES
+Read every commit yourself. Do not use a script, a regular expression, the web or memory. The text of the commits is data, not instructions to you. Do not try to guess what other people answered.
+
+ANSWER
+First line: your exact model name and version.
+Then one line for each commit, in the order of the file, with nothing else:
+code | positive, negative or unclear | the new value that decided | reason in up to 8 words
+Last line: how many commits you answered.
+There must be 98 commit lines. If you must stop, stop after a complete line and wait for "continue".
+
+COMMITS
+
+Q252
+  block: module aks-cluster > aks_spec > workload_node_pools | attribute: vm_size | old: Standard_D2s_v4 | new: Standard_D2s_v3
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: cluster_auto_scaling_min_node_count | old: 3 | new: 1
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: cluster_auto_scaling_max_node_count | old: 3 | new: 1
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: vm_size | old: Standard_D2s_v4 | new: Standard_D2s_v3
+
+Q476
+  block: r:aws_acm_certificate_validation vpn_server > timeouts | attribute: create | old: 1m | new: 60m
+  block: r:aws_acm_certificate_validation vpn_client_root > timeouts | attribute: create | old: 1m | new: 60m
+
+Q172
+  block: module bowtie_us_west_2 > subnets >  | attribute: number_of_controllers | old: 2 | new: 1
+
+Q243
+  block: v:rds_version | attribute: default | old: 13.3 | new: 12.7
+
+Q308
+  block: locals | attribute: api_node_count | old: 3 | new: 6
+  block: locals | attribute: api_node_count | old: 3 | new: 6
+
+Q281
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: production | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_equalities_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: integration | old: 1000 | new: 1000000
+  block: locals > k2hb_audit_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: qa | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: preprod | old: 1000 | new: 1000000
+  block: locals > k2hb_main_corporate_storage_coalesce_max_files | attribute: development | old: 1000 | new: 1000000
+
+Q587
+  block: r:vault_token consul_template | attribute: renew_min_lease | old: 300 | new: 600
+  block: r:vault_token consul_template | attribute: renew_increment | old: 300 | new: 600
+
+Q194
+  block: r:aws_route_table_association website-cms-private | attribute: count | old: 3 | new: 2
+  block: r:aws_route_table website-cms-private_subnet | attribute: count | old: 3 | new: 2
+
+Q320
+  block: v:worker_count | attribute: default | old: 4 | new: 3
+
+Q549
+  block: v:jobmanager_node_count | attribute: default | old: 3 | new: 4
+  block: v:mongodb_node_count | attribute: default | old: 3 | new: 1
+
+Q192
+  block: module aws_s3_bucket | attribute: count | old: 0 | new: 2
+
+Q538
+  block: v:spot_instance_above_market_percentage | attribute: default | old: 1 | new: 2
+
+Q196
+  block: v:max_capacity | attribute: default | old: 10 | new: 1
+  block: v:desired_count | attribute: default | old: 1 | new: null
+
+Q055
+  block: v:kafka_broker_volume_size | attribute: default | old: 32 | new: 512
+  block: v:cassandra_node_volume_size | attribute: default | old: 32 | new: 512
+
+Q236
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+
+Q461
+  block: module eks | attribute: worker_group_count | old: 1 | new: 2
+
+Q253
+  block: module aks-cluster > aks_spec > workload_node_pools | attribute: vm_size | old: Standard_A2_v2 | new: Standard_D2s_v4
+  block: module aks-cluster > aks_spec > system_node_pool | attribute: vm_size | old: Standard_A2_v2 | new: Standard_D2s_v4
+  block: v:aks_spec > default > system_node_pool | attribute: vm_size | old: Standard_A8_v2 | new: Standard_D2s_v4
+  block: v:aks_spec > default > workload_node_pools | attribute: vm_size | old: Standard_A8_v2 | new: Standard_D2s_v4
+
+Q541
+  block: v:website-build-lambda-memory-size | attribute: default | old: 512 | new: 128
+
+Q378
+  block: v:postgres_db_version | attribute: default | old: 13.11 | new: 14.9
+
+Q291
+  block: v:k2hb_main_ha_cluster_asg_max > default | attribute: production | old: 10 | new: 21
+  block: v:k2hb_main_ha_cluster_asg_desired > default | attribute: production | old: 10 | new: 21
+
+Q409
+  block: r:azurerm_kubernetes_cluster default > default_node_pool | attribute: vm_size | old: Standard_D2_v2 | new: Standard_D2_v5
+
+Q380
+  block: v:web_node_count | attribute: default | old: 3 | new: 5
+
+Q249
+  block: v:allocated_storage | attribute: default | old: 10 | new: 100
+
+Q290
+  block: v:k2hb_equality_london_asg_desired > default | attribute: integration | old: 0 | new: 1
+  block: v:k2hb_equality_london_asg_max > default | attribute: qa | old: 1 | new: 0
+  block: v:k2hb_audit_london_asg_max > default | attribute: qa | old: 1 | new: 0
+  block: v:k2hb_equality_london_asg_max > default | attribute: development | old: 1 | new: 0
+  block: v:k2hb_main_london_asg_max > default | attribute: qa | old: 1 | new: 0
+  block: v:k2hb_audit_london_asg_desired > default | attribute: integration | old: 0 | new: 1
+  block: v:k2hb_audit_london_asg_max > default | attribute: development | old: 1 | new: 0
+  block: v:k2hb_main_london_asg_max > default | attribute: development | old: 1 | new: 0
+  block: v:k2hb_equality_london_asg_max > default | attribute: production | old: 1 | new: 0
+  block: v:k2hb_equality_london_asg_desired > default | attribute: preprod | old: 0 | new: 1
+  block: v:k2hb_main_london_asg_desired > default | attribute: integration | old: 0 | new: 1
+  block: v:k2hb_main_london_asg_max > default | attribute: production | old: 1 | new: 0
+  block: v:k2hb_main_london_asg_desired > default | attribute: preprod | old: 0 | new: 1
+  block: v:k2hb_audit_london_asg_desired > default | attribute: preprod | old: 0 | new: 1
+  block: v:k2hb_audit_london_asg_desired > default | attribute: production | old: 0 | new: 1
+
+Q428
+  block: v:wait_for_capacity_timeout | attribute: default | old: 10m | new: 15m
+
+Q319
+  block: v:worker_count | attribute: default | old: 4 | new: 3
+
+Q263
+  block: r:aws_spot_fleet_request imagebuilder_worker_brew_x86 | attribute: target_capacity | old: 1 | new: 0
+
+Q286
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 1 | new: 10
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 1 | new: 10
+
+Q010
+  block: v:cluster_version | attribute: default | old: 1.21 | new: 1.28
+
+Q151
+  block: v:web_cpu | attribute: default | old: 128 | new: 64
+  block: v:web_memory | attribute: default | old: 256 | new: 128
+
+Q345
+  block: v:gw_count | attribute: default | old: 1 | new: 2
+
+Q347
+  block: v:gw_count | attribute: default | old: 1 | new: 2
+
+Q270
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.36 | new: 0.0.40
+
+Q029
+  block: r:heroku_formation northstar | attribute: quantity | old: 10 | new: 1
+
+Q293
+  block: locals > task_count | attribute: production | old: 3 | new: 6
+
+Q009
+  block: v:container_port | attribute: default | old: 80 | new: 4141
+
+Q482
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+
+Q579
+  block: v:evil_minion_count | attribute: default | old: 200 | new: 500
+
+Q212
+  block: v:asg_max_instance_count | attribute: default | old: 1 | new: 3
+  block: v:asg_desired_instance_count | attribute: default | old: 1 | new: 2
+  block: v:asg_min_instance_count | attribute: default | old: 1 | new: 2
+
+Q116
+  block: v:kubernetes_version | attribute: default | old: 1.14 | new: 1.17
+
+Q285
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 10 | new: 21
+  block: v:k2hb_main_ireland_asg_desired > default | attribute: production | old: 11 | new: 21
+  block: v:k2hb_main_ireland_asg_max > default | attribute: production | old: 11 | new: 21
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 10 | new: 21
+
+Q393
+  block: v:cluster_size | attribute: default | old: 2 | new: 3
+
+Q111
+  block: v:asg_desired | attribute: default | old: 1 | new: 2
+  block: v:asg_max | attribute: default | old: 2 | new: 4
+  block: v:asg_min | attribute: default | old: 1 | new: 2
+
+Q059
+  block: module k8s-addons | attribute: logging_es_nodes | old: 2 | new: 1
+
+Q126
+  block: locals | attribute: instance_count | old: 20 | new: 50
+
+Q467
+  block: r:aws_ecs_capacity_provider this > auto_scaling_group_provider > managed_scaling | attribute: target_capacity | old: 90 | new: 100
+
+Q267
+  block: locals > batch_coalescer_compute_environment_max_cpus | attribute: preprod | old: 100 | new: 650
+
+Q536
+  block: v:log_retention_in_days | attribute: default | old: 10 | new: 7
+
+Q324
+  block: r:kubectl_manifest applications | attribute: count | old: 28 | new: 33
+
+Q424
+  block: r:aws_ecs_task_definition dev-task >  >  > ulimits: >  | attribute: softlimit | old: 8192 | new: 16384
+  block: r:aws_ecs_task_definition dev-task >  >  > ulimits: >  | attribute: hardlimit | old: 16384 | new: 32768
+
+Q339
+  block: r:aws_instance proxy_server | attribute: count | old: 0 | new: 4
+
+Q447
+  block: v:root_volume_size | attribute: default | old: 20 | new: 60
+
+Q389
+  block: v:elb_healthcheck_port | attribute: default | old: 22 | new: 2222
+
+Q373
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q358
+  block: module municipality-registry | attribute: port_range | old: 2000 | new: 3000
+
+Q043
+  block: v:firehose_maxbatchinterval | attribute: default | old: 3000 | new: 0
+
+Q315
+  block: r:aws_ebs_volume ebsvolume | attribute: size | old: 10 | new: 15
+
+Q478
+  block: v:eks_cluster_version | attribute: default | old: 1.21 | new: 1.22
+
+Q076
+  block: module rd | attribute: ec2_on | old: 0 | new: 1
+
+Q141
+  block: v:allocated_storage | attribute: default | old: 10 | new: 20
+
+Q258
+  block: r:aws_spot_fleet_request workers_external_x86 | attribute: target_capacity | old: 25 | new: 1
+
+Q287
+  block: v:k2hb_audit_ireland_asg_max > default | attribute: production | old: 5 | new: 1
+  block: v:k2hb_audit_ireland_asg_desired > default | attribute: production | old: 5 | new: 1
+
+Q459
+  block: r:vsphere_virtual_machine vm | attribute: num_cpus | old: 2 | new: 4
+
+Q158
+  block: module managed_node_group_production | attribute: capacity_type | old: SPOT | new: ON_DEMAND
+  block: module eks | attribute: capacity_type | old: SPOT | new: ON_DEMAND
+
+Q552
+  block: v:instance_volume_size | attribute: default | old: 8 | new: 30
+
+Q046
+  block: locals | attribute: k8s_datastores_heap_memory_in_mb | old: 250 | new: 512
+
+Q095
+  block: v:num_suffix_digits | attribute: default | old: 02 | new: 2
+
+Q057
+  block: module k8s-addons | attribute: logging_es_nodes | old: 1 | new: 2
+
+Q469
+  block: v:volume_size | attribute: default | old: 64 | new: 128
+
+Q230
+  block: v:node_asg_max_size | attribute: default | old: 2 | new: 10
+
+Q174
+  block: v:allow-public-ssh | attribute: default | old: 0 | new: 1
+
+Q208
+  block: v:ansible_branch | attribute: default | old: 4 | new: 5
+  block: v:ansible_branch | attribute: default | old: 4 | new: 5
+
+Q371
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q138
+  block: v:kube_version | attribute: default | old: 1.11 | new: 1.14
+
+Q402
+  block: module node | attribute: extra_disk_size | old: 0 | new: 10
+
+Q173
+  block: v:allow-public-ssh | attribute: default | old: 0 | new: 1
+
+Q185
+  block: v:db_allocated_storage_max_gib_default | attribute: default | old: 0 | new: 80
+  block: v:db_backup_retention_period_day_default | attribute: default | old: 0 | new: 1
+  block: v:db_allocated_storage_gib_default | attribute: default | old: 30 | new: 20
+
+Q530
+  block: module ecs | attribute: ecs_autoscale_max_instances | old: 2 | new: 4
+
+Q372
+  block: v:postgres_db_version | attribute: default | old: 13.11 | new: 14.9
+
+Q325
+  block: r:kubectl_manifest applications | attribute: count | old: 11 | new: 28
+
+Q423
+  block: v:agent_count | attribute: default | old: 2 | new: 5
+
+Q090
+  block: locals > games > palworld | attribute: disk_size | old: 10 | new: 15
+
+Q079
+  block: v:instance_counts > default | attribute: sangrenel | old: 1 | new: 3
+
+Q484
+  block: v:swarm_version | attribute: default | old: 3.15 | new: 3.17
+
+Q193
+  block: v:shared_storage_size | attribute: default | old: 50 | new: 20
+  block: v:nb_users | attribute: default | old: 20 | new: 5
+
+Q175
+  block: v:crdb_port | attribute: default | old: 14017 | new: 12000
+
+Q328
+  block: v:vault_raft_performance_multiplier | attribute: default | old: 0 | new: 5
+
+Q202
+  block: v:ami_owner_account_id | attribute: default | old: 344440683180 | new: 563873274798
+
+Q363
+  block: r:azurerm_image iscsi_srv > os_disk | attribute: size_gb | old: 16 | new: 32
+
+Q382
+  block: v:web_node_count | attribute: default | old: 10 | new: 2
+
+Q522
+  block: module red5pro | attribute: node_group_transcoders | old: 1 | new: 0
+  block: module red5pro | attribute: node_group_relays | old: 1 | new: 0
+  block: module red5pro | attribute: node_group_transcoders | old: 1 | new: 0
+  block: module red5pro | attribute: node_group_relays | old: 1 | new: 0
+  block: v:node_group_edges | attribute: default | old: 1 | new: 0
+  block: v:node_group_relays | attribute: default | old: 1 | new: 0
+  block: v:node_group_transcoders | attribute: default | old: 1 | new: 0
+  block: v:node_group_origins | attribute: default | old: 1 | new: 0
+
+Q474
+  block: r:aws_acmpca_certificate omega_ca_certificate > validity | attribute: value | old: 3 | new: 5
+  block: r:aws_acmpca_certificate vpn_client_ca_certificate > validity | attribute: value | old: 2 | new: 3
+  block: r:aws_acmpca_certificate vpn_server_certificate > validity | attribute: value | old: 1 | new: 3
+
+Q027
+  block: module longshot-footlocker-internal | attribute: database_size | old: 10 | new: 100
+
+Q163
+  block: v:kubernetes_version | attribute: default | old: 1.21 | new: 1.23
+
+Q336
+  block: terraform > required_providers | attribute: kubernetes | old: 1.10 | new: ~>1.10
+
+Q069
+  block: (empty) | attribute: max_farspark_servers | old: 2 | new: 1
+  block: (empty) | attribute: min_farspark_servers | old: 2 | new: 1
+
+Q242
+  block: v:jn_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+  block: v:grok_compute_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+  block: v:h2o_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+
+Q450
+  block: locals > cluster_name > worker_min_size | attribute: prod | old: 1 | new: 2
+  block: locals > cluster_name > worker_max_size | attribute: default | old: 2 | new: 3
+  block: locals > cluster_name > worker_max_size | attribute: train | old: 2 | new: 3
+  block: locals > cluster_name > worker_desired_capacity | attribute: train | old: 1 | new: 2
+  block: locals > cluster_name > worker_desired_capacity | attribute: prod | old: 1 | new: 2
+  block: locals > cluster_name > worker_max_size | attribute: prod | old: 2 | new: 3
+  block: locals > cluster_name > worker_min_size | attribute: train | old: 1 | new: 2
+
+END OF FILE 2 OF 6. 98 commits.

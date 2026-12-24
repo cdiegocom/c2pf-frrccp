@@ -1,0 +1,100 @@
+ChatGPT (exact version not disclosed)
+Q332 | positive | 3 | Raises the autoscaling group's maximum instance count.
+Q236 | positive | 13 | Increases the number of master nodes.
+Q199 | negative | 90 | Changes the health check interval.
+Q404 | negative | desired_capacity | Changes which attribute Terraform ignores.
+Q535 | negative | desired_count,task_definition | Changes which service attributes Terraform ignores.
+Q225 | positive | Standard_DS2_v2 | Changes the Azure master VM type.
+Q371 | negative | 13.11 | Changes the PostgreSQL version.
+Q013 | positive | 1 | Raises desired and minimum node counts.
+Q399 | negative | 1.21 | Changes the Kubernetes version.
+Q502 | negative | 1.29 | Changes the EKS Kubernetes version.
+Q440 | positive | 0 | Lowers cluster autoscaling resource minimums.
+Q266 | positive | 1000 | Reduces the server's EBS volume size.
+Q040 | positive | 2000m | Raises CPU limits for multiple workloads.
+Q047 | negative | 3000 | Changes the maximum retry delay.
+Q336 | negative | ~>1.10 | Changes the Kubernetes provider version constraint.
+Q406 | positive | 0 | Lowers the baseline number of On-Demand instances.
+Q016 | positive | 64 | Increases root volume storage.
+Q320 | positive | 3 | Reduces the number of workers.
+Q472 | negative | 1 | Reduces NAT Elastic IP addresses, not compute.
+Q246 | positive | 10 | Reduces allocated database storage.
+Q147 | positive | 1 | Reduces the cluster's node count.
+Q470 | positive | 20 | Increases node disk storage.
+Q483 | negative | 3.17 | Changes the Swarm version.
+Q268 | negative | 0.0.46 | Changes the coalescer image version.
+Q075 | negative | 32 | Changes filesystem throughput, not storage size.
+Q581 | positive | 1024 | Increases the configured memory.
+Q547 | negative | 0 | Switches off the single instance resource.
+Q208 | negative | 5 | Changes the selected Ansible branch.
+Q419 | negative | 6 | Changes subnet sizing and availability zone count.
+Q143 | positive | 2 | Increases the desired frontend instance count.
+Q554 | positive | 30 | Increases volume storage.
+Q471 | negative | 1 | Changes the listener action order.
+Q100 | positive | 35 | Increases root volume storage.
+Q382 | positive | 2 | Reduces the number of web nodes.
+Q530 | positive | 4 | Raises the ECS autoscaling instance limit.
+Q495 | positive | 8 | Increases the EBS volume size.
+Q333 | positive | 20 | Increases the server's root volume size.
+Q229 | negative | 1.16 | Changes the cluster software version.
+Q065 | positive | 1 | Reduces Kubernetes workload replica counts.
+Q414 | negative | 1 | Reduces availability zones, not compute nodes.
+Q310 | positive | 10 | Increases the EBS volume size.
+Q021 | positive | 22 | Increases instance volume storage.
+Q068 | positive | 4750 | Lowers the batch compute vCPU limit.
+Q049 | positive | 1 | Reduces the number of MetricTank instances.
+Q010 | negative | 1.28 | Changes the cluster software version.
+Q500 | negative | 0 | Switches off the single RDS instance.
+Q259 | positive | 25 | Increases the Spot Fleet's target capacity.
+Q140 | positive | 512 | Increases Lambda memory.
+Q069 | positive | 1 | Lowers minimum and maximum server counts.
+Q437 | positive | n | Parameterizes desired, minimum, and maximum ASG capacity.
+Q262 | positive | 1 | Raises the Spot Fleet's target capacity.
+Q044 | positive | 400 | Raises the configured memory limit.
+Q330 | negative | 80 | Changes the server port.
+Q516 | unclear | 2 | The variable does not identify what's counted.
+Q290 | positive | 0 | Lowers autoscaling group maximum capacity.
+Q539 | negative | StorageV2 | Changes the Azure storage account kind.
+Q192 | negative | 2 | Changes bucket count, not allocated storage capacity.
+Q370 | negative | 14.9 | Changes the PostgreSQL version.
+Q232 | negative | 384 | Changes the certificate key length.
+Q172 | positive | 1 | Reduces the number of controllers.
+Q574 | positive | 1024 | Increases the configured memory.
+Q542 | positive | 128 | Reduces memory for the build Lambda.
+Q197 | negative | 0 | Changes the configured container port.
+Q060 | positive | 1 | Reduces the Elasticsearch node count.
+Q091 | negative | 12 | Changes an application hatching timer.
+Q017 | positive | 3 | Increases the number of master nodes.
+Q241 | positive | 512 | Reduces the container's CPU allocation.
+Q467 | negative | 100 | Changes target utilization, not a capacity limit.
+Q525 | positive | 256Mi | Changes a Datadog workload's memory setting.
+Q019 | negative | ON_DEMAND | Changes the instance purchasing model.
+Q282 | negative | 128000000 | Changes the application's coalescing size limit.
+Q480 | negative | 3.21 | Changes the Swarm version.
+Q175 | negative | 12000 | Changes the database port.
+Q346 | unclear | 1 | Gateway count does not identify resource type.
+Q250 | positive | 100 | Increases allocated storage capacity.
+Q504 | negative | 14.3 | Changes the database engine version.
+Q447 | positive | 60 | Increases root volume storage.
+Q572 | negative | 200 | Changes rollout percentages, not steady-state task count.
+Q078 | positive | 0 | Reduces the configured instance count from three.
+Q080 | negative | 600 | Changes a dimension, not compute capacity.
+Q372 | negative | 14.9 | Changes the PostgreSQL version.
+Q222 | positive | 2 | Changes master and etcd node counts.
+Q298 | negative | 1.28 | Changes the EKS Kubernetes version.
+Q468 | positive | 64 | Reduces volume storage.
+Q173 | negative | 1 | Enables public SSH access.
+Q568 | positive | 50 | Increases volume storage.
+Q410 | positive | Standard_D2_v2 | Changes the Kubernetes node pool VM type.
+Q586 | negative | 600 | Changes the time to live.
+Q134 | negative | 2 | Changes a generation identifier.
+Q319 | positive | 3 | Reduces the number of workers.
+Q582 | negative | 8080 | Changes the frontend port.
+Q107 | positive | 2048 | Increases the Lambda function's memory.
+Q514 | positive | 100 | Increases boot volume storage.
+Q375 | negative | -1 | Changes a session connection limit.
+Q146 | positive | 2 | Reduces the VM's CPU core count.
+Q402 | positive | 10 | Increases the node's extra disk capacity.
+Q476 | negative | 60m | Changes certificate validation timeouts.
+Q123 | unclear | 1 | Windows local could be a count or flag.
+98

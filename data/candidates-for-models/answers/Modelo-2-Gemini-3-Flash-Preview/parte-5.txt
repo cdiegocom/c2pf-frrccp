@@ -1,0 +1,102 @@
+GPT-4o-2024-05-13
+
+Q027 | positive | 100 | database storage size increased
+Q250 | positive | 100 | allocated storage increased
+Q488 | positive | 32 | maximum pods per node scaling limit
+Q138 | negative | 1.14 | kubernetes version changed
+Q492 | negative | https://storage.googleapis.com/istio-release/releases/1.4.4/ | helm repository version changed
+Q156 | positive | 100 | database allocated storage decreased
+Q428 | negative | 15m | wait timeout changed
+Q240 | positive | 1024 | container cpu increased
+Q476 | negative | 60m | certificate validation timeout changed
+Q010 | negative | 1.28 | cluster version changed
+Q163 | negative | 1.23 | kubernetes version changed
+Q181 | negative | 1 | resource switched on from 0 to 1
+Q499 | negative | 53 | dns port number changed
+Q334 | positive | 3 | desired and max scaling limits changed
+Q158 | negative | ON_DEMAND | capacity type setting changed
+Q583 | positive | 2 | autoscale desired instance count decreased
+Q513 | positive | 10 | boot volume size and instance count changed
+Q349 | negative | 4.14 | software version changed
+Q339 | negative | 4 | resource switched on from 0 to 4
+Q530 | positive | 4 | ecs autoscale max instances scaling limit
+Q105 | positive | 2 | cluster instance count increased
+Q019 | negative | ON_DEMAND | capacity type setting changed
+Q224 | positive | 1 | instance sizes and node counts changed
+Q318 | positive | 16 | maximum task count increased
+Q495 | positive | 8 | ebs volume size increased
+Q218 | positive | 1 | horizontal auto scaling max replicas
+Q030 | positive | 10 | heroku formation quantity increased
+Q443 | negative | 30 | idle timeout changed
+Q185 | positive | 20 | max and default db storage changed
+Q453 | positive | 2 | worker desired and max scaling limits
+Q292 | positive | 10 | asg max and desired instance counts
+Q170 | negative | 0 | resource count switched off 1 to 0
+Q207 | negative | 1024 | ingress rule port range changed
+Q263 | negative | 0 | target capacity switched off 1 to 0
+Q130 | negative | 12 | widget position coordinate changed
+Q260 | positive | 10 | spot fleet target capacity increased
+Q111 | positive | 2 | asg desired, max and min counts
+Q393 | positive | 3 | cluster size instance count increased
+Q212 | positive | 3 | asg max, desired and min counts
+Q066 | negative | 123456789012 | account id changed
+Q321 | positive | 3 | client instance count increased
+Q119 | positive | 1 | instance count decreased
+Q095 | negative | 2 | suffix digit setting changed
+Q496 | negative | 0 | wait time for cutover changed
+Q558 | positive | 2 | instance count increased
+Q043 | negative | 0 | max batch interval changed
+Q413 | negative | 0 | resource count switched off 2 to 0
+Q036 | positive | 300 | jvm memory and request limits increased
+Q523 | negative | 8080 | instance port number changed
+Q237 | positive | 1 | miner and masternode counts changed
+Q131 | negative | 30 | timeout value changed
+Q065 | positive | 1 | kubernetes replica count decreased
+Q068 | positive | 4750 | maximum vcpus scaling limit decreased
+Q060 | positive | 1 | logging elasticsearch node count decreased
+Q001 | positive | 1 | replica count decreased
+Q312 | positive | 10 | ebs volume size increased
+Q474 | negative | 5 | certificate validity period changed
+Q099 | positive | 3 | rds instance count increased
+Q235 | negative | 2 | sqs max receive count changed
+Q199 | negative | 90 | health check interval changed
+Q490 | negative | 900 | helm timeout changed
+Q560 | positive | 1 | primary node count decreased
+Q519 | positive | 256 | app count, memory and cpu changed
+Q021 | positive | 22 | instance volume storage size increased
+Q472 | negative | 1 | address count for eip changed
+Q029 | positive | 1 | heroku formation quantity decreased
+Q307 | positive | 1 | asg min size scaling limit
+Q042 | positive | 512 | jvm and container memory limits
+Q566 | negative | 22 | server port number changed
+Q563 | positive | 2 | instance count increased
+Q196 | positive | 1 | max capacity and desired count changed
+Q516 | unclear | 2 | variable count does not specify resource
+Q352 | negative | 15.00 | database engine version changed
+Q305 | negative | 1.0 | autoscaling policy target metric changed
+Q040 | positive | 1536 | cpu and memory limits changed
+Q359 | negative | 9002 | network security group port changed
+Q332 | positive | 3 | autoscaling group max size scaling limit
+Q463 | negative | 30 | cpu scaling threshold percentage changed
+Q473 | negative | 5 | address count for eip changed
+Q017 | positive | 3 | master node count increased
+Q188 | negative | 14 | retention period in days changed
+Q173 | negative | 1 | public ssh access flag changed
+Q522 | negative | 0 | node groups switched off 1 to 0
+Q502 | negative | 1.29 | eks cluster version changed
+Q268 | negative | 0.046 | storage coalescer image version changed
+Q090 | positive | 15 | disk storage size increased
+Q002 | positive | 3 | replica count increased
+Q470 | positive | 20 | node disk storage size increased
+Q052 | positive | 1 | logging nodes count decreased
+Q080 | negative | 600 | width and height dimensions changed
+Q147 | positive | 1 | cluster size instance count decreased
+Q342 | negative | 4.12.0.10 | software versions changed
+Q424 | negative | 16384 | task ulimit settings changed
+Q501 | negative | 1 | replicas switched on from 0 to 1
+Q399 | negative | 1.21 | kubernetes version changed
+Q102 | positive | 8 | ebs root volume size increased
+Q194 | negative | 2 | route table association count changed
+Q005 | negative | 0644 | file permission mode changed
+
+98 commits answered.

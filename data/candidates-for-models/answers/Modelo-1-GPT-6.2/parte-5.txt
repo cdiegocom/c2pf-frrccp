@@ -1,0 +1,100 @@
+ChatGPT (exact model version not provided)
+Q373 | negative | 13.11 | PostgreSQL version changes.
+Q383 | positive | 10 | Web node count increases.
+Q089 | positive | 44 | Enshrouded disk storage increases.
+Q138 | negative | 1.14 | Kubernetes version changes.
+Q073 | positive | 1 | Maximum server count increases.
+Q244 | negative | 13.3 | RDS engine version changes.
+Q033 | negative | amazon | Windows image owner changes.
+Q280 | positive | 20 | Production autoscaling group maximum increases.
+Q393 | positive | 3 | Cluster size increases.
+Q038 | positive | 250 | Detector memory request decreases.
+Q415 | positive | 10 | Instance root device storage increases.
+Q417 | positive | 8 | Instance root device storage increases.
+Q448 | positive | 60 | Admin root disk size increases.
+Q558 | positive | 2 | Instance count increases.
+Q303 | negative | 20.0 | Scaling metric target changes, not instance limits.
+Q575 | negative | 13.3 | PostgreSQL engine version changes.
+Q104 | positive | c4.large.elasticsearch | Elasticsearch instance class changes.
+Q170 | negative | 0 | Remote private agent groups switch off.
+Q549 | positive | 1 | MongoDB node count decreases.
+Q265 | positive | 8192 | Receiver memory allocation increases.
+Q365 | positive | 500 | Backup disk size increases.
+Q185 | positive | 20 | Allocated database storage decreases.
+Q103 | positive | 3 | Consul cluster grows to three nodes.
+Q531 | negative | 20 | Database throughput changes, not storage or replicas.
+Q499 | negative | 53 | DNS port changes.
+Q177 | positive | 5 | Compute instance count increases.
+Q219 | negative | SPOT | Node purchasing model changes, not size.
+Q351 | negative | 4.14 | DRA version changes.
+Q325 | negative | 28 | Counts Kubernetes manifests, not compute replicas.
+Q214 | negative | 1 | REST proxy and Kafka Connect switch on.
+Q395 | positive | 2 | Desired EC2 autoscaling capacity decreases.
+Q085 | positive | 2 | EKS worker group count increases.
+Q064 | negative | 8008 | Cleanup service port changes.
+Q159 | negative | SPOT | Node purchasing model changes, not size.
+Q108 | positive | 4 | Desired autoscaling group instance count increases.
+Q178 | positive | 2 | Compute instance count increases.
+Q551 | positive | 128849018880 | Worker and master volume storage increases.
+Q533 | negative | 1 | CloudWatch alarm evaluation periods decrease.
+Q132 | negative | 48 | Dashboard widget vertical position changes.
+Q429 | negative | 25 | PHP process manager setting changes.
+Q216 | negative | 0 | Bastion server switches off.
+Q289 | positive | 2 | London autoscaling group maximum increases.
+Q423 | positive | 5 | Agent count increases.
+Q076 | negative | 1 | EC2 enable flag switches on.
+Q070 | positive | 3 | Server scaling limits increase.
+Q304 | negative | 50.0 | Scaling metric targets change, not instance limits.
+Q257 | positive | 0 | Spot fleet target capacity decreases.
+Q318 | positive | 16 | Maximum task count increases.
+Q050 | positive | 50Gi | InfluxDB storage volume grows.
+Q456 | negative | 3 | Availability zone count changes, not node count.
+Q520 | positive | 200 | Edge node group capacity decreases.
+Q203 | negative | 60 | Time to live changes.
+Q018 | negative | 200 | Monthly SMS spending limit decreases.
+Q283 | positive | 20 | London autoscaling group desired capacity increases.
+Q573 | negative | 80 | Server port changes.
+Q308 | positive | 6 | API node count increases.
+Q466 | positive | 6 | Desired autoscaling capacity increases.
+Q032 | positive | Standard_D8s_v5 | Default node pool VM size changes.
+Q366 | positive | 1500 | Node data disk size increases.
+Q074 | negative | 1.26 | Cluster software version changes.
+Q444 | negative | 110 | Listener rule priority changes.
+Q388 | unclear | 3 | Unclear whether applications or replicas are counted.
+Q149 | positive | 8 | Storage volume size decreases.
+Q515 | negative | 443 | Listener port changes.
+Q238 | positive | 2 | Master node count decreases.
+Q007 | negative | 100 | Root volume IOPS change, not storage size.
+Q284 | positive | 0 | Autoscaling group capacity drops from fifteen.
+Q009 | negative | 4141 | Container port changes.
+Q427 | positive | 2G | Container memory increases.
+Q445 | positive | 20 | Minecraft EBS volume grows.
+Q211 | positive | 3 | Instance count increases.
+Q416 | negative | 5 | Availability zone count changes.
+Q316 | positive | 10 | EBS volume size decreases.
+Q157 | positive | 5 | Bamboo build agent count decreases.
+Q492 | negative | https://storage.googleapis.com/istio-release/releases/1.4.4/ | Istio Helm repository release URL changes.
+Q548 | negative | 1 | Security group rule count decreases.
+Q015 | positive | 3 | EC2 instance count decreases.
+Q012 | positive | 6000 | EBS disk size increases.
+Q212 | positive | 3 | Autoscaling maximum instance count increases.
+Q279 | positive | 20 | London autoscaling group maximum increases.
+Q442 | negative | 600 | Health check grace period increases.
+Q420 | negative | 6 | Availability zone count changes, not node count.
+Q202 | negative | 563873274798 | AMI owner account changes.
+Q106 | positive | 512 | Lambda function memory decreases.
+Q120 | positive | 6 | EC2 instance count increases.
+Q407 | positive | 100 | Baseline on-demand compute capacity increases.
+Q567 | negative | 15 | Image lifecycle policy count threshold increases.
+Q478 | negative | 1.22 | EKS cluster version changes.
+Q412 | positive | 1 | Blockchain node count decreases.
+Q380 | positive | 5 | Web node count increases.
+Q355 | positive | m6i.large | Compute instance type changes.
+Q118 | negative | 1.30 | Cluster software version changes.
+Q329 | negative | 5 | Vault Raft performance tuning parameter changes.
+Q011 | positive | 2 | ASM flash storage capacity decreases.
+Q422 | negative | 8 | Network CIDR bit count changes.
+Q394 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | CNI plugin URL is not compute sizing.
+Q220 | negative | 0444 | Certificate file permissions change.
+Q433 | positive | 4 | Desired web service task count increases.
+98

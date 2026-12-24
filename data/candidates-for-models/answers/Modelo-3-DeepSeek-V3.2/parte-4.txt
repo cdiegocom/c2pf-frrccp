@@ -1,0 +1,100 @@
+AI Assistant v1.0
+Q245 | positive | 1024 | CPU and memory increase
+Q001 | positive | 1 | replicas count change
+Q101 | positive | 30 | storage size change
+Q211 | positive | 3 | instance count change
+Q271 | negative | 0.0.36 | version update
+Q491 | negative | 1.14 | version update
+Q224 | positive | Standard_D2 | VM size change
+Q098 | positive | 4 | instance count change
+Q134 | unclear | 2 | generation change, unclear if size
+Q434 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | URL change, not size
+Q468 | positive | 64 | storage size change
+Q584 | positive | 2 | drive count change
+Q167 | positive | 2 | replicas count change
+Q565 | negative | 60 | time setting change
+Q419 | negative | 6 | AZ count change, not compute
+Q524 | negative | 5000 | port change
+Q199 | negative | 90 | time interval change
+Q071 | positive | 1 | server count change
+Q337 | positive | 1 | replicas count change
+Q426 | negative | 12345678910 | account ID change
+Q361 | unclear | 20% | partition change, unclear if size
+Q497 | negative | 180 | retention days change
+Q475 | negative | 2 | EIP count change, not compute
+Q005 | negative | 0644 | file mode change
+Q583 | positive | 2 | autoscale desired count change
+Q235 | negative | 2 | queue setting change
+Q407 | positive | 100 | on-demand capacity change
+Q144 | negative | 80 | port change
+Q248 | negative | 14.9 | version update
+Q444 | negative | 110 | rule priority change
+Q031 | negative | 11.4 | version update
+Q130 | negative | 12 | widget position change
+Q149 | positive | 8 | storage size change
+Q214 | negative | 1 | turning on resource, count 0 to 1
+Q398 | negative | 2 | hop limit change
+Q092 | negative | 10 | application setting change
+Q240 | positive | 1024 | CPU change
+Q427 | positive | 2G | memory change
+Q551 | positive | 128849018880 | storage size change
+Q075 | positive | 32 | throughput capacity change
+Q545 | negative | 300 | time setting change
+Q403 | positive | 1000 | scaling limit change
+Q401 | positive | 3 | instance count change
+Q257 | negative | 0 | turning off resource, count 1 to 0
+Q413 | negative | 0 | turning off resource, count 2 to 0
+Q094 | positive | 500,15 | storage size change
+Q119 | positive | 1 | instance count change
+Q233 | positive | 2 | instance count change
+Q338 | negative | 0 | turning off resource, count 4 to 0
+Q362 | unclear | 20% | partition change, unclear if size
+Q449 | positive | 15 | storage size change
+Q295 | negative | 0 | turning off resource, count 3 to 0
+Q216 | negative | 0 | turning off resource, count 1 to 0
+Q244 | negative | 13.3 | version update
+Q462 | positive | 10 | scaling limit change
+Q368 | negative | 14.9 | version update
+Q033 | negative | amazon | image owner change
+Q533 | negative | 1 | monitoring setting change
+Q086 | positive | 1 | node count change
+Q080 | negative | 600 | display dimension change
+Q195 | negative | 10 | image retention count change
+Q260 | positive | 10 | instance count change
+Q486 | negative | 0 | turning off resource, limit 1 to 0
+Q455 | negative | 4 | AZ count change
+Q205 | negative | 6 | branch change
+Q580 | positive | 1024 | memory change
+Q014 | positive | 2 | node count change
+Q012 | positive | 6000 | storage size change
+Q411 | positive | standard_d2as_v5 | VM size change
+Q040 | positive | 2000m | CPU/memory limit change
+Q238 | positive | 2 | node count change
+Q581 | positive | 1024 | memory change
+Q385 | positive | 2 | node count change
+Q133 | positive | 2 | task count change
+Q030 | positive | 10 | dyno count change
+Q367 | negative | 16.1 | version update
+Q314 | positive | 17 | storage size change
+Q470 | positive | 20 | storage size change
+Q503 | negative | 1.30 | version update
+Q213 | unclear | 38100 | service parameter change, unclear
+Q074 | negative | 1.26 | version update
+Q346 | negative | 1 | gateway count change, not compute
+Q489 | negative | 1h0m0s | time setting change
+Q273 | negative | 0.0.33 | version update
+Q453 | positive | 2 | worker desired capacity change
+Q154 | positive | 1Gi | memory request change
+Q067 | positive | 2 | desired capacity change
+Q442 | negative | 600 | time setting change
+Q178 | positive | 2 | instance count change
+Q054 | negative | 6.0 | version update
+Q219 | negative | SPOT | capacity type change
+Q288 | positive | 5 | ASG size change
+Q108 | positive | 4 | ASG desired change
+Q221 | positive | Standard_D2_v2 | VM size change
+Q500 | negative | 0 | turning off resource, count 1 to 0
+Q254 | positive | Standard_A2_v2 | VM size change
+Q412 | positive | 1 | node count change
+Q548 | negative | 1 | security group rule count change
+98

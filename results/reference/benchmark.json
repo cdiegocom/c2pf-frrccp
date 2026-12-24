@@ -1,0 +1,215 @@
+{
+ "cases": 320,
+ "first": {
+  "tp": 93,
+  "fp": 10,
+  "fn": 67,
+  "tn": 150,
+  "precision": 0.9029126213592233,
+  "recall": 0.58125,
+  "f1": 0.7072243346007605
+ },
+ "combined": {
+  "tp": 130,
+  "fp": 30,
+  "fn": 30,
+  "tn": 130,
+  "precision": 0.8125,
+  "recall": 0.8125,
+  "f1": 0.8125
+ },
+ "operators": {
+  "instance_type": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "database_class": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "processor": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "memory": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "bare_count": {
+   "label": "size",
+   "cases": 10,
+   "first": 0,
+   "combined": 10
+  },
+  "scaling_limits": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "disk_size": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "default_of_variable": {
+   "label": "size",
+   "cases": 10,
+   "first": 1,
+   "combined": 10
+  },
+  "map_by_environment": {
+   "label": "size",
+   "cases": 10,
+   "first": 0,
+   "combined": 10
+  },
+  "module_argument": {
+   "label": "size",
+   "cases": 10,
+   "first": 2,
+   "combined": 10
+  },
+  "several_resources": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "mixed_with_configuration": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "renamed_variable": {
+   "label": "size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "conditional_expression": {
+   "label": "size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "one_line_object": {
+   "label": "size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "value_inside_json": {
+   "label": "size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "tag": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "description": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "provider_version": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "network_port": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "comment": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "reformatting": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "rename_keeping_value": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "value_moved_to_a_variable": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "reordered_blocks": {
+   "label": "not size",
+   "cases": 10,
+   "first": 10,
+   "combined": 10
+  },
+  "number_of_subnets": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 10
+  },
+  "retention": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "health_check": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "alarm_threshold": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "image_or_release": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "on_or_off": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 0
+  },
+  "application_setting": {
+   "label": "not size",
+   "cases": 10,
+   "first": 0,
+   "combined": 10
+  }
+ }
+}

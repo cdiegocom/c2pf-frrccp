@@ -1,0 +1,102 @@
+GPT-4o-2024-05-13
+
+Q548 | negative | 1 | changes number of security rules, not compute
+Q106 | positive | 512 | replaces memory size of lambda function
+Q529 | positive | 4 | changes number of instances
+Q449 | positive | 15 | changes EBS storage size
+Q098 | positive | 4 | changes instance count and volume sizes
+Q531 | positive | 20 | changes DynamoDB read and write capacity units
+Q398 | negative | 2 | changes network hop limit setting
+Q064 | negative | 8008 | changes application port number
+Q115 | negative | 0.07 | changes spot instance pricing limit
+Q568 | positive | 50 | changes volume storage size
+Q234 | positive | 3 | changes number of elasticsearch instances
+Q261 | positive | 5 | changes target capacity of spot fleet
+Q425 | negative | 16384 | changes OS ulimits, not compute resource size
+Q127 | positive | 20 | changes instance count
+Q202 | negative | 563873274798 | changes AWS account ID
+Q580 | positive | 1024 | replaces memory size value
+Q151 | positive | 64 | replaces CPU and memory size values
+Q161 | negative | 4.0 | changes database version
+Q015 | positive | 3 | changes number of instances
+Q357 | positive | 4 | changes scaling limit for max instances
+Q101 | positive | 30 | changes root volume storage size
+Q528 | positive | 5 | changes number of instances
+Q179 | positive | 5 | changes RDS storage size
+Q559 | positive | 20 | changes allocated storage size
+Q537 | negative | 3 | changes spot market price percentage
+Q134 | negative | 2 | changes a version or generation counter
+Q223 | positive | Standard_D2_v2 | replaces compute instance types
+Q545 | negative | 300 | changes health check timer
+Q085 | positive | 2 | changes worker group count
+Q128 | positive | 40 | changes database storage size
+Q112 | positive | 1024 | changes container memory and cpu
+Q132 | negative | 48 | changes dashboard widget coordinates
+Q149 | positive | 8 | changes volume storage size
+Q585 | positive | 1 | changes number of processor cores
+Q049 | positive | 1 | changes number of instances
+Q208 | negative | 5 | changes version or branch name
+Q403 | positive | 1000 | changes scaling step size and target capacity
+Q067 | positive | 2 | changes auto scaling group size limits
+Q326 | negative | 11 | changes count of kubernetes manifests
+Q206 | negative | centos8 | changes version or branch name
+Q273 | negative | 0.033 | changes image version
+Q515 | negative | 443 | changes listener port number
+Q070 | positive | 3 | changes server scaling limits
+Q505 | negative | 50000 | changes application buffer size
+Q254 | positive | Standard_A2_v2 | changes instance type and node count
+Q565 | negative | 60 | changes health check timer
+Q457 | negative | 9 | changes number of subnets
+Q104 | positive | c4.large.elasticsearch | replaces instance type
+Q078 | positive | 20 | changes number of workers
+Q205 | negative | 6 | changes version or branch name
+Q303 | positive | 20.0 | changes scaling target value
+Q411 | positive | standard_d2as_v5 | replaces instance type
+Q221 | positive | Standard_D2_v2 | replaces instance types
+Q059 | positive | 1 | changes number of nodes
+Q191 | negative | 1.24 | changes kubernetes version
+Q432 | negative | desired_count,task_definition,revision | changes lifecycle ignore settings
+Q175 | negative | 12000 | changes port number
+Q436 | negative | 80 | changes port number
+Q409 | positive | Standard_D2_v5 | replaces instance type
+Q338 | negative | 0 | resource switched off from 4 to 0
+Q375 | negative | -1 | changes connection limit and db version
+Q360 | positive | 4096 | replaces memory size value
+Q142 | positive | 1 | changes server count
+Q491 | negative | 1.14 | changes kubernetes version
+Q526 | negative | false | changes boolean and file content settings
+Q441 | positive | 5 | changes autoscaling node count limits
+Q561 | positive | 2 | changes number of nodes
+Q365 | positive | 500 | changes disk storage size
+Q190 | positive | 5 | changes max scaling capacity
+Q498 | negative | 180 | changes lambda timeout setting
+Q244 | negative | 13.3 | changes database version
+Q553 | negative | 10000 | changes application rate limit
+Q450 | positive | 2 | changes scaling limits and desired capacity
+Q264 | negative | 0 | resource switched off from 1 to 0
+Q213 | unclear | 38100 | attribute and block do not define size
+Q348 | negative | 4.15 | changes version
+Q448 | positive | 60 | changes root storage size
+Q415 | positive | 10 | changes root device storage size
+Q551 | positive | 128849018880 | changes volume storage size
+Q186 | negative | 14 | changes retention days
+Q291 | positive | 21 | changes auto scaling group size limits
+Q374 | negative | 14.9 | changes database version
+Q567 | negative | 15 | changes number of images to retain
+Q152 | negative | 65535 | changes OS ulimits
+Q405 | negative | desired_count | changes lifecycle ignore settings
+Q302 | positive | 30.0 | changes scaling target value
+Q222 | positive | 2 | changes master, etcd and worker counts
+Q582 | negative | 8080 | changes port number
+Q397 | positive | r6a.xlarge,r6a.2xlarge,r6a.4xlarge,r6a.9xlarge | replaces instance types
+Q479 | negative | 1.21 | changes cluster version
+Q086 | positive | 1 | changes node count
+Q380 | positive | 5 | changes node count
+Q573 | negative | 80 | changes port number
+Q159 | negative | SPOT | changes capacity type, not size
+Q053 | positive | m4.large.elasticsearch | replaces instance type
+Q378 | negative | 14.9 | changes database version
+Q317 | positive | 15 | changes volume storage size
+Q389 | negative | 2222 | changes port number
+
+98 commits answered.

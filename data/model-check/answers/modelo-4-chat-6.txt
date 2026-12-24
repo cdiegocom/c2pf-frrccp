@@ -1,0 +1,12 @@
+File 6 | DeepSeek-V3.2
+P035 | no | | | | terraform/gcp/userdata.tf
+P097 | yes | both | c5.large | m4.large | modules/logs/main.tf
+P045 | yes | down | 9 | 9 | aws/modules/vpc/variables.tf
+P002 | no | | | | platform-azure/master.tf
+P079 | no | | | | variables.tf
+P044 | yes | up | 1 | 2 | ecs_service_counter.tf
+P016 | no | | | | aws/rancher.tfvars
+P089 | no | | | | test/fixtures/organizational/main.tf
+P100 | no | | | | src/terraform/main.tf
+P052 | no | | | | variables.tf
+10 commits read in full; NOT READ: none

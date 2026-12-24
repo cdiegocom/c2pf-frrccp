@@ -1,0 +1,400 @@
+model,id,answer1,answer2,old,new,literal,exchange,path
+GPT-6.2,P037,yes,down,1,0,1,1,
+GPT-6.2,P055,yes,up,9,18,1,1,
+GPT-6.2,P023,yes,down,t2.medium,t2.micro,1,1,
+GPT-6.2,P033,no,,,,,,
+GPT-6.2,P036,no,,,,,,
+GPT-6.2,P083,no,,,,,,
+GPT-6.2,P063,no,,,,,,
+GPT-6.2,P064,no,,,,,,
+GPT-6.2,P013,yes,down,5120,4096,1,1,
+GPT-6.2,P017,no,,,,,,
+GPT-6.2,P049,yes,down,t3a.large,t3a.medium,1,1,
+GPT-6.2,P070,no,,,,,,
+GPT-6.2,P078,no,,,,,,
+GPT-6.2,P100,no,,,,,,
+GPT-6.2,P062,yes,down,3,1,1,1,
+GPT-6.2,P003,yes,up,c5.2xlarge,m5.2xlarge,1,1,
+GPT-6.2,P032,no,,,,,,
+GPT-6.2,P020,no,,,,,,
+GPT-6.2,P039,no,,,,,,
+GPT-6.2,P085,no,,,,,,
+GPT-6.2,P019,no,,,,,,
+GPT-6.2,P066,yes,down,c5d.4xlarge,t3.large,1,1,
+GPT-6.2,P035,no,,,,,,
+GPT-6.2,P005,yes,unclear,t2.micro,t3.micro,1,1,
+GPT-6.2,P076,yes,up,3,5,1,1,
+GPT-6.2,P088,yes,both,256,512,1,1,
+GPT-6.2,P086,no,,,,,,
+GPT-6.2,P018,no,,,,,,
+GPT-6.2,P027,yes,up,t2.micro,t2.medium,1,1,
+GPT-6.2,P095,no,,,,,,
+GPT-6.2,P053,no,,,,,,
+GPT-6.2,P071,no,,,,,,
+GPT-6.2,P068,no,,,,,,
+GPT-6.2,P081,no,,,,,,
+GPT-6.2,P046,no,,,,,,
+GPT-6.2,P089,no,,,,,,
+GPT-6.2,P094,yes,up,t2.micro,t2.large,1,1,
+GPT-6.2,P047,yes,up,512,1024,1,1,
+GPT-6.2,P022,no,,,,,,
+GPT-6.2,P087,yes,up,128,512,1,1,
+GPT-6.2,P040,no,,,,,,
+GPT-6.2,P010,no,,,,,,
+GPT-6.2,P045,no,,,,,,
+GPT-6.2,P012,no,,,,,,
+GPT-6.2,P024,yes,both,0,6,1,1,
+GPT-6.2,P051,no,,,,,,
+GPT-6.2,P034,no,,,,,,
+GPT-6.2,P029,no,,,,,,
+GPT-6.2,P072,yes,down,8,3,1,1,
+GPT-6.2,P091,no,,,,,,
+GPT-6.2,P073,no,,,,,,
+GPT-6.2,P058,yes,both,31796436575B,"[""32.9GB"",""32.64GB""]",1,1,
+GPT-6.2,P011,no,,,,,,
+GPT-6.2,P065,no,,,,,,
+GPT-6.2,P092,yes,down,512,256,1,1,
+GPT-6.2,P074,no,,,,,,
+GPT-6.2,P093,no,,,,,,
+GPT-6.2,P098,no,,,,,,
+GPT-6.2,P038,yes,up,t2.micro,t3.medium,1,1,
+GPT-6.2,P060,no,,,,,,
+GPT-6.2,P004,no,,,,,,
+GPT-6.2,P028,yes,down,1,0,1,1,
+GPT-6.2,P090,yes,up,t3.micro,t3.medium,1,1,
+GPT-6.2,P031,no,,,,,,
+GPT-6.2,P054,yes,up,t2.micro,t2.medium,1,1,
+GPT-6.2,P030,yes,down,2,1,1,1,
+GPT-6.2,P043,yes,up,256,512,1,1,
+GPT-6.2,P009,no,,,,,,
+GPT-6.2,P006,no,,,,,,
+GPT-6.2,P067,no,,,,,,
+GPT-6.2,P041,no,,,,,,
+GPT-6.2,P048,yes,up,0,1,1,1,
+GPT-6.2,P084,no,,,,,,
+GPT-6.2,P080,yes,down,2,0,1,1,
+GPT-6.2,P061,yes,up,t3.xlarge,m5.2xlarge,1,1,
+GPT-6.2,P014,no,,,,,,
+GPT-6.2,P015,no,,,,,,
+GPT-6.2,P025,no,,,,,,
+GPT-6.2,P079,no,,,,,,
+GPT-6.2,P057,yes,unclear,t2.micro,t3.micro,1,1,
+GPT-6.2,P097,yes,up,8,20,1,1,
+GPT-6.2,P069,yes,down,m5.xlarge,t2.micro,1,1,
+GPT-6.2,P016,no,,,,,,
+GPT-6.2,P056,no,,,,,,
+GPT-6.2,P044,yes,up,1,2,1,1,
+GPT-6.2,P077,yes,unclear,t2.micro,t3a.micro,1,1,
+GPT-6.2,P002,no,,,,,,
+GPT-6.2,P042,no,,,,,,
+GPT-6.2,P021,yes,down,t3.2xlarge,t3.xlarge,1,1,
+GPT-6.2,P099,yes,unclear,db.m5,db.r5.large,1,1,
+GPT-6.2,P007,yes,unclear,t3.medium,t2.medium,1,1,
+GPT-6.2,P059,no,,,,,,
+GPT-6.2,P075,no,,,,,,
+GPT-6.2,P050,no,,,,,,
+GPT-6.2,P008,yes,up,t2.micro,t3.small,1,1,
+GPT-6.2,P001,no,,,,,,
+GPT-6.2,P052,no,,,,,,
+GPT-6.2,P082,no,,,,,,
+GPT-6.2,P096,no,,,,,,
+GPT-6.2,P026,no,,,,,,
+Gemini 3 Flash Preview,P056,no,,,,,,
+Gemini 3 Flash Preview,P026,no,,,,,,
+Gemini 3 Flash Preview,P039,no,,,,,,
+Gemini 3 Flash Preview,P065,no,,,,,,
+Gemini 3 Flash Preview,P012,no,,,,,,
+Gemini 3 Flash Preview,P047,yes,up,512,1024,1,1,
+Gemini 3 Flash Preview,P015,no,,,,,,
+Gemini 3 Flash Preview,P067,no,,,,,,
+Gemini 3 Flash Preview,P088,yes,both,t3.micro,t2.micro,1,1,
+Gemini 3 Flash Preview,P051,no,,,,,,
+Gemini 3 Flash Preview,P054,yes,up,t2.micro,t2.medium,1,1,
+Gemini 3 Flash Preview,P011,no,,,,,,
+Gemini 3 Flash Preview,P024,yes,both,0,6,1,1,
+Gemini 3 Flash Preview,P098,no,,,,,,
+Gemini 3 Flash Preview,P014,no,,,,,,
+Gemini 3 Flash Preview,P043,yes,both,1024,512,1,1,
+Gemini 3 Flash Preview,P036,no,,,,,,
+Gemini 3 Flash Preview,P068,no,,,,,,
+Gemini 3 Flash Preview,P025,no,,,,,,
+Gemini 3 Flash Preview,P064,no,,,,,,
+Gemini 3 Flash Preview,P030,yes,down,2,1,1,1,
+Gemini 3 Flash Preview,P027,yes,up,t2.micro,t2.medium,1,1,
+Gemini 3 Flash Preview,P085,no,,,,,,
+Gemini 3 Flash Preview,P070,no,,,,,,
+Gemini 3 Flash Preview,P033,no,,,,,,
+Gemini 3 Flash Preview,P083,no,,,,,,
+Gemini 3 Flash Preview,P003,yes,unclear,c5.2xlarge,m5.2xlarge,1,1,
+Gemini 3 Flash Preview,P044,yes,up,1,2,1,1,
+Gemini 3 Flash Preview,P096,no,,,,,,
+Gemini 3 Flash Preview,P005,yes,unclear,t2.micro,t3.micro,1,1,
+Gemini 3 Flash Preview,P049,yes,down,t3a.large,t3a.medium,1,1,
+Gemini 3 Flash Preview,P095,no,,,,,,
+Gemini 3 Flash Preview,P031,no,,,,,,
+Gemini 3 Flash Preview,P079,no,,,,,,
+Gemini 3 Flash Preview,P087,no,,,,,,
+Gemini 3 Flash Preview,P023,yes,down,t2.medium,t2.micro,1,1,
+Gemini 3 Flash Preview,P061,yes,unclear,t3.xlarge,m5.2xlarge,1,1,
+Gemini 3 Flash Preview,P059,no,,,,,,
+Gemini 3 Flash Preview,P048,yes,up,0,1,1,1,
+Gemini 3 Flash Preview,P077,yes,unclear,t2.micro,t3a.micro,1,1,
+Gemini 3 Flash Preview,P058,yes,up,31796436575B,32.9GB,1,1,
+Gemini 3 Flash Preview,P010,no,,,,,,
+Gemini 3 Flash Preview,P074,no,,,,,,
+Gemini 3 Flash Preview,P022,no,,,,,,
+Gemini 3 Flash Preview,P078,no,,,,,,
+Gemini 3 Flash Preview,P029,no,,,,,,
+Gemini 3 Flash Preview,P041,no,,,,,,
+Gemini 3 Flash Preview,P053,no,,,,,,
+Gemini 3 Flash Preview,P091,no,,,,,,
+Gemini 3 Flash Preview,P052,no,,,,,,
+Gemini 3 Flash Preview,P042,no,,,,,,
+Gemini 3 Flash Preview,P081,no,,,,,,
+Gemini 3 Flash Preview,P004,no,,,,,,
+Gemini 3 Flash Preview,P034,no,,,,,,
+Gemini 3 Flash Preview,P009,no,,,,,,
+Gemini 3 Flash Preview,P020,no,,,,,,
+Gemini 3 Flash Preview,P063,no,,,,,,
+Gemini 3 Flash Preview,P055,yes,up,9,18,1,1,
+Gemini 3 Flash Preview,P040,no,,,,,,
+Gemini 3 Flash Preview,P021,yes,down,t3.2xlarge,t3.xlarge,1,1,
+Gemini 3 Flash Preview,P076,yes,up,3,5,1,1,
+Gemini 3 Flash Preview,P100,no,,,,,,
+Gemini 3 Flash Preview,P037,yes,down,1,0,1,1,
+Gemini 3 Flash Preview,P057,yes,unclear,t2.micro,t3.micro,1,1,
+Gemini 3 Flash Preview,P071,no,,,,,,
+Gemini 3 Flash Preview,P017,no,,,,,,
+Gemini 3 Flash Preview,P082,no,,,,,,
+Gemini 3 Flash Preview,P038,yes,up,t2.micro,t3.medium,1,1,
+Gemini 3 Flash Preview,P066,yes,down,c5d.4xlarge,t3.large,1,1,
+Gemini 3 Flash Preview,P062,yes,down,3,1,1,1,
+Gemini 3 Flash Preview,P028,yes,down,1,0,1,1,
+Gemini 3 Flash Preview,P016,no,,,,,,
+Gemini 3 Flash Preview,P080,yes,down,2,0,1,1,
+Gemini 3 Flash Preview,P050,no,,,,,,
+Gemini 3 Flash Preview,P084,no,,,,,,
+Gemini 3 Flash Preview,P075,no,,,,,,
+Gemini 3 Flash Preview,P099,yes,unclear,db.m5,db.r5.large,1,1,
+Gemini 3 Flash Preview,P090,yes,up,t3.micro,t3.medium,1,1,
+Gemini 3 Flash Preview,P001,no,,,,,,
+Gemini 3 Flash Preview,P006,no,,,,,,
+Gemini 3 Flash Preview,P089,no,,,,,,
+Gemini 3 Flash Preview,P018,no,,,,,,
+Gemini 3 Flash Preview,P013,yes,down,5120,4096,1,1,
+Gemini 3 Flash Preview,P002,no,,,,,,
+Gemini 3 Flash Preview,P019,no,,,,,,
+Gemini 3 Flash Preview,P069,yes,down,m5.xlarge,t2.micro,1,1,
+Gemini 3 Flash Preview,P097,yes,both,c5.large,m4.large,1,1,
+Gemini 3 Flash Preview,P092,yes,down,512,256,1,1,
+Gemini 3 Flash Preview,P093,no,,,,,,
+Gemini 3 Flash Preview,P046,no,,,,,,
+Gemini 3 Flash Preview,P045,no,,,,,,
+Gemini 3 Flash Preview,P007,yes,down,t3.medium,t2.medium,1,1,
+Gemini 3 Flash Preview,P008,yes,up,t2.micro,t3.small,1,1,
+Gemini 3 Flash Preview,P073,no,,,,,,
+Gemini 3 Flash Preview,P035,no,,,,,,
+Gemini 3 Flash Preview,P086,no,,,,,,
+Gemini 3 Flash Preview,P032,no,,,,,,
+Gemini 3 Flash Preview,P094,yes,up,t2.micro,t2.large,1,1,
+Gemini 3 Flash Preview,P060,no,,,,,,
+Gemini 3 Flash Preview,P072,yes,down,8,3,1,1,
+DeepSeek-V3.2,P086,no,,,,,,1
+DeepSeek-V3.2,P033,no,,,,,,1
+DeepSeek-V3.2,P074,no,,,,,,1
+DeepSeek-V3.2,P053,no,,,,,,1
+DeepSeek-V3.2,P058,yes,both,"""31796436575B""","[""32.9GB"",""32.64GB""]",1,1,1
+DeepSeek-V3.2,P083,no,,,,,,1
+DeepSeek-V3.2,P022,no,,,,,,1
+DeepSeek-V3.2,P021,yes,down,t3.2xlarge,t3.xlarge,1,1,1
+DeepSeek-V3.2,P075,no,,,,,,1
+DeepSeek-V3.2,P054,yes,up,t2.micro,t2.medium,1,1,1
+DeepSeek-V3.2,P096,no,,,,,,1
+DeepSeek-V3.2,P037,yes,down,1,0,1,1,1
+DeepSeek-V3.2,P051,yes,up,db.t2.small,db.t3.medium,1,1,1
+DeepSeek-V3.2,P055,yes,up,9,18,1,1,1
+DeepSeek-V3.2,P063,no,,,,,,1
+DeepSeek-V3.2,P065,no,,,,,,1
+DeepSeek-V3.2,P015,no,,,,,,1
+DeepSeek-V3.2,P059,no,,,,,,1
+DeepSeek-V3.2,P038,yes,up,t2.micro,t3.medium,1,1,1
+DeepSeek-V3.2,P014,no,,,,,,1
+DeepSeek-V3.2,P084,no,,,,,,1
+DeepSeek-V3.2,P081,no,,,,,,1
+DeepSeek-V3.2,P091,no,,,,,,1
+DeepSeek-V3.2,P008,yes,unclear,t2.micro,t3.small,1,1,1
+DeepSeek-V3.2,P009,no,,,,,,1
+DeepSeek-V3.2,P068,no,,,,,,1
+DeepSeek-V3.2,P071,yes,up,2,2,1,0,1
+DeepSeek-V3.2,P032,no,,,,,,1
+DeepSeek-V3.2,P098,no,,,,,,1
+DeepSeek-V3.2,P003,yes,unclear,c5.2xlarge,m5.2xlarge,1,1,1
+DeepSeek-V3.2,P078,no,,,,,,1
+DeepSeek-V3.2,P049,yes,down,t3a.large,t3a.medium,1,1,1
+DeepSeek-V3.2,P069,yes,down,m5.xlarge,t2.micro,1,1,1
+DeepSeek-V3.2,P099,yes,unclear,db.m5,db.r5.large,1,1,1
+DeepSeek-V3.2,P026,no,,,,,,1
+DeepSeek-V3.2,P031,no,,,,,,1
+DeepSeek-V3.2,P020,no,,,,,,1
+DeepSeek-V3.2,P028,yes,down,1,0,1,1,1
+DeepSeek-V3.2,P041,no,,,,,,1
+DeepSeek-V3.2,P093,no,,,,,,1
+DeepSeek-V3.2,P087,no,,,,,,1
+DeepSeek-V3.2,P018,no,,,,,,1
+DeepSeek-V3.2,P060,no,,,,,,1
+DeepSeek-V3.2,P042,no,,,,,,1
+DeepSeek-V3.2,P029,no,,,,,,1
+DeepSeek-V3.2,P012,no,,,,,,1
+DeepSeek-V3.2,P034,no,,,,,,1
+DeepSeek-V3.2,P077,yes,unclear,t2.micro,t3a.micro,1,1,1
+DeepSeek-V3.2,P043,yes,both,total_memory = 1024,total_memory = 512,1,1,1
+DeepSeek-V3.2,P024,yes,both,"asg_desired_capacity  = ""0""","asg_desired_capacity  = ""6""",1,1,1
+DeepSeek-V3.2,P072,yes,down,default = 8,default = 3,1,1,1
+DeepSeek-V3.2,P070,no,,,,,,1
+DeepSeek-V3.2,P025,no,,,,,,1
+DeepSeek-V3.2,P039,no,,,,,,1
+DeepSeek-V3.2,P057,yes,up,"default     = ""t2.micro""","default     = ""t3.micro""",1,1,1
+DeepSeek-V3.2,P056,no,,,,,,1
+DeepSeek-V3.2,P007,yes,unclear,t3.medium,t2.20xlarge,0,0,1
+DeepSeek-V3.2,P030,yes,down,2,1,1,1,1
+DeepSeek-V3.2,P040,no,,,,,,1
+DeepSeek-V3.2,P067,no,,,,,,1
+DeepSeek-V3.2,P088,yes,both,t3.micro,t2.micro,1,1,1
+DeepSeek-V3.2,P066,yes,down,c5d.4xlarge,t3.large,1,1,1
+DeepSeek-V3.2,P050,yes,up,0,1,1,0,1
+DeepSeek-V3.2,P001,no,,,,,,1
+DeepSeek-V3.2,P061,yes,unclear,t3.xlarge,m5.2xlarge,1,1,1
+DeepSeek-V3.2,P076,yes,up,3,5,1,1,1
+DeepSeek-V3.2,P019,no,,,,,,1
+DeepSeek-V3.2,P082,no,,,,,,1
+DeepSeek-V3.2,P048,yes,up,0,1,1,1,1
+DeepSeek-V3.2,P023,yes,down,t2.medium,t2.micro,1,1,1
+DeepSeek-V3.2,P036,no,,,,,,1
+DeepSeek-V3.2,P013,yes,down,5120,4096,1,1,1
+DeepSeek-V3.2,P080,yes,down,2,0,1,1,1
+DeepSeek-V3.2,P047,yes,up,512,1024,1,1,1
+DeepSeek-V3.2,P035,no,,,,,,1
+DeepSeek-V3.2,P097,yes,both,c5.large,m4.large,1,1,1
+DeepSeek-V3.2,P045,yes,down,9,9,1,0,1
+DeepSeek-V3.2,P002,no,,,,,,1
+DeepSeek-V3.2,P079,no,,,,,,1
+DeepSeek-V3.2,P044,yes,up,1,2,1,1,1
+DeepSeek-V3.2,P016,no,,,,,,1
+DeepSeek-V3.2,P089,no,,,,,,1
+DeepSeek-V3.2,P100,no,,,,,,1
+DeepSeek-V3.2,P052,no,,,,,,1
+DeepSeek-V3.2,P017,no,,,,,,1
+DeepSeek-V3.2,P095,no,,,,,,1
+DeepSeek-V3.2,P006,no,,,,,,1
+DeepSeek-V3.2,P046,no,,,,,,1
+DeepSeek-V3.2,P073,no,,,,,,1
+DeepSeek-V3.2,P005,yes,unclear,t2.micro,t3.micro,1,1,1
+DeepSeek-V3.2,P010,no,,,,,,1
+DeepSeek-V3.2,P092,yes,down,512,256,1,1,1
+DeepSeek-V3.2,P004,no,,,,,,1
+DeepSeek-V3.2,P085,no,,,,,,1
+DeepSeek-V3.2,P094,yes,up,t2.micro,t2.large,1,1,1
+DeepSeek-V3.2,P011,no,,,,,,1
+DeepSeek-V3.2,P090,yes,up,t3.micro,t3.medium,1,1,1
+DeepSeek-V3.2,P027,yes,up,t2.micro,t2.medium,1,1,1
+DeepSeek-V3.2,P062,yes,down,3,1,1,1,1
+DeepSeek-V3.2,P064,no,,,,,,1
+Grok 4.5,P001,no,,,,,,
+Grok 4.5,P021,yes,down,t3.2xlarge,t3.xlarge,1,1,
+Grok 4.5,P056,no,,,,,,
+Grok 4.5,P025,no,,,,,,
+Grok 4.5,P052,no,,,,,,
+Grok 4.5,P086,no,,,,,,
+Grok 4.5,P033,no,,,,,,
+Grok 4.5,P015,no,,,,,,
+Grok 4.5,P029,no,,,,,,
+Grok 4.5,P014,no,,,,,,
+Grok 4.5,P072,yes,down,8,3,1,1,
+Grok 4.5,P079,no,,,,,,
+Grok 4.5,P017,no,,,,,,
+Grok 4.5,P073,no,,,,,,
+Grok 4.5,P042,no,,,,,,
+Grok 4.5,P005,yes,unclear,t2.micro,t3.micro,1,1,
+Grok 4.5,P054,yes,up,t2.micro,t2.medium,1,1,
+Grok 4.5,P016,no,,,,,,
+Grok 4.5,P035,no,,,,,,
+Grok 4.5,P095,no,,,,,,
+Grok 4.5,P030,yes,down,2,1,1,1,
+Grok 4.5,P080,yes,down,2,0,1,1,
+Grok 4.5,P062,yes,down,3,1,1,1,
+Grok 4.5,P051,no,,,,,,
+Grok 4.5,P031,no,,,,,,
+Grok 4.5,P059,no,,,,,,
+Grok 4.5,P060,no,,,,,,
+Grok 4.5,P008,yes,unclear,t2.micro,t3.small,1,1,
+Grok 4.5,P041,no,,,,,,
+Grok 4.5,P076,yes,up,3,5,1,1,
+Grok 4.5,P067,no,,,,,,
+Grok 4.5,P070,no,,,,,,
+Grok 4.5,P071,no,,,,,,
+Grok 4.5,P013,yes,down,5120,4096,1,1,
+Grok 4.5,P064,no,,,,,,
+Grok 4.5,P011,no,,,,,,
+Grok 4.5,P036,no,,,,,,
+Grok 4.5,P003,yes,unclear,c5.2xlarge,m5.2xlarge,1,1,
+Grok 4.5,P074,no,,,,,,
+Grok 4.5,P083,no,,,,,,
+Grok 4.5,P020,no,,,,,,
+Grok 4.5,P099,no,,,,,,
+Grok 4.5,P065,no,,,,,,
+Grok 4.5,P010,no,,,,,,
+Grok 4.5,P100,no,,,,,,
+Grok 4.5,P085,no,,,,,,
+Grok 4.5,P018,no,,,,,,
+Grok 4.5,P040,no,,,,,,
+Grok 4.5,P068,no,,,,,,
+Grok 4.5,P049,yes,down,t3a.large,t3a.medium,1,1,
+Grok 4.5,P023,no,,,,,,
+Grok 4.5,P088,no,,,,,,
+Grok 4.5,P006,yes,down,4,2,1,0,
+Grok 4.5,P092,no,,,,,,
+Grok 4.5,P047,no,,,,,,
+Grok 4.5,P078,yes,up,t3.micro,t3.small,0,0,
+Grok 4.5,P002,no,,,,,,
+Grok 4.5,P055,no,,,,,,
+Grok 4.5,P027,no,,,,,,
+Grok 4.5,P044,no,,,,,,
+Grok 4.5,P091,no,,,,,,
+Grok 4.5,P038,no,,,,,,
+Grok 4.5,P007,yes,down,100,50,1,0,
+Grok 4.5,P066,no,,,,,,
+Grok 4.5,P019,no,,,,,,
+Grok 4.5,P084,no,,,,,,
+Grok 4.5,P012,no,,,,,,
+Grok 4.5,P050,yes,up,t2.micro,t2.small,0,0,
+Grok 4.5,P075,no,,,,,,
+Grok 4.5,P028,no,,,,,,
+Grok 4.5,P093,no,,,,,,
+Grok 4.5,P004,no,,,,,,
+Grok 4.5,P061,yes,down,8,4,1,0,
+Grok 4.5,P026,no,,,,,,
+Grok 4.5,P089,no,,,,,,
+Grok 4.5,P043,no,,,,,,
+Grok 4.5,P069,no,,,,,,
+Grok 4.5,P022,no,,,,,,
+Grok 4.5,P057,no,,,,,,
+Grok 4.5,P034,yes,unclear,t3.medium,t3a.medium,0,0,
+Grok 4.5,P096,no,,,,,,
+Grok 4.5,P009,no,,,,,,
+Grok 4.5,P048,no,,,,,,
+Grok 4.5,P081,no,,,,,,
+Grok 4.5,P037,yes,up,1,2,1,0,
+Grok 4.5,P024,no,,,,,,
+Grok 4.5,P058,no,,,,,,
+Grok 4.5,P090,no,,,,,,
+Grok 4.5,P032,no,,,,,,
+Grok 4.5,P077,no,,,,,,
+Grok 4.5,P046,yes,down,t3.large,t3.medium,0,0,
+Grok 4.5,P098,no,,,,,,
+Grok 4.5,P053,no,,,,,,
+Grok 4.5,P087,no,,,,,,
+Grok 4.5,P039,no,,,,,,
+Grok 4.5,P063,yes,up,2,3,1,0,
+Grok 4.5,P045,no,,,,,,
+Grok 4.5,P094,no,,,,,,
+Grok 4.5,P082,no,,,,,,

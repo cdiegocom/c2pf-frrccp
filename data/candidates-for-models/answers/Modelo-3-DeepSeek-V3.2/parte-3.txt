@@ -1,0 +1,100 @@
+gpt-4o-mini-2024-07-18
+Q241 | negative | 512 | CPU limit change, not size
+Q562 | positive | 1 | reduced instance count
+Q050 | positive | 50Gi | increased storage volume
+Q021 | positive | 22 | increased volume size
+Q063 | positive | 3 | increased master count
+Q082 | negative | 1.12 | cluster version upgrade
+Q418 | negative | 4 | CIDR bits change, not size
+Q326 | positive | 11 | increased count of manifests
+Q333 | positive | 20 | increased root volume size
+Q318 | positive | 16 | increased max tasks
+Q283 | positive | 20 | changed ASG desired capacity
+Q268 | negative | 0.0.46 | image version update
+Q201 | negative | 563873274798 | changed AMI owner account
+Q261 | positive | 5 | increased target capacity
+Q122 | negative | 0 | changed Windows flag
+Q394 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | CNI plugin URL unchanged
+Q511 | positive | 1 | reduced instance count
+Q463 | negative | 30 | CPU threshold for scaling
+Q396 | negative | c5n.xlarge,c5n.2xlarge,c5n.4xlarge,c5n.9xlarge | instance type list format
+Q135 | negative | 2 | generation version change
+Q553 | negative | 10000 | rate limit change
+Q492 | negative | https://storage.googleapis.com/istio-release/releases/1.4.4/ | Helm repo URL change
+Q392 | positive | 2 | reduced cluster size
+Q340 | negative | 4.13 | DRA version update
+Q365 | positive | 500 | increased disk size
+Q085 | positive | 2 | increased worker group count
+Q404 | negative | desired_capacity | ignore changes attribute
+Q064 | negative | 8008 | changed cleanup port
+Q109 | positive | 3 | increased ASG desired count
+Q284 | positive | 0 | reduced ASG desired to zero
+Q129 | positive | 3 | increased scaling adjustment
+Q355 | positive | m6i.large | changed instance type
+Q051 | positive | 8 | increased instance count
+Q331 | negative | 0002 | cost center tag change
+Q386 | positive | 8 | increased node count
+Q228 | positive | 1 | reduced service desired count
+Q203 | negative | 60 | TTL change
+Q381 | positive | 3 | increased node count
+Q487 | positive | 3 | increased random string count
+Q537 | negative | 3 | spot instance percentage change
+Q077 | negative | 1.00 | budget limit change
+Q507 | positive | 55 | increased RDS size
+Q544 | positive | 1 | reduced app count
+Q568 | positive | 50 | increased volume size
+Q550 | negative | 3.8 | Python version change
+Q348 | negative | 4.15 | DRA version update
+Q183 | positive | 3 | increased replicas
+Q512 | positive | 100 | increased volume size
+Q272 | negative | 0.0.35 | image version update
+Q072 | positive | 2 | increased min and max servers
+Q406 | positive | 0 | reduced on-demand base capacity
+Q509 | positive | 25 | increased volume size
+Q217 | positive | 1 | increased instance count
+Q473 | positive | 5 | increased EIP count
+Q024 | positive | 3 | increased ASG min and desired
+Q520 | positive | 20 | reduced node group capacity
+Q278 | negative | 0.0.19 | image version update
+Q112 | positive | 1024 | increased CPU and memory
+Q310 | positive | 10 | increased EBS volume size
+Q294 | positive | 3 | increased task count
+Q379 | positive | 3 | reduced node count
+Q265 | positive | 8192 | increased memory
+Q266 | positive | 1000 | reduced EBS volume size
+Q168 | negative | 8080 | changed container and host ports
+Q215 | positive | 0 | reduced instance count for services
+Q136 | positive | 100 | increased RDS storage
+Q313 | positive | 15 | reduced EBS volume size
+Q301 | positive | 1 | reduced instance count
+Q561 | positive | 2 | reduced primary node count
+Q577 | negative | 8443 | changed container port
+Q566 | negative | 22 | changed server port
+Q454 | positive | 2 | reduced worker min size
+Q575 | negative | 13.3 | PostgreSQL engine version
+Q255 | positive | 100 | increased DB storage
+Q573 | negative | 80 | changed server port
+Q056 | positive | 2 | increased ES nodes
+Q170 | positive | 0 | reduced agent counts to zero
+Q060 | positive | 1 | reduced ES nodes
+Q572 | negative | 200 | deployment percent change
+Q505 | negative | 50000 | buffer size change
+Q535 | negative | desired_count,task_definition | ignore changes attribute
+Q099 | positive | 3 | increased RDS instance count
+Q200 | positive | 6 | increased worker count
+Q458 | negative | 11 | subnet count change
+Q065 | positive | 1 | reduced replicas
+Q357 | positive | 4 | increased max instances
+Q370 | negative | 14.9 | PostgreSQL version update
+Q514 | positive | 100 | increased volume size
+Q274 | negative | 0.0.32 | image version update
+Q015 | positive | 3 | reduced instance count
+Q359 | negative | 9002 | security rule port change
+Q048 | positive | 250Mi | increased memory limit
+Q189 | negative | 14 | retention days change
+Q521 | negative | 20.04 | Ubuntu version change
+Q157 | positive | 5 | reduced agent count
+Q560 | positive | 1 | reduced primary node count
+Q198 | negative | 10.45 | VPC CIDR change
+Q387 | positive | 4 | increased node count
+98

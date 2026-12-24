@@ -1,0 +1,101 @@
+ChatGPT (exact model version unavailable)
+Q528 | positive | 5 | EC2 instance count increases.
+Q094 | positive | 500,15 | External EC2 volume sizes change.
+Q196 | positive | 1 | Maximum scaling capacity decreases.
+Q043 | negative | 0 | Firehose batch interval changes.
+Q589 | positive | 32 | Bastion volume size increases.
+Q235 | negative | 2 | Queue redrive receive limit changes.
+Q248 | negative | 14.9 | Engine version changes.
+Q171 | negative | 1 | VPC quarter tag changes.
+Q067 | positive | 6 | Maximum scaling size increases.
+Q588 | negative | 5 | Health check timeout changes.
+Q326 | negative | 11 | Counts application manifests, not compute replicas.
+Q144 | negative | 80 | Container ingress port changes.
+Q529 | positive | 4 | EC2 instance count increases.
+Q299 | negative | 1.27 | EKS cluster version changes.
+Q421 | negative | 2 | Availability zone count changes.
+Q331 | negative | 0002 | Cost center tag changes.
+Q408 | positive | 50 | On-demand instance base capacity increases.
+Q314 | positive | 17 | EBS volume size increases.
+Q557 | positive | 2 | Desired capacity and scaling bounds increase.
+Q110 | positive | 5 | Auto Scaling group maximum increases.
+Q137 | positive | 1024 | CPU allocation increases.
+Q571 | positive | 50 | Maximum allocated storage increases.
+Q485 | negative | 0.04 | Spot bid price changes.
+Q292 | positive | 10 | Main cluster scaling maximum increases.
+Q317 | positive | 15 | EBS volume size increases.
+Q348 | negative | 4.15 | DRA version changes.
+Q479 | negative | 1.21 | EKS cluster version changes.
+Q136 | positive | 100 | RDS allocated storage increases.
+Q090 | positive | 15 | Palworld disk size increases.
+Q001 | positive | 1 | Replica count decreases.
+Q168 | negative | 8080 | Container and host ports change.
+Q358 | negative | 3000 | Port range changes.
+Q428 | negative | 15m | Capacity wait timeout changes.
+Q165 | negative | 1.21 | EKS version changes.
+Q498 | negative | 180 | Scale-up Lambda timeout changes.
+Q086 | positive | 1 | HAProxy node count decreases.
+Q237 | positive | 3 | Masternode count increases.
+Q166 | positive | 2 | Kubernetes deployment replica count decreases.
+Q460 | positive | 1 | Elasticsearch cluster instance count decreases.
+Q328 | negative | 5 | Vault Raft performance setting changes.
+Q062 | positive | 2 | Cassandra node instance count increases.
+Q254 | positive | Standard_A2_v2 | AKS node pool VM type changes.
+Q105 | positive | 2 | Cluster instance counts increase.
+Q511 | positive | 10 | Standard boot volume shrinks.
+Q432 | negative | desired_count,task_definition,revision | Lifecycle ignore list changes, not task count.
+Q031 | negative | 11.4 | ArcGIS version changes.
+Q523 | negative | 8080 | Instance port changes.
+Q343 | positive | 150 | Gateway EBS disk size increases.
+Q312 | positive | 10 | EBS volume size increases.
+Q364 | positive | 200 | SAP HANA backup storage size decreases.
+Q163 | negative | 1.23 | Kubernetes version changes.
+Q022 | negative | 2012 | Windows version changes.
+Q227 | negative | 80 | Container port changes.
+Q294 | positive | 3 | Task count increases from zero to three.
+Q517 | unclear | 1 | Variable does not identify what is counted.
+Q349 | negative | 4.14 | DRA version changes.
+Q179 | positive | 5 | RDS storage increases.
+Q004 | positive | 2 | Tectonic worker count decreases.
+Q544 | unclear | 1 | App count does not explicitly identify tasks.
+Q512 | positive | 100 | Standard boot volume size increases.
+Q126 | positive | 50 | Instance count increases.
+Q311 | positive | 1 | EBS volume size decreases.
+Q077 | negative | 1.00 | Budget limit changes.
+Q206 | negative | centos8 | Ansible branch changes.
+Q386 | positive | 8 | Web node count increases.
+Q501 | negative | 1 | Zero to one switches replicas on.
+Q459 | positive | 4 | Virtual machine CPU count increases.
+Q287 | positive | 1 | Audit group scaling maximum decreases.
+Q020 | positive | 3 | EC2 instance count increases.
+Q487 | negative | 3 | Counts generated strings, not compute instances.
+Q359 | negative | 9002 | Security rule destination port changes.
+Q291 | positive | 21 | Main cluster scaling maximum increases.
+Q142 | positive | 1 | Server count decreases.
+Q261 | positive | 5 | Spot worker fleet target capacity increases.
+Q182 | negative | 500m | Same CPU allocation expressed in millicores.
+Q115 | negative | 0.07 | Maximum spot price changes.
+Q057 | positive | 2 | Logging Elasticsearch node count increases.
+Q024 | positive | 3 | Auto Scaling group minimum increases.
+Q461 | negative | 2 | Counts worker groups, not worker nodes.
+Q141 | positive | 20 | Allocated storage increases.
+Q379 | positive | 3 | Web node count decreases.
+Q367 | negative | 16.1 | PostgreSQL version changes.
+Q151 | positive | 128 | Web memory allocation decreases.
+Q071 | positive | 1 | Server scaling limits decrease.
+Q215 | negative | 1 | Instance counts only toggle components on or off.
+Q113 | negative | 1.19 | Kubernetes version changes.
+Q234 | positive | 3 | OpenSearch cluster instance count increases.
+Q452 | positive | 1 | Worker minimum and desired capacity decrease.
+Q435 | negative | 8080 | API port changes.
+Q509 | positive | 25 | Standard boot volume size increases.
+Q563 | positive | 2 | Ubuntu instance count increases.
+Q295 | positive | 0 | Task count drops from three to zero.
+Q154 | positive | 2Gi | Memory limit increases.
+Q426 | negative | 12345678910 | AWS account identifier changes.
+Q409 | positive | Standard_D2_v5 | Kubernetes node pool VM type changes.
+Q570 | positive | 20 | Maximum allocated storage decreases.
+Q477 | positive | 3 | EKS node group desired size decreases.
+Q053 | positive | m4.large.elasticsearch | Elasticsearch master instance type changes.
+Q584 | unclear | 4 | Compute setting does not identify its units.
+99

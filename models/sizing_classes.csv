@@ -1,0 +1,51 @@
+group,characteristic,layer,c2pf1.small,c2pf1.medium,c2pf1.large
+Reliability,Availability,Networking,"99%, 1 AZ","99.9%, 2 AZs","99.99%, 3 AZs"
+Reliability,Availability,Computing,VM for compute,"VM for compute, containers","VM for compute, orchestrated containers"
+Reliability,Availability,Database,VM database,"Managed service DB, multi-AZ","Managed service DB, multi-AZ + read replica"
+Reliability,Availability,Front-end,CDN,"CDN, origin failover","CDN, origin failover"
+Reliability,Availability,Caching,"1 node, in-memory","1 node, in-memory","2 nodes, in-memory"
+Reliability,Adaptability,Networking,1 AZ,2 AZs,3 AZs
+Reliability,Adaptability,Computing,Vertical scaling,"Horizontal scaling, ASG","Horizontal scaling, ASG"
+Reliability,Adaptability,Database,VM database,"Managed service DB, multi-AZ","Managed service DB, multi-AZ + read replica"
+Reliability,Adaptability,Front-end,"3,600 TTL","1,800 TTL",900 TTL
+Reliability,Adaptability,Caching,"3,600 TTL","1,800 TTL",900 TTL
+Reliability,Observability,Networking,"Network logs, 7 days","Network logs, 30 days","Network logs, 90 days"
+Reliability,Observability,Computing,"CPU, mem., storage, 7 days","CPU, mem., storage, 30 days","CPU, mem., storage, 90 days"
+Reliability,Observability,Database,"CPU, mem., storage, 7 days","CPU, mem., storage, 30 days","CPU, mem., storage, 90 days"
+Reliability,Observability,Front-end,"Health + latency, 7 days","Health + latency, 30 days","Health + latency, 90 days"
+Reliability,Observability,Caching,"Mem., storage, 7 days","Mem., storage, 30 days","Mem., storage, 90 days"
+Reliability,Security,Networking,Private/public subnets,Private/public subnets,Private/public subnets
+Reliability,Security,Computing,Encryption at rest,Encryption at rest,Encryption at rest
+Reliability,Security,Database,Encryption at rest,Encryption at rest,Encryption at rest
+Reliability,Security,Front-end,Encryption in transit,Encryption in transit,Encryption in transit
+Reliability,Security,Caching,Encryption at rest,Encryption at rest,Encryption at rest
+Reliability,Disaster recovery,Networking,Single region,Single region,Multi-region
+Reliability,Disaster recovery,Computing,"VM snapshots, 1/day, last 3 days, 1 last month","VM snapshots, 2/day, last 4 days, 1 last month","VM snapshots, 4/day, last 5 days, 1 last month"
+Reliability,Disaster recovery,Database,"DB-on-VM snapshots, 1/day, last 3 days, 1 last month","Managed DB snapshot, 1/day, last 7 days, 1 last month",Managed DB snapshot (last 7 days) + PITR
+Reliability,Disaster recovery,Front-end,CDN,CDN,CDN
+Reliability,Disaster recovery,Caching,"1 node, in-memory","1 node, in-memory","2 nodes, in-memory"
+Performance,Latency,Networking,Over 100 ms,40-100 ms,Under 40 ms
+Performance,Latency,Computing,General purpose instances,General purpose instances,"General purpose instances, large flavor"
+Performance,Latency,Database,General purpose instances,General purpose instances,"General purpose instances, large flavor"
+Performance,Latency,Front-end,Over 100 ms,40-100 ms,Under 40 ms
+Performance,Latency,Caching,Up to 5 Gbps,Up to 5 Gbps,Up to 5 Gbps
+Performance,Scaling,Networking,1 AZ,2 AZs,3 AZs
+Performance,Scaling,Computing,1-2 nodes,4-8 nodes,8-16 nodes
+Performance,Scaling,Database,"VM DB, single node","Managed service DB, multi-AZ","Managed service DB, multi-AZ + read replica"
+Performance,Scaling,Front-end,CDN,CDN,CDN
+Performance,Scaling,Caching,"1 node, in-memory","1 node, in-memory","2 nodes, in-memory"
+Performance,Capacity,Networking,Up to 5 Gbps,Up to 5 Gbps,Up to 5 Gbps
+Performance,Capacity,Computing,"2 vCPUs, 2 GB RAM","2 vCPUs, 4 GB RAM","2 vCPUs, 8 GB RAM"
+Performance,Capacity,Database,"2 vCPUs, 2 GB RAM","2 vCPUs, 4 GB RAM","2 vCPUs, 8 GB RAM"
+Performance,Capacity,Front-end,Up to 10 Gbps,Up to 10 Gbps,Up to 10 Gbps
+Performance,Capacity,Caching,"2 vCPUs, 2 GB RAM","2 vCPUs, 4 GB RAM","2 vCPUs, 8 GB RAM"
+Performance,Storage,Networking,1 AZ,2 AZs,3 AZs
+Performance,Storage,Computing,10 GB SSD general purpose,50 GB SSD general purpose,100 GB SSD general purpose
+Performance,Storage,Database,50 GB SSD general purpose,100 GB SSD general purpose,200 GB SSD IOPS
+Performance,Storage,Front-end,"3,600 TTL","1,800 TTL",900 TTL
+Performance,Storage,Caching,"3,600 TTL","1,800 TTL",900 TTL
+Performance,Warm-up,Networking,1 AZ,2 AZs,3 AZs
+Performance,Warm-up,Computing,Virtual machines,Containers,Orchestrated containers
+Performance,Warm-up,Database,Virtual machines,Managed service DB,Managed service DB
+Performance,Warm-up,Front-end,CDN,CDN,CDN
+Performance,Warm-up,Caching,"1 node, in-memory","1 node, in-memory","2 nodes, in-memory"

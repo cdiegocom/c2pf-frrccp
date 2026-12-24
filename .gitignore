@@ -1,0 +1,11 @@
+results/regenerated/
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+*.aux
+*.bbl
+*.blg
+*.log
+*.fls
+*.fdb_latexmk

@@ -1,0 +1,19 @@
+File 3 of 7 — Claude Opus 4.5 (claude-opus-4-5-20251101)
+P068 | no | | | | modules/aws/ecs-launch-configuration/variables.tf
+P071 | yes | up | 2 | 2 | variables.tf
+P032 | no | | | | terraform/deployments/govuk-publishing-platform/ecs_cluster.tf
+P098 | no | | | | outputs.tf
+P003 | yes | unclear | c5.2xlarge | m5.2xlarge | app-infrastructure/hpds-instance.tf
+P078 | no | | | | modules/managed-ad/variables.tf
+P049 | yes | down | t3a.large | t3a.medium | terraform/env/networking/env-var-ca-central1-dev.tfvars
+P069 | yes | down | m5.xlarge | t2.micro | main.tf
+P099 | yes | unclear | db.m5 | db.r5.large | v2/7 - rds.tf
+P026 | no | | | | main.tf
+P031 | no | | | | service/k3s/main.tf
+P020 | no | | | | class5/vpc.tf
+P028 | yes | down | 1 | 0 | terraform/aws/accounts/prod/fea_service.tf
+P041 | no | | | | main/service.template.tf
+P093 | no | | | | 04_eks_app_deploy/udr.tf
+P087 | no | | | | modules/ecs_cluster/variables.tf
+P018 | no | | | | variable.tf
+17 commits read in full; NOT READ: none

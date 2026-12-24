@@ -1,0 +1,77 @@
+[
+ {
+  "sent_at": "2026-12-24T18:12:10Z",
+  "http": 200,
+  "request": {
+   "model": "deepseek/deepseek-v3.2",
+   "reasoning": {
+    "enabled": true
+   },
+   "provider": {
+    "quantizations": [
+     "fp8"
+    ]
+   },
+   "max_tokens": 32000,
+   "seed": 20261224,
+   "usage": {
+    "include": true
+   }
+  },
+  "prompt_sha256": "994243aabedf0ca847aa88ae841ac1ffbf442c5b0838861a9731aad2754505a7",
+  "turn": 1,
+  "response": {
+   "object": "chat.completion",
+   "created": 1798135930,
+   "model": "deepseek/deepseek-v3.2",
+   "provider": "Featherless",
+   "system_fingerprint": "fp1-nst-nes",
+   "service_tier": null,
+   "choices": [
+    {
+     "index": 0,
+     "logprobs": null,
+     "finish_reason": "stop",
+     "native_finish_reason": "stop",
+     "message": {
+      "role": "assistant",
+      "content": "claude-3-5-sonnet-20241022\nQ252 | positive | Standard_D2s_v3 | vm_size changed\nQ476 | negative | 60m | timeout increase\nQ172 | positive | 1 | number_of_controllers reduced\nQ243 | negative | 12.7 | database version change\nQ308 | positive | 6 | api_node_count increased\nQ281 | negative | 1000000 | max files setting\nQ587 | negative | 600 | token renewal settings\nQ194 | negative | 2 | route table count reduced\nQ320 | positive | 3 | worker_count reduced\nQ549 | positive | 1 | mongodb_node_count reduced\nQ192 | negative | 2 | bucket count from 0 to 2\nQ538 | negative | 2 | spot instance price percentage\nQ196 | positive | 1 | max_capacity reduced\nQ055 | positive | 512 | volume size increased\nQ236 | positive | 13 | masternode_count increased\nQ461 | positive | 2 | worker_group_count increased\nQ253 | positive | Standard_D2s_v4 | vm_size changed\nQ541 | positive | 128 | lambda memory size reduced\nQ378 | negative | 14.9 | database version change\nQ291 | positive | 21 | asg max and desired increased\nQ409 | positive | Standard_D2_v5 | vm_size changed\nQ380 | positive | 5 | web_node_count increased\nQ249 | positive | 100 | allocated_storage increased\nQ290 | positive | 1 | asg_desired from 0 to 1\nQ428 | negative | 15m | timeout increase\nQ319 | positive | 3 | worker_count reduced\nQ263 | positive | 0 | target_capacity reduced to 0\nQ286 | positive | 10 | asg max and desired increased\nQ010 | negative | 1.28 | cluster version upgrade\nQ151 | positive | 64 | cpu reduced\nQ345 | positive | 2 | gw_count increased\nQ347 | positive | 2 | gw_count increased\nQ270 | negative | 0.0.40 | image version change\nQ029 | positive | 1 | quantity reduced\nQ293 | positive | 6 | task_count increased\nQ009 | negative | 4141 | container port change\nQ482 | negative | 3.19 | swarm version upgrade\nQ579 | positive | 500 | evil_minion_count increased\nQ212 | positive | 3 | asg_max_instance_count increased\nQ116 | negative | 1.17 | kubernetes version upgrade\nQ285 | positive | 21 | asg max and desired increased\nQ393 | positive | 3 | cluster_size increased\nQ111 | positive | 4 | asg_max increased\nQ059 | positive | 1 | logging_es_nodes reduced\nQ126 | positive | 50 | instance_count increased\nQ467 | positive | 100 | target_capacity increased\nQ267 | positive | 650 | max_cpus increased\nQ536 | negative | 7 | log retention days reduced\nQ324 | negative | 33 | manifest count increased\nQ424 | positive | 16384 | ulimit softlimit increased\nQ339 | positive | 4 | instance count from 0 to 4\nQ447 | positive | 60 | root_volume_size increased\nQ389 | negative | 2222 | healthcheck port change\nQ373 | negative | 13.11 | database version downgrade\nQ358 | negative | 3000 | port range change\nQ043 | negative | 0 | batch interval change\nQ315 | positive | 15 | ebs volume size increased\nQ478 | negative | 1.22 | eks cluster version upgrade\nQ076 | positive | 1 | ec2_on from 0 to 1\nQ141 | positive | 20 | allocated_storage increased\nQ258 | positive | 1 | target_capacity reduced\nQ287 | positive | 1 | asg max and desired reduced\nQ459 | positive | 4 | num_cpus increased\nQ158 | negative | ON_DEMAND | capacity type change\nQ552 | positive | 30 | instance_volume_size increased\nQ046 | positive | 512 | heap memory increased\nQ095 | negative | 2 | suffix digits format change\nQ057 | positive | 2 | logging_es_nodes increased\nQ469 | positive | 128 | volume_size increased\nQ230 | positive | 10 | node_asg_max_size increased\nQ174 | negative | 1 | boolean flag enabled\nQ208 | negative | 5 | ansible_branch version change\nQ371 | negative | 13.11 | database version downgrade\nQ138 | negative | 1.14 | kube version upgrade\nQ402 | positive | 10 | extra_disk_size increased\nQ173 | negative | 1 | boolean flag enabled\nQ185 | positive | 80 | db_allocated_storage_max increased\nQ530 | positive | 4 | ecs_autoscale_max_instances increased\nQ372 | negative | 14.9 | database version upgrade\nQ325 | negative | 28 | manifest count increased\nQ423 | positive | 5 | agent_count increased\nQ090 | positive | 15 | disk_size increased\nQ079 | positive | 3 | instance_counts increased\nQ484 | negative | 3.17 | swarm version upgrade\nQ193 | positive | 5 | nb_users reduced\nQ175 | negative | 12000 | port number change\nQ328 | negative | 5 | performance multiplier change\nQ202 | negative | 563873274798 | account id change\nQ363 | positive | 32 | os_disk size_gb increased\nQ382 | positive | 2 | web_node_count reduced\nQ522 | positive | 0 | node_group counts reduced to 0\nQ474 | negative | 5 | certificate validity years\nQ027 | positive | 100 | database_size increased\nQ163 | negative | 1.23 | kubernetes version upgrade\nQ336 | negative | ~>1.10 | provider version constraint\nQ069 | positive | 1 | max_farspark_servers reduced\nQ242 | positive | 1024 | memory_reservation reduced\nQ450 | positive | 2 | worker_min_size increased\n98",
+      "refusal": null,
+      "reasoning": "We are given 98 commits and need to classify each as positive, negative, or unclear for whether it changes a size.\n Positive: changes instance type, processor, memory, storage, or number of instances/nodes/tasks/replicas of a compute or database resource. Scaling limits count.\n Negative: changes other things like subnets, addresses, rules, alarms, days, retries, versions, settings, or turning a resource on/off (count 0 to 1 or 1 to 0).\n Unclear: if the block and attribute don't tell.\n\n We must output for each commit:\n   code | positive/negative/unclear | the new value that decided | reason in up to 8 words\n\n We are to read every commit ourselves and not use scripts or regex.\n\n Let's go through each commit one by one.\n\n Note: The commits are labeled Q252, Q476, etc. We must output in the same order.\n\n We are to output 98 lines.\n\n Let's start.",
+      "reasoning_details": [
+       {
+        "type": "reasoning.text",
+        "text": "We are given 98 commits and need to classify each as positive, negative, or unclear for whether it changes a size.\n Positive: changes instance type, processor, memory, storage, or number of instances/nodes/tasks/replicas of a compute or database resource. Scaling limits count.\n Negative: changes other things like subnets, addresses, rules, alarms, days, retries, versions, settings, or turning a resource on/off (count 0 to 1 or 1 to 0).\n Unclear: if the block and attribute don't tell.\n\n We must output for each commit:\n   code | positive/negative/unclear | the new value that decided | reason in up to 8 words\n\n We are to read every commit ourselves and not use scripts or regex.\n\n Let's go through each commit one by one.\n\n Note: The commits are labeled Q252, Q476, etc. We must output in the same order.\n\n We are to output 98 lines.\n\n Let's start.",
+        "format": "unknown",
+        "index": 0
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 5826,
+    "completion_tokens": 1573,
+    "total_tokens": 7399,
+    "cost": 0.00543214,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00543214,
+     "upstream_inference_prompt_cost": 0.00367038,
+     "upstream_inference_completions_cost": 0.00176176
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 205,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+]

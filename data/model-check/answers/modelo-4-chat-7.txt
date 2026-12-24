@@ -1,0 +1,20 @@
+File 7 of 7 — DeepSeek-V3.2
+
+P017 | no | | | | main-launch-template.tf
+P095 | no | | | | utilities/jenkins/main.tf
+P006 | no | | | | variables.tf
+P046 | no | | | | instance/variables.tf
+P073 | no | | | | infra/lambda.tf
+P005 | yes | unclear | t2.micro | t3.micro | provider.tf
+P010 | no | | | | variables.tf
+P092 | yes | down | 512 | 256 | iac/ecs.tf
+P004 | no | | | | openstack/openstack.tf
+P085 | no | | | | terraform/environments/nomis/ec2-common.tf
+P094 | yes | up | t2.micro | t2.large | aws/terraform-for-ecs-and-rds/modules/osm-ecs-cluster/main.tf
+P011 | no | | | | modules/eks/variables.tf
+P090 | yes | up | t3.micro | t3.medium | ec2.tf
+P027 | yes | up | t2.micro | t2.medium | Bitcoin_node.tf
+P062 | yes | down | 3 | 1 | server/aws/waf.tf
+P064 | no | | | | waf.tf
+
+16 commits read in full. Codes marked NOT READ: none.

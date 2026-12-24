@@ -1,0 +1,6 @@
+File 2 of 7. Model: DeepSeek-V3.2
+P081 | no | | | | modules/aws/sonar-base-instance/variables.tf
+P091 | no | | | | terraform/modules/ecs_service/variables.tf
+P008 | yes | unclear | t2.micro | t3.small | variables.tf
+P009 | no | | | | vpc/locals.tf
+4 commits read in full; NOT READ: none

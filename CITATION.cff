@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this package, please cite it.
+title: "Replication package: From Reliability Requirements to Cloud Capacity Plans"
+type: software
+license: MIT
+repository-code: https://github.com/cdiegocom/c2pf-frrccp
+authors:
+  - family-names: Pereira
+    given-names: Carlos Diego Cavalcanti
+    affiliation: CESAR School; Valcann
+date-released: 2026-12-24

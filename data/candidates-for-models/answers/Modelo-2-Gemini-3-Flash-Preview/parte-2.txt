@@ -1,0 +1,101 @@
+gpt-4o-2024-08-06
+Q569 | positive | 50 | replaces allocated_storage and max_allocated_storage
+Q031 | negative | 11.4 | replaces version of arcgis
+Q446 | negative | `wc-c<.analytics/attributes.json.orig|tr-d` | replaces script logic in provisioner
+Q414 | negative | 1 | replaces availability zone count
+Q434 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | replaces cni plugin url
+Q538 | negative | 2 | replaces spot instance percentage setting
+Q345 | positive | 2 | replaces gateway instance count
+Q183 | positive | 3 | replaces number of replicas
+Q200 | positive | 6 | replaces number of workers
+Q301 | positive | 1 | replaces count of instances
+Q435 | negative | 8080 | replaces port number
+Q177 | positive | 5 | replaces instance count
+Q364 | positive | 200 | replaces backup storage size
+Q532 | positive | 4 | replaces number of instances
+Q211 | positive | 3 | replaces instance count
+Q026 | negative | 17476 | replaces database parameter value
+Q136 | positive | 100 | replaces allocated storage size
+Q330 | negative | 80 | replaces server port
+Q394 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | replaces plugin url
+Q209 | negative | 0 | replaces capacity setting switched off
+Q164 | unclear | 8 | block and attribute do not tell
+Q387 | positive | 4 | replaces web node count
+Q297 | negative | 1.29 | replaces cluster version
+Q016 | positive | 64 | replaces root volume size
+Q079 | positive | 3 | replaces instance count
+Q440 | positive | 0 | replaces scaling limit minimum
+Q295 | negative | 0 | replaces task count switched off
+Q444 | negative | 110 | replaces listener rule priority
+Q184 | positive | null | replaces memory host gib default
+Q527 | positive | 2 | replaces desired instance count
+Q198 | negative | 10.45 | replaces vpc cidr range
+Q230 | positive | 10 | replaces scaling limit max size
+Q466 | positive | 6 | replaces desired instance count
+Q123 | negative | 1 | replaces resource count switched on
+Q062 | positive | 2 | replaces node instance count
+Q081 | negative | 1200 | replaces width and height dimensions
+Q486 | negative | 0 | replaces runner limit switched off
+Q587 | negative | 600 | replaces renewal time settings
+Q544 | positive | 1 | replaces app count
+Q396 | negative | c5n.xlarge,c5n.2xlarge,c5n.4xlarge,c5n.9xlarge | replaces formatting but types same
+Q124 | positive | 2 | replaces number of instances
+Q117 | negative | 1.31 | replaces cluster version
+Q362 | negative | 100% | replaces disk partitioning settings
+Q110 | positive | 5 | replaces asg max size
+Q422 | negative | 8 | replaces cidr bits
+Q376 | negative | 14.9 | replaces database version
+Q073 | negative | 1 | replaces server count switched on
+Q032 | positive | Standard_D8s_v5 | replaces instance type
+Q406 | positive | 0 | replaces on_demand_base_capacity limit
+Q013 | negative | 1 | replaces node count switched on
+Q304 | negative | 50.0 | replaces scaling target threshold
+Q137 | positive | 1024 | replaces cpu and memory size
+Q391 | negative | 3 | replaces cluster zone count
+Q231 | negative | 1 | replaces update strategy setting
+Q084 | negative | 1.11 | replaces cluster version
+Q354 | negative | 1433 | replaces port numbers
+Q144 | negative | 80 | replaces port number
+Q579 | positive | 500 | replaces number of minions
+Q246 | positive | 10 | replaces allocated storage size
+Q456 | negative | 3 | replaces availability zone count
+Q166 | positive | 2 | replaces number of replicas
+Q418 | negative | 2 | replaces cidr bits and zone count
+Q056 | positive | 2 | replaces logging nodes count
+Q233 | positive | 2 | replaces instance count
+Q025 | negative | 120000 | replaces database parameter value
+Q316 | positive | 10 | replaces ebs volume size
+Q459 | positive | 4 | replaces number of cpus
+Q509 | positive | 25 | replaces boot volume size
+Q370 | negative | 14.9 | replaces database version
+Q160 | positive | null | replaces service memory size
+Q057 | positive | 2 | replaces logging nodes count
+Q229 | negative | 1.16 | replaces cluster version
+Q243 | negative | 12.7 | replaces rds version
+Q167 | positive | 2 | replaces number of replicas
+Q369 | negative | 13.11 | replaces database version
+Q096 | negative | 02 | replaces numeric suffix format
+Q327 | negative | 5 | replaces performance multiplier setting
+Q121 | negative | 1 | replaces resource count switched on
+Q153 | negative | 13.7 | replaces database engine version
+Q037 | positive | 1024 | replaces memory request and limit
+Q543 | positive | 1 | replaces nodegroup max size limit
+Q172 | positive | 1 | replaces number of controllers
+Q325 | negative | 28 | replaces count of manifest resources
+Q431 | negative | 2000 | replaces php process manager settings
+Q574 | positive | 1024 | replaces memory size
+Q350 | negative | 4.13 | replaces version
+Q125 | positive | 4 | replaces max acu scaling limit
+Q148 | negative | 2001 | replaces sftp uid start value
+Q536 | negative | 7 | replaces log retention days
+Q210 | positive | 3 | replaces asg max size limit
+Q310 | positive | 10 | replaces ebs volume size
+Q290 | negative | 1 | replaces instance counts switched on or off
+Q288 | positive | 5 | replaces max and desired asg counts
+Q180 | unclear | 2 | block and attribute do not tell
+Q061 | positive | 1 | replaces kafka broker count
+Q299 | negative | 1.27 | replaces cluster version
+Q313 | positive | 15 | replaces ebs volume size
+Q276 | negative | 0.0.21 | replaces image version
+
+98 commits answered.

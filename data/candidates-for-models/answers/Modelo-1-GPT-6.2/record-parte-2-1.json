@@ -1,0 +1,77 @@
+[
+ {
+  "sent_at": "2026-12-24T18:11:15Z",
+  "http": 200,
+  "request": {
+   "model": "openai/gpt-6.2-sol",
+   "reasoning": {
+    "effort": "medium"
+   },
+   "max_tokens": 32000,
+   "seed": 20261224,
+   "usage": {
+    "include": true
+   }
+  },
+  "prompt_sha256": "ceba0cfbda9c452c7bfcd8cca61f6bc7281ac1b82dfc6f76c3752c1ca62842b9",
+  "turn": 1,
+  "response": {
+   "object": "chat.completion",
+   "created": 1798135875,
+   "model": "openai/gpt-6.2-sol",
+   "provider": "OpenAI",
+   "system_fingerprint": null,
+   "service_tier": "default",
+   "choices": [
+    {
+     "index": 0,
+     "logprobs": null,
+     "finish_reason": "stop",
+     "native_finish_reason": "completed",
+     "message": {
+      "role": "assistant",
+      "content": "ChatGPT (exact version not disclosed)\nQ332 | positive | 3 | Raises the autoscaling group's maximum instance count.\nQ236 | positive | 13 | Increases the number of master nodes.\nQ199 | negative | 90 | Changes the health check interval.\nQ404 | negative | desired_capacity | Changes which attribute Terraform ignores.\nQ535 | negative | desired_count,task_definition | Changes which service attributes Terraform ignores.\nQ225 | positive | Standard_DS2_v2 | Changes the Azure master VM type.\nQ371 | negative | 13.11 | Changes the PostgreSQL version.\nQ013 | positive | 1 | Raises desired and minimum node counts.\nQ399 | negative | 1.21 | Changes the Kubernetes version.\nQ502 | negative | 1.29 | Changes the EKS Kubernetes version.\nQ440 | positive | 0 | Lowers cluster autoscaling resource minimums.\nQ266 | positive | 1000 | Reduces the server's EBS volume size.\nQ040 | positive | 2000m | Raises CPU limits for multiple workloads.\nQ047 | negative | 3000 | Changes the maximum retry delay.\nQ336 | negative | ~>1.10 | Changes the Kubernetes provider version constraint.\nQ406 | positive | 0 | Lowers the baseline number of On-Demand instances.\nQ016 | positive | 64 | Increases root volume storage.\nQ320 | positive | 3 | Reduces the number of workers.\nQ472 | negative | 1 | Reduces NAT Elastic IP addresses, not compute.\nQ246 | positive | 10 | Reduces allocated database storage.\nQ147 | positive | 1 | Reduces the cluster's node count.\nQ470 | positive | 20 | Increases node disk storage.\nQ483 | negative | 3.17 | Changes the Swarm version.\nQ268 | negative | 0.0.46 | Changes the coalescer image version.\nQ075 | negative | 32 | Changes filesystem throughput, not storage size.\nQ581 | positive | 1024 | Increases the configured memory.\nQ547 | negative | 0 | Switches off the single instance resource.\nQ208 | negative | 5 | Changes the selected Ansible branch.\nQ419 | negative | 6 | Changes subnet sizing and availability zone count.\nQ143 | positive | 2 | Increases the desired frontend instance count.\nQ554 | positive | 30 | Increases volume storage.\nQ471 | negative | 1 | Changes the listener action order.\nQ100 | positive | 35 | Increases root volume storage.\nQ382 | positive | 2 | Reduces the number of web nodes.\nQ530 | positive | 4 | Raises the ECS autoscaling instance limit.\nQ495 | positive | 8 | Increases the EBS volume size.\nQ333 | positive | 20 | Increases the server's root volume size.\nQ229 | negative | 1.16 | Changes the cluster software version.\nQ065 | positive | 1 | Reduces Kubernetes workload replica counts.\nQ414 | negative | 1 | Reduces availability zones, not compute nodes.\nQ310 | positive | 10 | Increases the EBS volume size.\nQ021 | positive | 22 | Increases instance volume storage.\nQ068 | positive | 4750 | Lowers the batch compute vCPU limit.\nQ049 | positive | 1 | Reduces the number of MetricTank instances.\nQ010 | negative | 1.28 | Changes the cluster software version.\nQ500 | negative | 0 | Switches off the single RDS instance.\nQ259 | positive | 25 | Increases the Spot Fleet's target capacity.\nQ140 | positive | 512 | Increases Lambda memory.\nQ069 | positive | 1 | Lowers minimum and maximum server counts.\nQ437 | positive | n | Parameterizes desired, minimum, and maximum ASG capacity.\nQ262 | positive | 1 | Raises the Spot Fleet's target capacity.\nQ044 | positive | 400 | Raises the configured memory limit.\nQ330 | negative | 80 | Changes the server port.\nQ516 | unclear | 2 | The variable does not identify what's counted.\nQ290 | positive | 0 | Lowers autoscaling group maximum capacity.\nQ539 | negative | StorageV2 | Changes the Azure storage account kind.\nQ192 | negative | 2 | Changes bucket count, not allocated storage capacity.\nQ370 | negative | 14.9 | Changes the PostgreSQL version.\nQ232 | negative | 384 | Changes the certificate key length.\nQ172 | positive | 1 | Reduces the number of controllers.\nQ574 | positive | 1024 | Increases the configured memory.\nQ542 | positive | 128 | Reduces memory for the build Lambda.\nQ197 | negative | 0 | Changes the configured container port.\nQ060 | positive | 1 | Reduces the Elasticsearch node count.\nQ091 | negative | 12 | Changes an application hatching timer.\nQ017 | positive | 3 | Increases the number of master nodes.\nQ241 | positive | 512 | Reduces the container's CPU allocation.\nQ467 | negative | 100 | Changes target utilization, not a capacity limit.\nQ525 | positive | 256Mi | Changes a Datadog workload's memory setting.\nQ019 | negative | ON_DEMAND | Changes the instance purchasing model.\nQ282 | negative | 128000000 | Changes the application's coalescing size limit.\nQ480 | negative | 3.21 | Changes the Swarm version.\nQ175 | negative | 12000 | Changes the database port.\nQ346 | unclear | 1 | Gateway count does not identify resource type.\nQ250 | positive | 100 | Increases allocated storage capacity.\nQ504 | negative | 14.3 | Changes the database engine version.\nQ447 | positive | 60 | Increases root volume storage.\nQ572 | negative | 200 | Changes rollout percentages, not steady-state task count.\nQ078 | positive | 0 | Reduces the configured instance count from three.\nQ080 | negative | 600 | Changes a dimension, not compute capacity.\nQ372 | negative | 14.9 | Changes the PostgreSQL version.\nQ222 | positive | 2 | Changes master and etcd node counts.\nQ298 | negative | 1.28 | Changes the EKS Kubernetes version.\nQ468 | positive | 64 | Reduces volume storage.\nQ173 | negative | 1 | Enables public SSH access.\nQ568 | positive | 50 | Increases volume storage.\nQ410 | positive | Standard_D2_v2 | Changes the Kubernetes node pool VM type.\nQ586 | negative | 600 | Changes the time to live.\nQ134 | negative | 2 | Changes a generation identifier.\nQ319 | positive | 3 | Reduces the number of workers.\nQ582 | negative | 8080 | Changes the frontend port.\nQ107 | positive | 2048 | Increases the Lambda function's memory.\nQ514 | positive | 100 | Increases boot volume storage.\nQ375 | negative | -1 | Changes a session connection limit.\nQ146 | positive | 2 | Reduces the VM's CPU core count.\nQ402 | positive | 10 | Increases the node's extra disk capacity.\nQ476 | negative | 60m | Changes certificate validation timeouts.\nQ123 | unclear | 1 | Windows local could be a count or flag.\n98",
+      "refusal": null,
+      "reasoning": null,
+      "reasoning_details": [
+       {
+        "type": "reasoning.encrypted",
+        "data": "gAAAAABrLWBKcAkKMHqXr30JXyHYMy30_oaq78y1yFwK4aRqirRbMyuwi0WH3xX_u99HLci4h4rQZAinuh8-kF8FpwtkzXsX2l6B8T3WXVAKaVNQi0jR9bjrzbCpRJDjtVhlH4A8bB_iFHuQNqzgxLHeePdwvAQEDovwF75ldeRLd_U9louK49Jv29HHcgAAn8OOYDaEAnrtiYJ5jPGRoKaz3NrSeu8oPvTHJBRlZrugYkB9iCLN34HsWbi92w782GOGcSx7IUdQgPkQuhiDeJDLIcY-3o-UOtutscQkxQ2hHnmOUC53OILx7AWiSJTJ6nLTWrqhskeHjxFWcGp63GF2-tm99c2j-3VJeI4as2iIBvqmDu46sj-x4FePQYXa814wDaH2clFFW2woqhel7tcVZS0s9qI7ITXUgVc5m6LK4FAxYG0IZu4IyI98vNCdxePaazxIdQDErRGvSJxN8hAwUuUeGPiZ5Z15VzBlMQZGlcm-kM73GrH7iNezpAmiAPF_Th91xKF1QnsbilHTDp_vFK3-VTuvFz9VyU1IgtQjmluqS6KfT5XuPjH7aCK7khsteG85_iPwOFtu2g7DLPM_eGrYSlgPLUg9RjP9ZaeF6gxacpKrqBMkjouqfyYBRw3nfPu7PGOe0UOBSsJpWVJvWpDyQXFeRfENgyh8tgBmGwY8jLDY4MLcumDtu9E0YKT3PpIVA698U2yGGx7aKvirksQVvOadlDcNIcUbeAT6xpSOWM3POdQ61DMz0kXYs3VKNZ5fwFS1-Xnit1USs-6_LEr61tsmGGyM-tlhNE6P4M_qL9u1Qqtxjwo_nKNt9FPgBQLAmzI6S4xoxTxi6qsrpRG3m92Y2uHu8tyaVXdxTFWzkMAqR_3Da4yRhpoAGcLjlVOHh1nxbJpGnboKJWb0uxlrTEx9cyp_bP_1iDrXS6DuYUNuQJWoAojmo0bgQI5rcJ7JrF7eQ3ZPoQlB6cl9bauaOnw9GmCTXjavHVp-_FOjvUDvtUCUNzca5fnRPbf4mZcD2inrMYBkQyzYzJxfmuR-hQrj1ot6mt1nz6TyFT9Qjn9Hv4huXRAmIGinR-74kHUc_x74NM1_Gdbc63iZPsWIGp589MmBeOt_t_GuGGQvOx2R3X3C1lMbSWeK5LbIyaDImoLW3wlAu5I5X9QLrDSD4IoWLMCTWEms2K0u1muILyoUmbJMHTHt-bUPr9Bu2zhm66zZW321pPmuQvejueN2Ptns9huQkjbL3N8Ys_ILc_9N3YlspmAkF-dPsrC9vRqaKeCLjehGw-Gh1-saICI1JOJRzMc28Sz45uGcv1rMT2XVzSWeiV36T71RemIqR1FKwHbTdv9BSDZipLi0bSArFqX5UMQ1fygA3wOM4NOSMefGZbBVOPL1hPR3M6JzHsTPqlRPFOPpZgVWLMq5i6H9U1b3o28HpmR1WmrE9g35B9H7YPBmyuET0okHYjQqmIZX1-Mc01NCu-YDDD4nuZ4VzkcGpMVMOsNKsTN5QzeR660hZLcplPL6ayFEulZiKAGYu7VzJhT-CUJikj7o3UDuNIpZIUphs6TF_AMrr54zkctRxdpjTT56AjZfxR1V8xJq4dfGRHBz33TeEaqYo6BysXir7GT9Cre7YnGSkJz33t23BJkFs4gKwiw3QQFJun_0zuzHyVYz99EabbNrDMYoT3uxeBpZyvpkVIPzLz76zfxqY0X-gBnD32pBUv1pEv4qcpSZc7adq5QRHfib0iyalrY4NGmpx_oeUd8hdvnF24PUTBXrFYuKREKWG7xAz4CQ_fP1samIiIQPL8dEaEmH9_YRDDTCbHiYkXSALAz9DQ5GREfX5rMFh99d_GUtK0HZnC-r2GUwx4eYOpAQ2nkd9m1lvYxHvnmlWnS3bKeeZ-kg9VzieQIneAWt6UeIk6k6AE9jImPK4rsi1sO3oUnxHQqjaGEZ72BPirfo18_W5NlgsoS9AxM1YxUP6FKHer5i3_GltSw5Y0jxPVp3KJpMeZCLsXmarCedRVJmEIhqAOKQ-Yg_VeWvgyIIdQu0Q1xzhi4gfBNYAuhZ1zDzp-4tO-rnuX574pXiv_pIlgC7XLGrnAaAX5pJRDVSR_D8l40yGQtCnBB_myBds4E6gNVoj9WgkVEZywuZE_Bl6IcLhG-MEZ4ieTcjlKbGi18iILvKAM2skvyzEus5fTwgbzVPwbHxofxY946S0QZAJ6M4_VjoYGjcQkUknPxKsJIYe3q7ZfSewl3pLtAvgh9X9OuvcWAEqYArCuAIsxBdtFOc7gVYkTS3FGIdOTXuCT3CZLbH8MMk3-7Ek2XkeWRZqInwQmEltLf8002Z00wUOYzMRA3RfTv3ydz9fLh_Zjn0LW7MU6uUbCjaW8n3u4mX0rXD11w4GN9sM9Al4knPd7vRdLfBXdnlX6Tz75Vnb44p09n8D5NKS5Ky9aysxA0KTRPyq5rTcpiwSQ1tdVrZErQ-WM0j4hleJMUfLQAHiywZMK_eqHlnxhBKmZEJZGPHaKN99-i_PuvpN6m_-2-22eeYGL5T3EGluv80BJyCgAP2efkwqA_6fBqXR5ndsk26SJ-Zb2YeQXU-OeqN1r4PBwKaVIRnTfTVya3NT5-QAbsFzmJd_xaZ8sA1x93UKAYqZiLHjYOffRjiltnMZigMvXjZwQ-SpG4SO19OXZxtWB9lu1Jw4dc5fN4HU-ALIrdIBLEqNsLqP-8hBLYB6bHawo0qS77qqjBr5vD45cXvZRLWq5pwTTATAPwB8Fat0oG23-wF7TLyxSjhQHrWusfD4mcTIk3GKRRqpUnPU44faE2jzksxrK0aBwl5eMCgmc0m-zJpqsbd1IL20rVKmUNeilCdQpYJW0-Y8GTVt2ae-6PWzv5jgxy6BumgZXYn1IkITiawrPkQ2j5as3fJ2CdrF-BdltipA_aCpn78WbIrT1A_NDtX_2YwhCAlGkRo_EJ5o2t3N81j9i8NftVo8ulqBXvy8FWPhC_Al1jMl0u5-KocvIdFCdUYxdqjHnEAFnW1bPvGKDKNQe0-jAEsoYS3pbokXzbnQ-oaH1YkIrjVO7sj4TlJ4D2wuGTqewNEYsf7YCDsEAKr5e3zsqdWLVbb29dpJH3yZ-oB6QcM_eCf_RyVSpStzYmPhZ_F1PdrLbovH-UiMjGuDSg36KqwjdhZZRjgqTuqPVZxSWFkgVRV0ySH5aXwBJZnk36lxkS2kUlcv8_tFULN7gH32RaWqpptghyTTsYwlsqNq2gehECctLR74Gok3n9w3066tSV2GonsRPOIbBms_u3QdpPC6qkaj5ygR-EHnbfE4a-HV9Osg2-CBg4YTTKuZOCG457HDJ6frH1XbiXrNC4a16vlLGf0BgpB2i6Ue5woCppXVHtjXag_kNZHd83gDaxacZ-ZHHKYV0mwH-IosZ0xwxw3Lo4h1RAebBwtmk2jPDRz-ptf-7UYQteUlOhuHPyNWwkq2058_mG6p39rePH6hg2PwebjJvEq_CzcKWKc_JJ0bbKS9zd9VwAhs6nUjtV_ZiuPnonfIQ1hmpKERXnWXt-srs0UJvyPMiyrn5LsLDaWwyP1mVwPoEgMsH56c9V1snl3goCGs4zbel75FUsBmWuUlZXEZS0BdBj4ixzUxZY3C9cHILStpmQbD1gDg47DbgLUSdwK5NRooom3rMgCq9i7GZ7xftRGlqIeN4LxUmQsn8IhHSkIFza8rRjy6Ex200nGK_2tyExTt5Dthd9Y0tLz3grOM8QWADlYiaWggRQ19LYxupJ5rsl0iJtVBW3nxkmaniwM7VAiKXgeEb1BO545y3-RVNWqV5NstHYZYZPRdAFTzVa7UN3GVA5bQyB5Va5omoUHL08Mxc41MBcKdq5Sv8HDHf90PLcYzgkfbTR_U7N1sWKe1-8bFPrJ3l-kEibNQicHMdHeW5K2vGtRaBWlSlUmx7GgoK6-3CfC8msjeGat4tLFhxo2Un7-FHtDysnkSLxQkw7GE9fCF0kK3bqSC4AsnqQs0fEc4lklIpdEPpG1y1geOV_7j6qXd4gE4o339WPhZzVZ5Z4rIiMRfNyBw8Yn5vfFQbKwSTJtDVsty7rRIsHPFpC3jNb4CGvKqhWC8WNSKuoUeYFyp-dRAlNjvQAnPV2nkgJbMOeLLxwX6UXRy1VRA5z4heL1u-fJpE3c_n3tRHFszeMuPrpgFPWfMu8uXBqnNjWwZDvohn_4Gp1yGe2zvS87cmzFax0Y587qMBAz4GtAnZ3QHXkQTDBoCyrMaJR63auPUhd8-7HY1wx3WZoNGruVWvl5rw6S5hK62qY4Yt-5Op_Cy-2lVkOl4JYh0XOkQuHu0PtrHGq-Kb1dzR4gryLQazN4BJY_9Nn-tzP1Bc9RsYyGRe7OgAs4qncnjMv-C-sO4wHkv0psizS5x3R45AqU_EPob88TSzAhwYzCIeiicLrJtUFIKSIgaN3tEAzVaRZG39s4Rt57gp-kZNiM_l6euzpLhduRPS2Su1bg2bf4Au7YcKmsWrXLmap4KGO-IMHZE5wHrA4Eeb8V19nV2lQ1Q7wu93bpstwzHSR8sO0eLMVfORwZMLd2gVRW7gTSTNLOBorjL-8KZx5mnnBlXr9k3_yex7RMjIiwJpFCtADsPaNugE5LEKB0cM4tdMzUupufA6OUus5yMSPr4hCzZ3mcpthWTeSPXNYAGEjQWOxm9umivs6F-t9JxPQF8g-LDPKzfCjP9QHG4mNYdflSnXkkDd5Xi4WSVNkUmE63NRxrXUojnM_-4oS-7rRjl_opOig-IaA7lHXC8XRiaRfjGkh25aq6zB9F7K0znFPWI5LMSvv9Luynmw33HgdAiT9bCyzHg4gZVOeIXphs2WmGmo-GLYV0xSTWONa1me0_MiJ4v8d8JSp1jjgBxehPWT4tqD1H47JdSZdgJArkn4mWlJP54Cz9SWUP2pokSCHQK6IapTqFOczNLo_Dk0qt0wTOguwdnRqPFVD3lQROMki2s2Xj_9gdzlUtycxzK5C6f9Xrkw5nFb_PvHXAXSct3OAR5wWQ0VwZNoWRcTwh7y43MsC3W9YBZ2FQUHkw2c2vUaypBzL9gQ7HYDOLyepP6AkT_3tlzTkMA5WqNGXNJr2iNqQOK_wOXv7P3gD16UQalKxZyfkK1usYkTTQBJh70Z7cC0xd4GH25lm9p15naC3SYgmJA5W_8hSvpwjfTQYWTuM8TdaFMAZxi0cBxK5PNGoWxCKvTfCu0PlmvYDw1UIvRoGv26SK--JFFKdQNW2z7hftYJ8Nhuu31JiwXhwkgDq9VJqXZyZKDSa4zf92XFUiLujnFiRm8uAYoLIWfGyFuiube8DNYKBNbncjj-uBt3NawcgBbcklLyOe_tNSs0cu6Xu9rtfuNR0uZNHpgPHijc7CRnSV3GcQv5F4aHlQftAWYq0oY66edbPs1yFM24LpTy1yJq3s02KRqrkiSBb4NOUv2e5wIH5CCZuG7Tf2gh7ISdvFyABrQtUvnrYD9geREvpQEQL7nx7XGnhtt7PAuAxlNODEUyhAH94N1br1TKK-JCKh-Ryo9WqZdnNLIbao1VJSdW9gFGHQbCgK9xbEzn6Vdnx87QzuLuZOMJFwCjUZZ3fajvXkc29yO6GZl_zLhgb5CQ4fBqjk_dDNGuCMXzBneZydhyOUU1lq5-2Ad4l1KiopsZgl9k5DqPhwEZSJbBFgvk_22aKr7KgtA79YZL3Ziws_PX8u9UvclReiPsr8O2b_CktXb0MsEmMN77ipShrbMvrBWNXmRwRmu9jENcyAF2WO6gKQgzx-GMmttm7AhO9oahPLrLzNcpDVxPWBlADSxPFYrdCr2wDXHcglfIxNfw2uPwMsBbs2KDgYusW8m3Ogukr2lvyPbR3u8myfI0GwPN5oxog8Ls9uEcuq3GubEmRBdjawojAYj5TuIjB8NgXEOHmibBbcUZrnNTZKU_SU5LSTduzMsnEPmKuRNGWii-Nd08PITTBPL0fbgCbM-hM4dMfe9TdC_x0qlh2dNDXoQ-HfHpcfoHmtl6i95PibIjMyV8Dlbviv6YWzLVM8t6U19clphsXKCMwKTocZB9Py9KnShWx7FgcjbjTsiWc_dAMqVJoRcOGjBrAMOcNj6riYlmeiued8aBO1eCXHfqJoLcquexWGW8A8GkLTMYhoHg9cF_C_n8EPDyW_nGrljGEAVep2BHF6SjESo5f3Z3z-_nj1Y-rcd6whGyzrLrCKXI0jP3KoSQXuYPjBi1DmkZ_8csrohaXjkcctcLPmLr08hb4HmGerUThdz-WbI72X_A5_L_7Bxl2-x_jDYP2x3gFK-rd7tGkWIVJ7tr6ZkvpNtbWenXAVwE4u5Y-popxYUBNizt5Cicg-6gcGX4sb-5_AYUSv1F6nsskmBvtbcFpYepp7pccelj0zBvWSRg_uMFcT_Esi71DmFr834yfh4Ll3Y-F5xP4gprmxgEoI3JLJJdCUbJmCPUSisaYYxM38vOkrLXCAO02nn0AzqUaaotAjUSaZJVH5D2uWP8eLH6npdYJG9m5m2TBqfUeHsTNT8QJliq1FikbMqmhrW8stTmTaqTosEBgikc4WNT81R4kGeGrHGLxunsnBbSaMCaRQiDJbk6kj-fNX-Fk_d1kT_pDLHNqVWLjhqHhz2nnsGwipzJdV2VKa01vMNxcVgQyUt_pVKsnxtfjebB0u1iPcFfTx3_-mcRZQnryum6N9k3K6rwHVkOaf2MlhrynAC9TOPFdv9CQgTBii7WSIVPANIwhbT3MZ5t-CtBvbyor6_RdIqmq3QjXiQ4OT2gI9GLC6WEVzdf9qiZBiuWPds9xHcuqXtZWevi4XSmUKZYjH5zJ4yedj3yC9xY4ZNvoJAj8p9vFTyuoS7b28C8_9qvQWjetYoa_bTGNwXFZanooE-ERb8S0q-nN3EEmHF5KIHhQn3hcTVH9OxwOzJT8UyZBK_PTOJBFw7qtPeWqvES3XLwxQNJpEfO-5t19d1pvCWKF7jlPf_Aw2c3sialF4k3wtfSwIexwI8vtFBieQz-klGslNw2L9IgpYrTrxlEEq4Lo2RfYKtyYiAvWg0yQyVoB_XzyFvDDvGtCh4x4CTiY_73qVIipZggr3hiCJPEx_CWFuh5Ehjw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+        "format": "openai-responses-v1",
+        "id": "rs_0260c94a0a8032c2016b2d6044f4f087d18e6c9abddfa3f096",
+        "index": 0
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6179,
+    "completion_tokens": 1913,
+    "total_tokens": 8092,
+    "cost": 0.034576,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 6176,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 6176
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.034576,
+     "upstream_inference_prompt_cost": 0.015446,
+     "upstream_inference_completions_cost": 0.01913
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 350,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+]

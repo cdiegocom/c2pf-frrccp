@@ -1,0 +1,11 @@
+P030 | yes | down | 2 | 1
+P080 | yes | down | 2 | 0
+P062 | yes | down | 3 | 1
+P051 | no | | |
+P031 | no | | |
+P059 | no | | |
+P060 | no | | |
+P008 | yes | unclear | t2.micro | t3.small
+P041 | no | | |
+P076 | yes | up | 3 | 5
+30 commits classified so far, none skipped or not read in full.

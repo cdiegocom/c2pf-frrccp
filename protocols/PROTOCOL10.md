@@ -1,0 +1,12 @@
+# Tenth protocol (C2PF, CIbSE 2027) - two variants of the anchored class, fixed on 2026-12-24 before any result below was computed
+
+Status: exploratory, not registered externally. Reason: a second simulated review pointed out that the text used two selection policies without telling them apart. Checking the code showed one more problem. "Fewest nodes" in PROTOCOL7 chose one class for all loads, by the mean number of nodes, while the rule of the paper chooses for each service.
+Known when this was written: all earlier results, those of PROTOCOL7 included.
+
+Classes in order: small (1 zone), medium (2), large (3). Admissible: availability (1-u)^5 of the class attains the RLO. n = nodes for 1.5 times the estimate. Anchored nodes: n for one zone; ceil(max(n,z) z/(z-1)) for z >= 2. No upper limit of nodes is taken from the class.
+- Anchored-MinClass: the first admissible class in the order.
+- Anchored-MinNodes: for each service, the admissible class with fewest anchored nodes; ties go to the first in the order.
+Test of the implementation: with n = 8 and an RLO of 99%, MinClass gives medium with 16 nodes and MinNodes gives large with 12.
+Same loads, errors and seed as PROTOCOL.md. RLO in {95, 99, 99.5, 99.9, 99.95}%. Measures: mean nodes, revised, withstands zone loss (a plan in one zone never does), share of plans by class, share above the upper node bound of the class (2, 8, 16), and the mean nodes over the 52 request targets of cases D to G.
+Expected: the two coincide at 99.9% and above; below, MinNodes picks three zones except for the smallest loads.
+All results are reported.

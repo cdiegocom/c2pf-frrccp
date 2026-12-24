@@ -1,0 +1,100 @@
+AI: unknown
+Q334 | positive | 3 | scaling desired count
+Q124 | positive | 2 | number of instances
+Q182 | positive | 500m | CPU request
+Q115 | negative | 0.07 | spot price
+Q036 | positive | 300 | memory limit
+Q045 | positive | 1024 | heap memory
+Q432 | negative | desired_count,task_definition,revision | ignore changes list
+Q479 | negative | 1.21 | version
+Q570 | positive | 20 | storage size
+Q127 | positive | 20 | instance count
+Q510 | positive | 20 | boot volume size
+Q542 | positive | 128 | lambda memory
+Q586 | negative | 600 | TTL
+Q070 | positive | 3 | scaling parameters
+Q034 | negative | 11.3 | version
+Q210 | positive | 3 | max size
+Q563 | positive | 2 | instance count
+Q366 | positive | 1500 | disk size
+Q321 | unclear | 3 | client count unclear
+Q093 | negative | 5 | debug level
+Q121 | negative | 1 | enable windows
+Q531 | positive | 20 | DynamoDB capacity
+Q041 | positive | 4000 | memory limit
+Q139 | positive | 256 | lambda memory
+Q061 | positive | 1 | broker count
+Q546 | negative | 30 | retention days
+Q466 | positive | 6 | desired count
+Q494 | positive | 1 | instance count
+Q232 | negative | 384 | key bits
+Q176 | positive | 5 | node max count
+Q104 | positive | c4.large.elasticsearch | instance type
+Q569 | positive | 50 | storage size
+Q113 | negative | 1.19 | version
+Q299 | negative | 1.27 | version
+Q309 | positive | 60 | volume size
+Q518 | positive | 1 | app count
+Q547 | negative | 0 | switching off
+Q084 | negative | 1.11 | version
+Q231 | positive | 1 | min in service
+Q100 | positive | 35 | root volume size
+Q417 | positive | 8 | root device size
+Q190 | positive | 5 | max capacity
+Q395 | positive | 2 | ASG desired
+Q451 | positive | 1 | worker desired capacity
+Q493 | negative | 0 | switching off
+Q356 | positive | 5 | burst limit
+Q023 | positive | 1 | ASG min size
+Q485 | negative | 0.04 | spot price
+Q186 | negative | 14 | retention days
+Q354 | negative | 1433 | port
+Q226 | negative | 1.1 | version
+Q306 | negative | 1 | switching on
+Q068 | positive | 4750 | max vCPUs
+Q298 | negative | 1.28 | version
+Q433 | positive | 2 | task count
+Q277 | negative | 0.0.20 | image version
+Q256 | negative | 4000 | port
+Q420 | negative | 6 | AZ count not compute
+Q400 | negative | 1.20 | version
+Q349 | negative | 4.14 | version
+Q540 | positive | 2 | cache clusters
+Q016 | positive | 64 | root volume size
+Q087 | positive | 8 | swap size
+Q155 | positive | 1 | CPU count
+Q416 | negative | 5 | AZ count
+Q188 | negative | 14 | retention days
+Q391 | negative | 3 | zones count
+Q574 | positive | 1024 | memory
+Q089 | positive | 44 | disk size
+Q058 | positive | 2 | ES nodes
+Q556 | negative | 3 | AZ count
+Q529 | positive | 4 | instance count
+Q150 | positive | 128 | CPU
+Q147 | positive | 1 | cluster size
+Q376 | negative | 14.9 | version
+Q148 | negative | 2001 | UID start
+Q519 | positive | 2 | app count
+Q430 | negative | 300 | grace period
+Q589 | positive | 3 | worker instances
+Q422 | negative | 8 | CIDR bits
+Q209 | negative | 0 | switching off
+Q330 | negative | 80 | port
+Q377 | negative | 13.11 | version
+Q013 | negative | 1 | switching on
+Q191 | negative | 1.24 | version
+Q227 | negative | 80 | port
+Q020 | positive | 3 | instance count
+Q296 | positive | 3 | task count
+Q539 | negative | StorageV2 | account kind
+Q436 | negative | 80 | port
+Q042 | positive | 512 | memory limit
+Q142 | positive | 1 | server count
+Q360 | positive | 4096 | memory
+Q007 | negative | 100 | IOPS
+Q307 | positive | 1 | ASG min size
+Q502 | negative | 1.29 | version
+Q448 | positive | 60 | root volume size
+Q415 | positive | 10 | root device size
+98

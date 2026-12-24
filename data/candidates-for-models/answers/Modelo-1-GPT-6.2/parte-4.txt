@@ -1,0 +1,100 @@
+ChatGPT (exact model version unavailable)
+Q513 | positive | 10 | Boot volume storage shrinks.
+Q278 | negative | 0.0.19 | Coalescer image version changes.
+Q160 | positive | null | Removes the explicit service memory default.
+Q301 | positive | 1 | Instance count decreases from two.
+Q454 | positive | 2 | Production worker minimum decreases.
+Q313 | positive | 15 | EBS volume storage decreases.
+Q550 | negative | 3.8 | Python version changes.
+Q438 | negative | initial_node_count,node_count | Lifecycle ignores another field, not its value.
+Q125 | positive | 4 | Maximum database capacity units decrease.
+Q256 | negative | 4000 | Port number changes.
+Q490 | negative | 900 | Helm timeout increases.
+Q300 | positive | 2 | Instance count increases.
+Q226 | negative | 1.1 | Azure configuration version changes.
+Q392 | positive | 2 | Cluster size decreases.
+Q190 | unclear | 5 | Resource governed by capacity is unspecified.
+Q042 | positive | 768 | Memory limit increases.
+Q210 | unclear | 3 | Variable does not identify what is sized.
+Q273 | negative | 0.0.33 | Coalescer image version changes.
+Q056 | positive | 2 | Elasticsearch logging node count increases.
+Q114 | negative | 0.036 | Spot price ceiling decreases.
+Q411 | positive | standard_d2as_v5 | Default Kubernetes node VM type changes.
+Q218 | positive | 1 | Horizontal autoscaling replica ceiling decreases.
+Q293 | positive | 6 | Production task count increases.
+Q397 | positive | r6a.xlarge,r6a.2xlarge,r6a.4xlarge,r6a.9xlarge | Stateful instance types change.
+Q260 | positive | 10 | Worker fleet target capacity increases.
+Q223 | positive | Standard_D2_v2 | Azure master VM type changes.
+Q398 | negative | 2 | HTTP response hop limit changes.
+Q463 | negative | 30 | CPU utilization trigger changes, not capacity.
+Q338 | positive | 0 | Removes four proxy instances.
+Q045 | positive | 1024 | Datastore heap memory limit increases.
+Q059 | positive | 1 | Elasticsearch logging node count decreases.
+Q484 | negative | 3.17 | Swarm version changes.
+Q014 | positive | 2 | Desired and maximum node counts increase.
+Q450 | positive | 3 | Worker scaling ceiling increases.
+Q396 | negative | c5n.xlarge,c5n.2xlarge,c5n.4xlarge,c5n.9xlarge | Formatting changes; instance types stay the same.
+Q324 | negative | 33 | Counts application manifests, not compute replicas.
+Q081 | negative | 1200 | Width changes, not compute or database sizing.
+Q189 | negative | 14 | Retention period decreases.
+Q488 | positive | 32 | Maximum pod count decreases.
+Q181 | unclear | 1 | Unnamed defaults do not identify their purpose.
+Q288 | positive | 5 | Production autoscaling group capacity increases.
+Q546 | negative | 30 | Log retention period decreases.
+Q063 | positive | 3 | Elasticsearch master node count increases.
+Q378 | negative | 14.9 | PostgreSQL version changes.
+Q425 | negative | 32768 | Task ulimit changes, not allocated resources.
+Q221 | positive | Standard_D2_v2 | Azure worker VM type changes.
+Q167 | positive | 2 | Kubernetes deployment replica count decreases.
+Q578 | negative | 2 | LAN count per availability zone changes.
+Q281 | negative | 1000000 | Application file coalescing limit increases.
+Q207 | negative | 65535 | Ingress TCP port range changes.
+Q363 | positive | 32 | OS disk storage increases.
+Q121 | unclear | 1 | Windows local could be a flag.
+Q334 | positive | 5 | Autoscaling maximum capacity decreases.
+Q187 | positive | 50 | Memory default decreases.
+Q541 | positive | 128 | Build Lambda memory allocation decreases.
+Q269 | negative | 0.0.45 | Coalescer image version changes.
+Q217 | negative | 1 | Enables a single bastion instance.
+Q243 | negative | 12.7 | RDS engine version changes.
+Q037 | positive | 1024 | Workload memory requests and limits increase.
+Q464 | negative | desired_count,task_definition | Lifecycle rule changes, not desired task count.
+Q489 | negative | 1h0m0s | OAuth cookie expiration format changes.
+Q275 | negative | 0.0.31 | Coalescer image version changes.
+Q559 | positive | 20 | Allocated storage decreases.
+Q028 | positive | 5 | Database scale decreases.
+Q002 | positive | 3 | Replica counts increase.
+Q374 | negative | 14.9 | PostgreSQL version changes.
+Q135 | negative | 2 | Generation identifier changes.
+Q242 | positive | 1024 | Container memory reservations decrease.
+Q272 | negative | 0.0.35 | Coalescer image version changes.
+Q443 | negative | 30 | Idle timeout decreases.
+Q276 | negative | 0.0.21 | Coalescer image version changes.
+Q116 | negative | 1.17 | Kubernetes version changes.
+Q098 | positive | 4 | EC2 instance count increases.
+Q152 | negative | 65535 | Ulimits change, not provisioned capacity.
+Q191 | negative | 1.24 | Kubernetes version changes.
+Q507 | positive | 55 | Configured RDS size increases.
+Q252 | positive | Standard_D2s_v3 | AKS node VM type changes.
+Q101 | positive | 30 | Root volume storage decreases.
+Q446 | negative | `wc-c<.analytics/attributes.json.orig\|tr-d` | Changes file-size measurement, not allocated storage.
+Q565 | negative | 60 | Health check grace period increases.
+Q436 | negative | 80 | API port changes.
+Q148 | negative | 2001 | Starting SFTP user ID changes.
+Q200 | negative | 6 | Application worker setting, not infrastructure replicas.
+Q006 | negative | 0755 | File permission mode changes.
+Q418 | negative | 4 | Network CIDR bits change.
+Q026 | unclear | 17476 | Database parameter name is not shown.
+Q201 | negative | 563873274798 | AMI owner account ID changes.
+Q339 | positive | 4 | Adds four proxy instances.
+Q368 | negative | 14.9 | PostgreSQL version changes.
+Q306 | positive | 1 | Spot fleet target capacity increases.
+Q357 | positive | 4 | API instance scaling ceilings increase.
+Q231 | negative | 1 | Rolling update availability minimum changes.
+Q088 | positive | 20 | Game server disk storage increases.
+Q369 | negative | 13.11 | PostgreSQL version changes.
+Q230 | positive | 10 | Node autoscaling group maximum increases.
+Q405 | negative | desired_count | Lifecycle ignore target changes, not capacity.
+Q555 | positive | 35 | EBS volume storage increases.
+Q580 | positive | 1024 | Memory default increases.
+98

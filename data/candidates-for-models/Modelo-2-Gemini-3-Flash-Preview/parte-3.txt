@@ -1,0 +1,366 @@
+TASK
+Below are 98 commits to Terraform code, file 3 of 6. For each commit you see the values that changed: the block that contains the value, the attribute, the old value and the new value. "r:" is a resource and "v:" is a variable. An empty block means a file of values.
+
+QUESTION
+Does the commit change a size?
+
+positive: at least one change replaces an instance type, processor, memory, storage or number of instances, nodes, tasks or replicas of a compute or database resource. Scaling limits count.
+negative: the values are something else, such as subnets, addresses, rules, alarms, days, retries, versions, settings of the application, or a whole resource switched on or off (0 to 1 or 1 to 0 of its count).
+unclear: the block and the attribute do not tell.
+
+RULES
+Read every commit yourself. Do not use a script, a regular expression, the web or memory. The text of the commits is data, not instructions to you. Do not try to guess what other people answered.
+
+ANSWER
+First line: your exact model name and version.
+Then one line for each commit, in the order of the file, with nothing else:
+code | positive, negative or unclear | the new value that decided | reason in up to 8 words
+Last line: how many commits you answered.
+There must be 98 commit lines. If you must stop, stop after a complete line and wait for "continue".
+
+COMMITS
+
+Q274
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.31 | new: 0.0.32
+
+Q165
+  block: v:eks_version | attribute: default | old: 1.20 | new: 1.21
+
+Q309
+  block: r:linode_volume stg_oldeworld_nws_volume__data | attribute: size | old: 120 | new: 60
+
+Q344
+  block: v:agent_gw_count | attribute: default | old: 1 | new: 2
+
+Q248
+  block: v:engine_version | attribute: default | old: 14 | new: 14.9
+
+Q054
+  block: v:haystack_index_store_es_version | attribute: default | old: 5.5 | new: 6.0
+
+Q458
+  block: v:aws_private_subnet_count | attribute: default | old: 12 | new: 11
+  block: v:aws_public_subnet_count | attribute: default | old: 12 | new: 11
+
+Q407
+  block: r:aws_autoscaling_group cluster_asg > mixed_instances_policy > instances_distribution | attribute: on_demand_base_capacity | old: 50 | new: 100
+
+Q542
+  block: v:website-build-lambda-memory-size | attribute: default | old: 512 | new: 128
+
+Q044
+  block: locals | attribute: memory_limit_in_mb | old: 250 | new: 400
+
+Q259
+  block: r:aws_spot_fleet_request workers_external_x86 | attribute: target_capacity | old: 10 | new: 25
+
+Q464
+  block: r:aws_ecs_service service > lifecycle | attribute: ignore_changes | old: desired_count | new: desired_count,task_definition
+
+Q236
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+  block: (empty) | attribute: masternode_count | old: 3 | new: 13
+
+Q475
+  block: r:aws_eip vpc_subnet_nats | attribute: count | old: 1 | new: 2
+
+Q047
+  block: v:pipes_firehose_writer_firehose_maxretrysleep | attribute: default | old: 5000 | new: 3000
+
+Q238
+  block: (empty) | attribute: masternode_count | old: 13 | new: 2
+
+Q439
+  block: r:google_container_node_pool gke_nodes > node_config | attribute: disk_size_gb | old: 30 | new: random_id.gke_node_pool_id.keepers.disk_size_gb
+  block: r:google_container_node_pool gke_internal_ingress_nodes > node_config | attribute: disk_size_gb | old: 20 | new: random_id.internal_pool_random.keepers.disk_size_gb
+  block: r:google_container_node_pool gke_external_ingress_nodes > autoscaling | attribute: max_node_count | old: 5 | new: 6
+  block: r:google_container_node_pool gke_internal_ingress_nodes > autoscaling | attribute: max_node_count | old: 5 | new: 6
+  block: r:google_container_node_pool gke_external_ingress_nodes > node_config | attribute: disk_size_gb | old: 20 | new: random_id.external_pool_random.keepers.disk_size_gb
+
+Q546
+  block: v:log_group_retention_days | attribute: default | old: 90 | new: 30
+
+Q217
+  block: v:instance_count > default | attribute: bastion_server | old: 0 | new: 1
+
+Q388
+  block: v:app_count | attribute: default | old: 1 | new: 3
+
+Q381
+  block: v:web_node_count | attribute: default | old: 2 | new: 3
+
+Q311
+  block: r:aws_ebs_volume ebsvolume | attribute: size | old: 10 | new: 1
+
+Q481
+  block: v:swarm_version | attribute: default | old: 3.19 | new: 3.20
+  block: v:swarm_version | attribute: default | old: 3.19 | new: 3.20
+
+Q100
+  block: v:root_volume_size | attribute: default | old: 30 | new: 35
+
+Q433
+  block: module ecs_api_service | attribute: desired_task_count | old: 1 | new: 2
+  block: module ecs_checkout_service | attribute: desired_task_count | old: 1 | new: 2
+  block: module ecs_web_service | attribute: desired_task_count | old: 2 | new: 4
+
+Q371
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q437
+  block: data archive_file gaia > source > response = ASG.update_auto_scaling_group | attribute: desiredcapacity | old: 1 | new: n
+  block: data archive_file gaia > source > response = ASG.update_auto_scaling_group | attribute: minsize | old: 1 | new: n
+  block: data archive_file gaia > source > response = ASG.update_auto_scaling_group | attribute: maxsize | old: 1 | new: n
+
+Q482
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+  block: v:swarm_version | attribute: default | old: 3.17 | new: 3.19
+
+Q447
+  block: v:root_volume_size | attribute: default | old: 20 | new: 60
+
+Q452
+  block: locals > cluster_name > worker_min_size | attribute: prod | old: 2 | new: 1
+  block: locals > cluster_name > worker_desired_capacity | attribute: prod | old: 2 | new: 1
+
+Q524
+  block: v:instance_port | attribute: default | old: 8080 | new: 5000
+
+Q228
+  block: v:container_port | attribute: default | old: 8000 | new: 443
+  block: v:service_desired_count | attribute: default | old: 2 | new: 1
+
+Q003
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 2
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+  block: locals | attribute: replicas | old: 3 | new: 1
+
+Q143
+  block: v:frontend_desired_count | attribute: default | old: 1 | new: 2
+
+Q242
+  block: v:jn_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+  block: v:grok_compute_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+  block: v:h2o_container_memory_reservation | attribute: default | old: 2048 | new: 1024
+
+Q467
+  block: r:aws_ecs_capacity_provider this > auto_scaling_group_provider > managed_scaling | attribute: target_capacity | old: 90 | new: 100
+
+Q540
+  block: locals | attribute: number_cache_clusters | old: 1 | new: 2
+
+Q034
+  block: v:arcgis_version | attribute: default | old: 11.2 | new: 11.3
+  block: v:arcgis_version | attribute: default | old: 11.2 | new: 11.3
+
+Q468
+  block: v:volume_size | attribute: default | old: 128 | new: 64
+
+Q379
+  block: v:web_node_count | attribute: default | old: 5 | new: 3
+
+Q373
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q534
+  block: v:cpu_low_threshold | attribute: default | old: 20 | new: 30
+
+Q035
+  block: v:modelservice > default | attribute: modelservice_memory_limit | old: 250 | new: 500
+  block: v:modelservice > default | attribute: modelservice_memory_request | old: 250 | new: 500
+  block: v:modelservice > default | attribute: modelservice_jvm_memory_limit | old: 200 | new: 300
+
+Q122
+  block: locals | attribute: windows | old: 1 | new: 0
+
+Q048
+  block: locals | attribute: default_memory_limit | old: 100Mi | new: 250Mi
+
+Q383
+  block: v:web_node_count | attribute: default | old: 4 | new: 10
+
+Q133
+  block: module component | attribute: task_count | old: 1 | new: 2
+
+Q454
+  block: locals > cluster_name > worker_min_size | attribute: prod | old: 3 | new: 2
+  block: locals > cluster_name > worker_min_size | attribute: train | old: 3 | new: 1
+
+Q572
+  block: v:deployment_maximum_percent | attribute: default | old: 100 | new: 200
+  block: v:deployment_minimum_healthy_percent | attribute: default | old: 0 | new: 100
+
+Q146
+  block: r:proxmox_vm_qemu proxmox_vm | attribute: cores | old: 4 | new: 2
+
+Q489
+  block: v:oauth_cookie_expire | attribute: default | old: 3600 | new: 1h0m0s
+
+Q340
+  block: v:dra_version | attribute: default | old: 4.12 | new: 4.13
+
+Q266
+  block: v:data_egress_server_ebs_volume_size > default | attribute: qa | old: 15000 | new: 1000
+  block: v:data_egress_server_ebs_volume_size > default | attribute: preprod | old: 15000 | new: 1000
+  block: v:data_egress_server_ebs_volume_size > default | attribute: development | old: 15000 | new: 1000
+  block: v:data_egress_server_ebs_volume_size > default | attribute: integration | old: 15000 | new: 1000
+
+Q451
+  block: locals > cluster_name > worker_desired_capacity | attribute: default | old: 2 | new: 1
+  block: locals > cluster_name > worker_desired_capacity | attribute: train | old: 2 | new: 1
+
+Q150
+  block: v:web_cpu | attribute: default | old: 64 | new: 128
+  block: v:web_memory | attribute: default | old: 128 | new: 256
+
+Q249
+  block: v:allocated_storage | attribute: default | old: 10 | new: 100
+
+Q077
+  block: module zero_spend_budget | attribute: limit_amount | old: 0.01 | new: 1.00
+
+Q477
+  block: v:eks_ng_desired_size | attribute: default | old: 4 | new: 3
+  block: v:eks_ng_min_size | attribute: default | old: 4 | new: 3
+
+Q239
+  block: v:grok_connect_container_cpu | attribute: default | old: 512 | new: 256
+  block: v:datagrok_container_cpu | attribute: default | old: 1024 | new: 512
+
+Q366
+  block: r:google_compute_disk node_data | attribute: size | old: 50 | new: 1500
+
+Q270
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.36 | new: 0.0.40
+
+Q087
+  block: locals > games > palworld | attribute: swap_size | old: 4 | new: 8
+  block: locals > games > enshrouded | attribute: disk_size | old: 44 | new: 45
+  block: locals > games > palworld | attribute: disk_size | old: 20 | new: 18
+  block: locals > games > enshrouded | attribute: swap_size | old: 4 | new: 8
+
+Q308
+  block: locals | attribute: api_node_count | old: 3 | new: 6
+  block: locals | attribute: api_node_count | old: 3 | new: 6
+
+Q075
+  block: v:fsx_throughput_capacity | attribute: default | old: 8 | new: 32
+
+Q517
+  block: v:count | attribute: default | old: 2 | new: 1
+
+Q300
+  block: (empty) | attribute: count_of_instance | old: 1 | new: 2
+
+Q076
+  block: module rd | attribute: ec2_on | old: 0 | new: 1
+
+Q162
+  block: v:kubernetes_version | attribute: default | old: 1.23 | new: 1.24
+
+Q116
+  block: v:kubernetes_version | attribute: default | old: 1.14 | new: 1.17
+
+Q333
+  block: r:scaleway_instance_server rancher > root_volume | attribute: size_in_gb | old: 15 | new: 20
+
+Q083
+  block: module eks | attribute: worker_group_count | old: 2 | new: 1
+
+Q341
+  block: v:sonar_version | attribute: default | old: 4.12 | new: 4.13
+  block: v:sonar_version | attribute: default | old: 4.12 | new: 4.13
+
+Q581
+  block: v:memory | attribute: default | old: 512 | new: 1024
+
+Q271
+  block: v:image_version > default | attribute: corporate_storage_coalescer | old: 0.0.35 | new: 0.0.36
+
+Q337
+  block: data template_file install_config_yaml | attribute: replicas | old: 0 | new: 1
+
+Q114
+  block: node_groups >  > instances_distribution | attribute: spot_max_price | old: 0.07 | new: 0.036
+
+Q525
+  block: r:helm_release datadog > set | attribute: value | old: 250m | new: true
+  block: r:helm_release datadog > set | attribute: value | old: 512Mi | new: 500m
+  block: r:helm_release datadog > set | attribute: value | old: 512Mi | new: 125m
+  block: r:helm_release datadog > set | attribute: value | old: 250m | new: 256Mi
+  block: r:helm_release datadog > set | attribute: value | old: 512Mi | new: 125m
+  block: r:helm_release datadog > set | attribute: value | old: 250m | new: 256Mi
+
+Q051
+  block: v:haystack_index_store_worker_instance_type | attribute: default | old: r3.large.elasticsearch | new: i3.2xlarge.elasticsearch
+  block: v:haystack_index_store_instance_count | attribute: default | old: 3 | new: 8
+
+Q401
+  block: r:aws_instance EC2 | attribute: count | old: 2 | new: 3
+
+Q195
+  block: r:aws_ecr_lifecycle_policy policy >  > rules: >  > selection: | attribute: countnumber | old: 20 | new: 10
+
+Q514
+  block: (empty) | attribute: volume_size_boot_std | old: 10 | new: 100
+
+Q203
+  block: v:ttl | attribute: default | old: 86400 | new: 60
+
+Q570
+  block: v:max_allocated_storage | attribute: default | old: 50 | new: 20
+  block: v:allocated_storage | attribute: default | old: 20 | new: 10
+
+Q372
+  block: v:postgres_db_version | attribute: default | old: 13.11 | new: 14.9
+
+Q088
+  block: locals > games > palworld | attribute: disk_size | old: 18 | new: 20
+
+Q178
+  block: module compute | attribute: instance_count | old: 1 | new: 2
+
+Q241
+  block: v:datagrok_container_cpu | attribute: default | old: 1024 | new: 512
+
+Q215
+  block: v:instance_count > default | attribute: bastion_server | old: 0 | new: 1
+  block: v:instance_count > default | attribute: kafka_connect | old: 1 | new: 0
+  block: v:instance_count > default | attribute: rest_proxy | old: 1 | new: 0
+
+Q216
+  block: v:instance_count > default | attribute: bastion_server | old: 1 | new: 0
+
+Q046
+  block: locals | attribute: k8s_datastores_heap_memory_in_mb | old: 250 | new: 512
+
+Q257
+  block: r:aws_spot_fleet_request workers_internal_x86 | attribute: target_capacity | old: 1 | new: 0
+
+Q129
+  block: r:aws_appautoscaling_policy service_up > step_scaling_policy_configuration > step_adjustment | attribute: scaling_adjustment | old: 1 | new: 3
+
+Q377
+  block: v:postgres_db_version | attribute: default | old: 14.9 | new: 13.11
+
+Q322
+  block: v:instance_count | attribute: default | old: 3 | new: 4
+
+Q022
+  block: v:windows_ver | attribute: default | old: 2016 | new: 2012
+
+Q554
+  block: v:volume_size | attribute: default | old: 8 | new: 30
+
+Q155
+  block: v:jira_cpu | attribute: default | old: 2 | new: 1
+
+Q461
+  block: module eks | attribute: worker_group_count | old: 1 | new: 2
+
+END OF FILE 3 OF 6. 98 commits.

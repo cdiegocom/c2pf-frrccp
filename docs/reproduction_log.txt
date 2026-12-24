@@ -1,0 +1,51 @@
+python 3.13.18 on Linux x86_64; numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2
+mode: full
+study.py: exit 0, 44 s
+check_model.py: exit 0, 10 s
+robustness.py: exit 0, 327 s
+studies2.py: exit 0, 202 s
+studies3.py: exit 0, 47 s
+cases_dg.py: exit 0, 0 s
+analyze_models.py: exit 0, 0 s
+studies4.py: exit 0, 43 s
+check_studies4.py: exit 0, 0 s
+caps 14.91538326740703 154.1119151997941 313.96303203467124
+1z 8.14 0.0977 0.0
+2z 16.28 0.0 0.9023
+3z 12.732 0.0004 0.9093
+3z no reserve 8.283 0.0907 0.2748
+mismatch 0 of 80
+studies5.py: exit 0, 0 s
+census_result.py: exit 0, 1 s
+audit_589.py: exit 0, 0 s
+analyze_589.py: exit 0, 1 s
+studies7.py: exit 0, 2 s
+benchmark.py: exit 0, 8 s
+studies6.py: exit 0, 44 s
+make_numbers.py: exit 0, 2 s
+make_figures.py: exit 0, 2 s
+benchmark.json: equal
+benchmark_cases.json: equal
+cases_dg.json: equal
+census_result.json: equal
+check_model.json: equal
+model_check.json: equal
+models_589.json: equal
+results.json: equal
+robustness.json: equal
+studies2.json: equal
+studies3.json: equal
+studies4.json: equal
+studies5.json: equal
+studies6.json: equal
+studies7.json: equal
+numbers.tex: equal
+tab_anchor.tex: equal
+tab_app.tex: equal
+tab_avail.tex: equal
+tab_baseline.tex: equal
+tab_cases.tex: equal
+tab_rev.tex: equal
+audit_589.csv: equal
+audit_589_changes.csv: equal
+RESULT: everything compared is equal

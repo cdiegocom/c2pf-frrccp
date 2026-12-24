@@ -1,0 +1,11 @@
+block,attribute,old,new,reading,why
+,default,*,*,unclear,no enclosing block names the value
+v:datadog_enabled,default,*,*,no,option
+r:helm_release datadog > set,value,*,*,unclear,values of different settings are paired
+module aws_s3_bucket,count,*,*,no,number of buckets
+r:kubernetes_stateful_set couchdb > spec > template > spec > container > resources > requests,cpu,.5,500m,no,same quantity written in another way
+v:metrictank > default,memory_limit,4000Mi,4000,no,same quantity written in another way
+v:metrictank > default,memory_limit,250Mi,250,no,same quantity written in another way
+v:instance_count > default,bastion_server,*,*,no,switches a whole resource on or off
+v:instance_count > default,kafka_connect,*,*,no,switches a whole resource on or off
+v:instance_count > default,rest_proxy,*,*,no,switches a whole resource on or off

@@ -1,0 +1,100 @@
+ChatGPT (exact model version unavailable)
+Q150 | positive | 128 | Increases web CPU allocation
+Q277 | negative | 0.0.20 | Updates the container image version
+Q117 | negative | 1.31 | Updates the cluster version
+Q003 | positive | 2 | Reduces the replica count
+Q576 | positive | 2500 | Increases EBS volume capacity
+Q158 | negative | ON_DEMAND | Changes the instance purchasing model
+Q162 | negative | 1.24 | Updates the Kubernetes version
+Q271 | negative | 0.0.36 | Updates the container image version
+Q473 | negative | 5 | Counts Elastic IP addresses
+Q036 | positive | 500 | Increases workload memory allocation
+Q537 | negative | 3 | Changes the spot price markup
+Q099 | positive | 3 | Increases the RDS instance count
+Q536 | negative | 7 | Changes log retention days
+Q129 | positive | 3 | Increases the service scale-out step
+Q253 | positive | Standard_D2s_v4 | Changes the node pool VM type
+Q274 | negative | 0.0.32 | Updates the container image version
+Q376 | negative | 14.9 | Updates the PostgreSQL version
+Q486 | positive | 0 | Changes the runner scaling limit
+Q335 | negative | 10 | Changes the DNS cache lifetime
+Q286 | positive | 10 | Increases the autoscaling group instance limit
+Q188 | negative | 14 | Changes retention days
+Q139 | positive | 256 | Increases Lambda memory allocation
+Q337 | negative | 1 | Enables a previously absent single replica
+Q475 | negative | 2 | Counts Elastic IP addresses
+Q345 | unclear | 2 | Gateway count does not identify resource type
+Q029 | positive | 1 | Reduces the Heroku dyno count
+Q263 | positive | 0 | Sets Spot Fleet target capacity to zero
+Q102 | positive | 8 | Increases root volume capacity
+Q341 | negative | 4.13 | Updates the software version
+Q431 | negative | 200 | Changes the PHP process manager configuration
+Q587 | negative | 600 | Changes token lease renewal timing
+Q255 | positive | 100 | Increases database storage capacity
+Q061 | positive | 1 | Reduces the Kafka broker count
+Q347 | unclear | 2 | Gateway count does not identify resource type
+Q362 | positive | 20% | Changes an iSCSI partition boundary
+Q041 | positive | 4000 | Changes the workload memory limit
+Q543 | positive | 1 | Lowers the node group scaling limit
+Q340 | negative | 4.13 | Updates the software version
+Q562 | positive | 1 | Reduces the Ubuntu instance count
+Q585 | positive | 1 | Reduces the frontend CPU core count
+Q505 | negative | 50000 | Changes an application buffer setting
+Q497 | negative | 180 | Changes log retention days
+Q054 | negative | 6.0 | Updates the Elasticsearch version
+Q583 | positive | 2 | Reduces desired autoscaling capacity
+Q569 | positive | 50 | Increases the storage autoscaling limit
+Q453 | positive | 6 | Raises the worker scaling limit
+Q048 | positive | 250Mi | Increases the default memory limit
+Q361 | positive | 20% | Changes an iSCSI partition boundary
+Q023 | positive | 1 | Lowers the autoscaling group minimum
+Q092 | negative | 10 | Changes the application player limit
+Q046 | positive | 512 | Increases datastore heap memory
+Q401 | positive | 3 | Increases the EC2 instance count
+Q034 | negative | 11.3 | Updates the ArcGIS version
+Q035 | positive | 500 | Increases the service memory limit
+Q052 | positive | 1 | Reduces the Elasticsearch node count
+Q183 | positive | 3 | Increases the CouchDB replica count
+Q296 | positive | 3 | Increases the task count to three
+Q176 | positive | 5 | Lowers the node pool scaling limit
+Q532 | positive | 4 | Increases the instance count
+Q119 | positive | 1 | Reduces the EC2 instance count
+Q518 | positive | 1 | Reduces the application instance count
+Q496 | negative | 0 | Changes the deployment cutover wait time
+Q462 | positive | 10 | Raises the cluster instance limit
+Q482 | negative | 3.19 | Updates the Swarm version
+Q491 | negative | 1.14 | Updates the Kubernetes version
+Q205 | negative | 6 | Changes the Ansible branch
+Q155 | positive | 1 | Reduces Jira CPU allocation
+Q465 | unclear | 3 | Helm override keys are not shown
+Q315 | positive | 15 | Increases EBS volume capacity
+Q424 | negative | 32768 | Changes a process ulimit setting
+Q161 | negative | 4.0 | Updates the MongoDB version
+Q449 | positive | 15 | Increases cluster EBS volume capacity
+Q381 | positive | 3 | Increases the web node count
+Q455 | negative | 4 | Counts availability zones, not nodes
+Q494 | negative | 1 | Enables a single demo instance
+Q321 | unclear | 3 | Client count does not identify resource type
+Q130 | negative | 12 | Changes a dashboard widget position
+Q413 | positive | 0 | Reduces container replicas from two to zero
+Q008 | positive | 1 | Reduces the master node count
+Q124 | positive | 2 | Increases the database instance count
+Q526 | unclear | 587 | Generic config value has no identified purpose
+Q527 | positive | 8 | Raises the ECS cluster instance limit
+Q387 | positive | 4 | Increases the web node count
+Q403 | positive | 1000 | Raises the maximum instance scaling step
+Q039 | positive | 2000m | Increases the workload CPU limit
+Q267 | positive | 650 | Raises the batch compute CPU ceiling
+Q451 | positive | 1 | Reduces the desired worker count
+Q342 | negative | 4.12.0.10 | Updates the software version
+Q524 | negative | 5000 | Changes the instance network port
+Q441 | positive | 5 | Raises the node pool scaling limit
+Q508 | positive | 1 | Reduces the instance count per zone
+Q377 | negative | 13.11 | Changes the PostgreSQL version
+Q264 | positive | 0 | Sets Spot Fleet target capacity to zero
+Q579 | unclear | 500 | Minion count does not identify resource type
+Q353 | negative | 15.00 | Changes the database engine version
+Q051 | positive | i3.2xlarge.elasticsearch | Changes the Elasticsearch worker instance type
+Q391 | negative | 3 | Counts cluster zones, not nodes
+Q564 | positive | 1 | Reduces the Ubuntu instance count
+98

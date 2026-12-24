@@ -1,0 +1,152 @@
+{
+ "models": {
+  "GPT-6.2": {
+   "answers": 100,
+   "yes": 37,
+   "literal_fail": 0,
+   "exchange_fail": 0,
+   "path_wrong": 0,
+   "paths": 0,
+   "excluded": false,
+   "agree_script": 98,
+   "kappa_script": 0.9566160520607375
+  },
+  "Gemini 3 Flash Preview": {
+   "answers": 100,
+   "yes": 36,
+   "literal_fail": 0,
+   "exchange_fail": 0,
+   "path_wrong": 0,
+   "paths": 0,
+   "excluded": false,
+   "agree_script": 99,
+   "kappa_script": 0.9781659388646288
+  },
+  "DeepSeek-V3.2": {
+   "answers": 100,
+   "yes": 40,
+   "literal_fail": 1,
+   "exchange_fail": 4,
+   "path_wrong": 0,
+   "paths": 100,
+   "excluded": false,
+   "agree_script": 95,
+   "kappa_script": 0.8936170212765956
+  },
+  "Grok 4.5": {
+   "answers": 99,
+   "yes": 21,
+   "literal_fail": 4,
+   "exchange_fail": 9,
+   "path_wrong": 0,
+   "paths": 0,
+   "excluded": true,
+   "agree_script": 72,
+   "kappa_script": 0.33457804331590757
+  }
+ },
+ "used": [
+  "GPT-6.2",
+  "Gemini 3 Flash Preview",
+  "DeepSeek-V3.2"
+ ],
+ "fleiss": [
+  0.9290142444749419,
+  0.8597475455820476,
+  0.9854113985605915
+ ],
+ "all_equal": 95,
+ "pairs": {
+  "GPT-6.2 | Gemini 3 Flash Preview": [
+   99,
+   0.9784296807592752
+  ],
+  "GPT-6.2 | DeepSeek-V3.2": [
+   95,
+   0.8945147679324894
+  ],
+  "Gemini 3 Flash Preview | DeepSeek-V3.2": [
+   96,
+   0.9152542372881355
+  ]
+ },
+ "majority": {
+  "n": 100,
+  "yes": 36,
+  "agree_script": 99,
+  "differ": [
+   [
+    "P072",
+    "W",
+    "no",
+    "yes"
+   ]
+  ]
+ },
+ "disagreements": [
+  [
+   "P045",
+   "W",
+   "no",
+   "no",
+   "yes"
+  ],
+  [
+   "P050",
+   "W",
+   "no",
+   "no",
+   "yes"
+  ],
+  [
+   "P051",
+   "W",
+   "no",
+   "no",
+   "yes"
+  ],
+  [
+   "P071",
+   "W",
+   "no",
+   "no",
+   "yes"
+  ],
+  [
+   "P087",
+   "W",
+   "yes",
+   "no",
+   "no"
+  ]
+ ],
+ "strata": {
+  "D": [
+   35,
+   35
+  ],
+  "W": [
+   1,
+   55
+  ],
+  "N": [
+   0,
+   10
+  ]
+ },
+ "precision": [
+  1.0,
+  0.9313224141405435,
+  0.9999869010065268
+ ],
+ "recall": [
+  0.8992153895172853,
+  0.6659559793116018,
+  0.9888334095177927
+ ],
+ "rate": [
+  0.022287762280438956,
+  0.019833329116610367,
+  0.029779870227313196
+ ]
+}

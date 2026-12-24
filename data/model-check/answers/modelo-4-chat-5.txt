@@ -1,0 +1,21 @@
+FILE 5 OF 7 | deepseek-chat
+P056 | no | | | | variables.tf
+P007 | yes | unclear | t3.medium | t2.20xlarge | examples/prefect/variables.tf
+P030 | yes | down | 2 | 1 | main.tf
+P040 | no | | | | sqs_autoscaling_service/main.tf
+P067 | no | | | | variables.tf
+P088 | yes | both | t3.micro | t2.micro | variables.tf
+P066 | yes | down | c5d.4xlarge | t3.large | deploy-cockroachdb-om-aws-ec2/variables.tf
+P050 | yes | up | 0 | 1 | aws/9-application-load-balancer-with-autoscaling-group/outputs.tf
+P001 | no | | | | terraform/variables.tf
+P061 | yes | unclear | t3.xlarge | m5.2xlarge | main.tf
+P076 | yes | up | 3 | 5 | iam.tf
+P019 | no | | | | stage/services/webserver-cluster/main.tf
+P082 | no | | | | modules/terraform-aws-deadline-spot/main.tf
+P048 | yes | up | 0 | 1 | terraform.tfvars
+P023 | yes | down | t2.medium | t2.micro | coreos-cluster/tfcommon/override.tf
+P036 | no | | | | app-infrastructure/variables.tf
+P013 | yes | down | 5120 | 4096 | infrastructure/production/workflow-processor.tf
+P080 | yes | down | 2 | 0 | iac/ecs.tf
+P047 | yes | up | 512 | 1024 | infrastructure/production/workflow-processor.tf
+19 commits read in full; NOT READ: none

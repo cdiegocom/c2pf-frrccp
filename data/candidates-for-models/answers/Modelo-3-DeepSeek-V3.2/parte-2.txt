@@ -1,0 +1,100 @@
+claude-3-5-sonnet-20241022
+Q252 | positive | Standard_D2s_v3 | vm_size changed
+Q476 | negative | 60m | timeout increase
+Q172 | positive | 1 | number_of_controllers reduced
+Q243 | negative | 12.7 | database version change
+Q308 | positive | 6 | api_node_count increased
+Q281 | negative | 1000000 | max files setting
+Q587 | negative | 600 | token renewal settings
+Q194 | negative | 2 | route table count reduced
+Q320 | positive | 3 | worker_count reduced
+Q549 | positive | 1 | mongodb_node_count reduced
+Q192 | negative | 2 | bucket count from 0 to 2
+Q538 | negative | 2 | spot instance price percentage
+Q196 | positive | 1 | max_capacity reduced
+Q055 | positive | 512 | volume size increased
+Q236 | positive | 13 | masternode_count increased
+Q461 | positive | 2 | worker_group_count increased
+Q253 | positive | Standard_D2s_v4 | vm_size changed
+Q541 | positive | 128 | lambda memory size reduced
+Q378 | negative | 14.9 | database version change
+Q291 | positive | 21 | asg max and desired increased
+Q409 | positive | Standard_D2_v5 | vm_size changed
+Q380 | positive | 5 | web_node_count increased
+Q249 | positive | 100 | allocated_storage increased
+Q290 | positive | 1 | asg_desired from 0 to 1
+Q428 | negative | 15m | timeout increase
+Q319 | positive | 3 | worker_count reduced
+Q263 | positive | 0 | target_capacity reduced to 0
+Q286 | positive | 10 | asg max and desired increased
+Q010 | negative | 1.28 | cluster version upgrade
+Q151 | positive | 64 | cpu reduced
+Q345 | positive | 2 | gw_count increased
+Q347 | positive | 2 | gw_count increased
+Q270 | negative | 0.0.40 | image version change
+Q029 | positive | 1 | quantity reduced
+Q293 | positive | 6 | task_count increased
+Q009 | negative | 4141 | container port change
+Q482 | negative | 3.19 | swarm version upgrade
+Q579 | positive | 500 | evil_minion_count increased
+Q212 | positive | 3 | asg_max_instance_count increased
+Q116 | negative | 1.17 | kubernetes version upgrade
+Q285 | positive | 21 | asg max and desired increased
+Q393 | positive | 3 | cluster_size increased
+Q111 | positive | 4 | asg_max increased
+Q059 | positive | 1 | logging_es_nodes reduced
+Q126 | positive | 50 | instance_count increased
+Q467 | positive | 100 | target_capacity increased
+Q267 | positive | 650 | max_cpus increased
+Q536 | negative | 7 | log retention days reduced
+Q324 | negative | 33 | manifest count increased
+Q424 | positive | 16384 | ulimit softlimit increased
+Q339 | positive | 4 | instance count from 0 to 4
+Q447 | positive | 60 | root_volume_size increased
+Q389 | negative | 2222 | healthcheck port change
+Q373 | negative | 13.11 | database version downgrade
+Q358 | negative | 3000 | port range change
+Q043 | negative | 0 | batch interval change
+Q315 | positive | 15 | ebs volume size increased
+Q478 | negative | 1.22 | eks cluster version upgrade
+Q076 | positive | 1 | ec2_on from 0 to 1
+Q141 | positive | 20 | allocated_storage increased
+Q258 | positive | 1 | target_capacity reduced
+Q287 | positive | 1 | asg max and desired reduced
+Q459 | positive | 4 | num_cpus increased
+Q158 | negative | ON_DEMAND | capacity type change
+Q552 | positive | 30 | instance_volume_size increased
+Q046 | positive | 512 | heap memory increased
+Q095 | negative | 2 | suffix digits format change
+Q057 | positive | 2 | logging_es_nodes increased
+Q469 | positive | 128 | volume_size increased
+Q230 | positive | 10 | node_asg_max_size increased
+Q174 | negative | 1 | boolean flag enabled
+Q208 | negative | 5 | ansible_branch version change
+Q371 | negative | 13.11 | database version downgrade
+Q138 | negative | 1.14 | kube version upgrade
+Q402 | positive | 10 | extra_disk_size increased
+Q173 | negative | 1 | boolean flag enabled
+Q185 | positive | 80 | db_allocated_storage_max increased
+Q530 | positive | 4 | ecs_autoscale_max_instances increased
+Q372 | negative | 14.9 | database version upgrade
+Q325 | negative | 28 | manifest count increased
+Q423 | positive | 5 | agent_count increased
+Q090 | positive | 15 | disk_size increased
+Q079 | positive | 3 | instance_counts increased
+Q484 | negative | 3.17 | swarm version upgrade
+Q193 | positive | 5 | nb_users reduced
+Q175 | negative | 12000 | port number change
+Q328 | negative | 5 | performance multiplier change
+Q202 | negative | 563873274798 | account id change
+Q363 | positive | 32 | os_disk size_gb increased
+Q382 | positive | 2 | web_node_count reduced
+Q522 | positive | 0 | node_group counts reduced to 0
+Q474 | negative | 5 | certificate validity years
+Q027 | positive | 100 | database_size increased
+Q163 | negative | 1.23 | kubernetes version upgrade
+Q336 | negative | ~>1.10 | provider version constraint
+Q069 | positive | 1 | max_farspark_servers reduced
+Q242 | positive | 1024 | memory_reservation reduced
+Q450 | positive | 2 | worker_min_size increased
+98

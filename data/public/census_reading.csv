@@ -1,0 +1,1162 @@
+stratum,repository,commit,block,attribute,old,new,reading
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,0fe425e4457065798c07698f17e0f74a5c0fa89d,locals,replicas,3,1,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,2,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,2,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,2,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,1,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,1,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,1,3,size
+W,18F/identity-secops,730d302ab156230d5c2782d54129c8e7cf300419,locals,replicas,1,3,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,2,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,2,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,2,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,1,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,1,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,1,size
+W,18F/identity-secops,88dc5306a06cf4a53523c1dd3c4f340966afd3d7,locals,replicas,3,1,size
+N,AlexNPavel/tectonic-vagrant-test,3e8a1160ef7e5edfbb56fb1b56d69b6c7a511dfa,,tectonic_master_count,3,1,size
+N,AlexNPavel/tectonic-vagrant-test,3e8a1160ef7e5edfbb56fb1b56d69b6c7a511dfa,,tectonic_etcd_count,3,1,size
+N,AlexNPavel/tectonic-vagrant-test,3e8a1160ef7e5edfbb56fb1b56d69b6c7a511dfa,,tectonic_worker_count,4,2,size
+N,AlexNPavel/tectonic-vagrant-test,fe53340824aca4a69b071b26b7b5dc5baf0a1198,data ignition_file max-user-watches,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,fe53340824aca4a69b071b26b7b5dc5baf0a1198,data ignition_file kubelet-env,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file s3-puller,mode,555,0755,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file max-user-watches,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file detect-master,mode,555,0755,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file init-assets,mode,555,0755,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubeconfig,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file max-user-watches,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubelet-env,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubeconfig,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file max-user-watches,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubelet-env,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubeconfig,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file max-user-watches,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,8ee7ccba84f15d43731a5cba312b4fcf80b8969e,data ignition_file kubelet-env,mode,420,0644,no
+N,AlexNPavel/tectonic-vagrant-test,a00ecff745d74b44de45d3a49ee23dfdf9e0a47e,v:tectonic_aws_master_root_volume_iops,default,0,100,no
+N,AlexNPavel/tectonic-vagrant-test,a00ecff745d74b44de45d3a49ee23dfdf9e0a47e,v:tectonic_aws_worker_root_volume_iops,default,0,100,no
+N,AlexNPavel/tectonic-vagrant-test,a00ecff745d74b44de45d3a49ee23dfdf9e0a47e,v:tectonic_aws_etcd_root_volume_iops,default,0,100,no
+N,AlexNPavel/tectonic-vagrant-test,c7baec333ee173e65c7d595c49a6fca645af4e70,,master_count,3,1,size
+N,AlexNPavel/tectonic-vagrant-test,c7baec333ee173e65c7d595c49a6fca645af4e70,,master_count,3,1,size
+W,AlphaEzops/terraform-aws-ecs,2ae6dfbfb6f98465caba5a1326a68ee0476f5a4b,v:container_port,default,80,4141,no
+N,Amits64/Terraform_repo,d1b47a2deb1df3bc0ec985e211d68f88858b2d24,v:cluster_version,default,1.21,1.28,no
+W,AndreySlivk23/judst,aa20afad2d982b408215d16e5f8aad35871b603e,v:asm_flash_capacity,default,100,2,size
+W,AndreySlivk23/judst,aa20afad2d982b408215d16e5f8aad35871b603e,v:asm_data_capacity,default,200,5,size
+N,AndreySlivk23/judst,06039dc1c6b0123a5af2dbd1f3be19adeb8d362a,r:aws_ebs_volume disk_xvdf,size,400,6000,size
+W,ArpchanHospital/bahmni-infra,ee45d0c61fed11145feed48fc7197a9f35319ac0,,desired_num_of_nodes,0,1,size
+W,ArpchanHospital/bahmni-infra,ee45d0c61fed11145feed48fc7197a9f35319ac0,,min_num_of_nodes,0,1,size
+W,ArpchanHospital/bahmni-infra,a3f1077e0a37befbc924b0f0f4d4d9e2318a7471,,desired_num_of_nodes,1,2,size
+W,ArpchanHospital/bahmni-infra,a3f1077e0a37befbc924b0f0f4d4d9e2318a7471,,max_num_of_nodes,1,2,size
+N,ArtiomL/aws-terraform,715c72fc984c8972e15a8cc85f38f31f229ffca5,r:aws_instance adct,count,4,3,size
+W,AviatrixSystems/terraform-aviatrix-aws-controlplane,f7a7ab8b355bc2f85d6cd9a8c00554367943c610,v:root_volume_size,default,32,64,size
+W,BigDataBoutique/elasticsearch-cloud-deploy,2446aa64a759d8117148d00229c112993ddda0b1,v:masters_count,default,1,3,size
+N,CirclesUBI/infrastructure-provisioning,c0be518ccae230fcfa0e0b49234ee37734ebeb23,r:aws_sns_sms_preferences update_sms_prefs,monthly_spend_limit,1000,200,no
+W,CiscoDevNet/project-mcgruff,301d1b822980d76cc060e4629f44dff643cbf2c1,module eks > eks_managed_node_groups > node_group,capacity_type,SPOT,ON_DEMAND,no
+W,CloudFoundry276/terraform,044f2171b7b9ea4acef3bb78eaa993c6c9a43ced,r:aws_instance labss0501,count,2,3,size
+N,DNXLabs/terraform-aws-ecs,b2b38c18a32b9d7ab17905c3a0c896574ea46f87,v:instance_volume_size,default,20,22,size
+W,Daemon-Solutions/tf-aws-ads-ec2,43f9a19b0bbad681faaa185c5e0b577d85d71460,v:windows_ver,default,2016,2012,no
+W,DavidHe1127/Platy,4431760bd72f219148821a2a7362588b59fdb93e,,min_size_asg,3,1,size
+W,DavidHe1127/Platy,4431760bd72f219148821a2a7362588b59fdb93e,,desired_capacity_asg,3,1,size
+W,DavidHe1127/Platy,08e3eb42a47d66e5a1b69a560a3fa338d39d2c85,,min_size_asg,1,3,size
+W,DavidHe1127/Platy,08e3eb42a47d66e5a1b69a560a3fa338d39d2c85,,desired_capacity_asg,1,3,size
+N,DoSomething/infrastructure,dde84bf81f6dd1f767cf008bdb56bd973dfdc2da,r:aws_db_parameter_group quasar-prod > parameter,value,17476,120000,no
+N,DoSomething/infrastructure,7af5eedb9afe2e580615aa50b12a0cd203187a30,r:aws_db_parameter_group quasar-prod > parameter,value,19065,17476,no
+W,DoSomething/infrastructure,b0941518a45ea9fd995f1f8601b2fe55daf0d9ec,module longshot-footlocker-internal,database_size,10,100,size
+N,DoSomething/infrastructure,ff3c5c5ae0fa2ddcc1d9dc65575b3f3cea0eb01f,module dosomething-qa,database_scale,10,5,unclear
+N,DoSomething/infrastructure,252316684e8a2ee4cebfca0643865b45513e1e15,r:heroku_formation northstar,quantity,10,1,size
+N,DoSomething/infrastructure,c8e1293862c10e23cc4c3c484b31be560f586694,r:heroku_formation northstar,quantity,1,10,size
+N,Esri/arcgis-gitops,1209c52ffa5715533789a9c931ef8977dab73872,v:arcgis_version,default,11.3,11.4,no
+N,Esri/arcgis-gitops,1209c52ffa5715533789a9c931ef8977dab73872,v:arcgis_version,default,11.3,11.4,no
+N,Esri/arcgis-gitops,1209c52ffa5715533789a9c931ef8977dab73872,v:arcgis_version,default,11.3,11.4,no
+W,Esri/arcgis-gitops,108a6d4b70f88e06da8c4fe3c2c594402d6ead83,v:default_node_pool > default,vm_size,Standard_D4s_v5,Standard_D8s_v5,size
+N,Esri/arcgis-gitops,caf38ce154f44203703ba7a6b1890a9e070d7cef,v:images > default > windows2022,owner,801119661308,amazon,no
+N,Esri/arcgis-gitops,77e26862c1c6c3b2720b549566c75de2370395c6,v:arcgis_version,default,11.2,11.3,no
+N,Esri/arcgis-gitops,77e26862c1c6c3b2720b549566c75de2370395c6,v:arcgis_version,default,11.2,11.3,no
+N,ExpediaDotCom/haystack,f2761b14b3bfba058fdb345669ed601c67fee0cb,v:modelservice > default,modelservice_memory_limit,250,500,size
+N,ExpediaDotCom/haystack,f2761b14b3bfba058fdb345669ed601c67fee0cb,v:modelservice > default,modelservice_memory_request,250,500,size
+N,ExpediaDotCom/haystack,f2761b14b3bfba058fdb345669ed601c67fee0cb,v:modelservice > default,modelservice_jvm_memory_limit,200,300,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-detector > default,jvm_memory_limit,200,300,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-trainer > default,memory_request,250,500,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-trainer > default,memory_limit,250,500,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-trainer > default,jvm_memory_limit,200,300,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-detector > default,memory_limit,250,500,size
+N,ExpediaDotCom/haystack,03277e3ad18dd6871bb0cb31a45a60eb2dbc2652,v:aquila-detector > default,memory_request,250,500,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:metric-router > default,metric_router_memory_request,250,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:ewma-detector > default,ewma_detector_memory_request,250,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:anomaly-validator > default,anomaly_validator_memory_limit,500,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:ewma-detector > default,ewma_detector_memory_limit,500,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:pewma-detector > default,pewma_detector_memory_request,250,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:anomaly-validator > default,anomaly_validator_memory_request,250,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:constant-detector > default,constant_detector_memory_limit,500,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:constant-detector > default,constant_detector_memory_request,250,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:pewma-detector > default,pewma_detector_memory_limit,500,1024,size
+N,ExpediaDotCom/haystack,6e3f7b09026e54fe5a4e482d276667a7ce989342,v:metric-router > default,metric_router_memory_limit,500,1024,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:ewma-detector > default,ewma_detector_memory_request,1536,250,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:pewma-detector > default,pewma_detector_memory_request,1536,250,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:metric-router > default,metric_router_memory_request,1536,250,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:pewma-detector > default,pewma_detector_jvm_memory_limit,1024,512,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:ewma-detector > default,ewma_detector_memory_limit,1536,500,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:ewma-detector > default,ewma_detector_jvm_memory_limit,1024,512,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:pewma-detector > default,pewma_detector_memory_limit,1536,500,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:metric-router > default,metric_router_memory_limit,1536,500,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:anomaly-validator > default,anomaly_validator_memory_request,1536,250,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:constant-detector > default,constant_detector_jvm_memory_limit,1024,512,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:anomaly-validator > default,anomaly_validator_jvm_memory_limit,1024,512,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:anomaly-validator > default,anomaly_validator_memory_limit,1536,500,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:constant-detector > default,constant_detector_memory_limit,1536,500,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:constant-detector > default,constant_detector_memory_request,1536,250,size
+N,ExpediaDotCom/haystack,41d1b521d71671a8ff6e0caf5abe906a7fa2300d,v:metric-router > default,metric_router_jvm_memory_limit,1024,512,size
+N,ExpediaDotCom/haystack,21accc66ccbdd5251f82ad8a23b88c6014c3bcde,v:trends > default,span_timeseries_transformer_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,21accc66ccbdd5251f82ad8a23b88c6014c3bcde,v:trends > default,span_timeseries_transformer_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,reader_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:collector > default,kinesis_span_collector_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,firehose_writer_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:ui > default,cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:trends > default,timeseries_aggregator_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:ui > default,memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:metrictank > default,cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,indexer_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,node_finder_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,firehose_writer_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,kafka_producer_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,graph_builder_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,json_transformer_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:metrictank > default,memory_limit,4000,4096,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:collector > default,kinesis_span_collector_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:trends > default,timeseries_aggregator_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,secret_detector_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,http_poster_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,graph_builder_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,secret_detector_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,json_transformer_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,indexer_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,http_poster_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,reader_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,node_finder_cpu_limit,500m,2000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,kafka_producer_memory_limit,1500,1536,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,json_transformer_cpu_limit,100m,500m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:trends > default,span_timeseries_transformer_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:trends > default,timeseries_aggregator_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:metrictank > default,cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,indexer_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,http_poster_cpu_limit,100m,500m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,firehose_writer_cpu_limit,100m,500m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:collector > default,kinesis_span_collector_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:ui > default,cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,kafka_producer_cpu_limit,100m,500m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,graph_builder_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:traces > default,reader_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:service-graph > default,node_finder_cpu_limit,100m,1000m,size
+N,ExpediaDotCom/haystack,066f4529ae4f1cdc4eb624bcb3d58cab37b0efac,v:pipes > default,secret_detector_cpu_limit,100m,500m,size
+W,ExpediaDotCom/haystack,cffcd0b8ef1df665b7f8af043583b551000ef561,v:metrictank > default,memory_limit,4000Mi,4000,size
+W,ExpediaDotCom/haystack,cffcd0b8ef1df665b7f8af043583b551000ef561,v:metrictank > default,memory_limit,250Mi,250,size
+N,ExpediaDotCom/haystack,95e9cb41b1ef316a53342f5fa9d541e14b632355,locals,jvm_memory_limit,250,512,size
+N,ExpediaDotCom/haystack,95e9cb41b1ef316a53342f5fa9d541e14b632355,locals,memory_limit_in_mb,400,768,size
+N,ExpediaDotCom/haystack,0d3bb2a8e25ef2d2dbcffe1b1816c3521f71516e,v:firehose_maxbatchinterval,default,3000,0,no
+N,ExpediaDotCom/haystack,125b01d816ff62edaaea8cf67e48697c2efb6f11,locals,memory_limit_in_mb,250,400,size
+N,ExpediaDotCom/haystack,753ac0545ca17b62e626995e02f703393b4260ac,locals,k8s_datastores_heap_memory_in_mb,512,1024,unclear
+N,ExpediaDotCom/haystack,af0e451d21904b6a7968484ef6d9c7f306378519,locals,k8s_datastores_heap_memory_in_mb,250,512,unclear
+N,ExpediaDotCom/haystack,a2970903a69d714b51489e666f3f6e8333784d8d,v:pipes_firehose_writer_firehose_maxretrysleep,default,5000,3000,no
+N,ExpediaDotCom/haystack,18a7067f86cfe253049559b24a58923fb86544ae,locals,default_memory_limit,100Mi,250Mi,size
+N,ExpediaDotCom/haystack,b445ae624827a10c1954e87e98fa8f1126cba9b6,v:metric_tank_instances,default,3,1,size
+W,ExpediaDotCom/haystack,7ba8c69cf4ee0a813e475a5280d82655c7193405,module k8s-addons,influxdb_storage_volume,2Gi,50Gi,size
+W,ExpediaDotCom/haystack,f18250b9ab788634fd67a7da13e74ef7cbdaf0b4,v:haystack_index_store_worker_instance_type,default,r3.large.elasticsearch,i3.2xlarge.elasticsearch,size
+W,ExpediaDotCom/haystack,f18250b9ab788634fd67a7da13e74ef7cbdaf0b4,v:haystack_index_store_instance_count,default,3,8,size
+N,ExpediaDotCom/haystack,d27c063a65354e524411ba1e66e1fea42df941cc,module k8s-addons,logging_es_nodes,2,1,size
+N,ExpediaDotCom/haystack,d27c063a65354e524411ba1e66e1fea42df941cc,module k8s-addons,logging_es_nodes,2,1,size
+W,ExpediaDotCom/haystack,2152a129a49f883c882ff2f3ac1cfec6d174b3fb,v:haystack_index_store_es_master_instance_type,default,r3.large.elasticsearch,m4.large.elasticsearch,size
+W,ExpediaDotCom/haystack,5e8b6f6b88db49a0508ea670d71070c92cfdbaca,v:haystack_index_store_es_version,default,5.5,6.0,no
+N,ExpediaDotCom/haystack,e1cdc1fe327b256466f79a3b3ebaf152f3cc5421,v:kafka_broker_volume_size,default,32,512,size
+N,ExpediaDotCom/haystack,e1cdc1fe327b256466f79a3b3ebaf152f3cc5421,v:cassandra_node_volume_size,default,32,512,size
+N,ExpediaDotCom/haystack,1b351628cce46109b5c0e398f684bb05ab4accee,module k8s-addons,logging_es_nodes,1,2,size
+N,ExpediaDotCom/haystack,1b351628cce46109b5c0e398f684bb05ab4accee,module k8s-addons,logging_es_nodes,1,2,size
+N,ExpediaDotCom/haystack,8acb6b8967c3ca95e03e307ce68b252e36267bde,module k8s-addons,logging_es_nodes,1,2,size
+N,ExpediaDotCom/haystack,9035951b3c7150ad711a29be083ddac516c37454,module k8s-addons,logging_es_nodes,1,2,size
+N,ExpediaDotCom/haystack,7a51f69389dc8aa084a469da2d10aeede357b842,module k8s-addons,logging_es_nodes,2,1,size
+N,ExpediaDotCom/haystack,3b7019d763807989dab1a99927279ba25a13f2b9,module k8s-addons,logging_es_nodes,2,1,size
+N,ExpediaDotCom/haystack,88bc68b2a7604ae1af16ec1de1ff8c49c72d4574,v:kafka_broker_count,default,4,1,size
+N,ExpediaDotCom/haystack,f525f76d40782f143f863a80f3b0424e16fd1d99,v:cassandra_node_instance_count,default,1,2,size
+N,ExpediaDotCom/haystack,d42abff628f8426cf289b5917713983228112b5c,v:es_master_count,default,1,3,size
+N,ExpediaGroup/apiary-lifecycle,94dded717a792e3b5beedbf1c7e476f23352a0de,v:k8s_cleanup_port,default,8080,8008,no
+N,ExpediaGroup/apiary-lifecycle,45cb18d2a3155865a56bed55bca0cf0a567c9d76,v:k8s_cleanup_name_replicas,default,3,1,size
+N,ExpediaGroup/apiary-lifecycle,45cb18d2a3155865a56bed55bca0cf0a567c9d76,v:k8s_scheduler_name_replicas,default,3,1,size
+W,FonNkwenti/tf-private-apigw,f0a3f87ed0491855d8fdce3cace7c41328dc7dd3,v:account_id,default,404148889442,123456789012,no
+W,GeoscienceAustralia/terraform-ecs,2bd846bfe1f39d76ee5eecac536df9c6dcbcb5b5,v:desired_capacity,default,1,2,size
+W,GeoscienceAustralia/terraform-ecs,2bd846bfe1f39d76ee5eecac536df9c6dcbcb5b5,v:min_size,default,1,2,size
+W,GeoscienceAustralia/terraform-ecs,2bd846bfe1f39d76ee5eecac536df9c6dcbcb5b5,v:max_size,default,1,6,size
+N,HariSekhon/Terraform,42773350d0f1d6ff7ca1642c144e1147d07f5ac5,r:aws_batch_compute_environment mycompute > compute_resources,max_vcpus,12000,4750,size
+N,Hubs-Foundation/hubs-ops,6dcc885d4c13ec1cdaf15fff177c0af854fc3838,,max_farspark_servers,2,1,size
+N,Hubs-Foundation/hubs-ops,6dcc885d4c13ec1cdaf15fff177c0af854fc3838,,min_farspark_servers,2,1,size
+N,Hubs-Foundation/hubs-ops,17ec830fee5d78347759a0f671bf44a8275e52ca,,max_ret_servers,1,3,size
+N,Hubs-Foundation/hubs-ops,17ec830fee5d78347759a0f671bf44a8275e52ca,,min_ret_servers,1,3,size
+N,Hubs-Foundation/hubs-ops,bc8552c04dd5fb692fe5bc17a7c82c7ff97cb11b,,max_ret_servers,2,1,size
+N,Hubs-Foundation/hubs-ops,bc8552c04dd5fb692fe5bc17a7c82c7ff97cb11b,,min_ret_servers,2,1,size
+N,Hubs-Foundation/hubs-ops,d6b12ea6233264eed53d1e21eecd62e1371995a6,,max_ret_servers,1,2,size
+N,Hubs-Foundation/hubs-ops,d6b12ea6233264eed53d1e21eecd62e1371995a6,,min_ret_servers,1,2,size
+N,Hubs-Foundation/hubs-ops,89d3939e8159a77a97eacc231e1c9f44291ebc08,,max_ret_servers,0,1,size
+N,Hubs-Foundation/hubs-ops,89d3939e8159a77a97eacc231e1c9f44291ebc08,,min_ret_servers,0,1,size
+N,HumanSignal/label-studio-terraform,91bf9ef23481862bd213e8e12a2f6f7f1fd54f99,v:cluster_version,default,1.24,1.26,no
+N,InfinittNA/infinittna-aws-ollion,398e2cd7cb8088ffb72e1c04fed87e38f06025b6,v:fsx_throughput_capacity,default,8,32,no
+W,JFBarryLi/infra,be2d897634e4087a9fe06d269bd5dcc9130ad60a,module rd,ec2_on,0,1,no
+N,JYJStephane/landing_zone,3426ec2fffe4662b7809b928c25d5c624892d53d,module zero_spend_budget,limit_amount,0.01,1.00,no
+W,JohnONeill/tower-of-terra,be2b7a04c4ffa8157c73ab2d95222b6af284cbf9,v:instance_counts > default,sangrenel,3,0,size
+W,JohnONeill/tower-of-terra,be2b7a04c4ffa8157c73ab2d95222b6af284cbf9,v:sangrenel_flag_num_workers,default,10,20,no
+W,JohnONeill/tower-of-terra,6e713f759bdfc216a2ed905b7c266fa15bf0eb18,v:instance_counts > default,sangrenel,1,3,size
+N,KoutaroNohira/hashicat,aada56d68c6fe691ca6cc85f06f2ddb7c6afba68,v:width,default,1200,600,no
+N,KoutaroNohira/hashicat,aada56d68c6fe691ca6cc85f06f2ddb7c6afba68,v:height,default,800,400,no
+N,KoutaroNohira/hashicat,63665909db2f0ce9eed590f1c98fff1901ff2fdd,v:width,default,600,1200,no
+N,KoutaroNohira/hashicat,63665909db2f0ce9eed590f1c98fff1901ff2fdd,v:height,default,400,800,no
+N,LION-TECHNOLOGIES-PROS/joyce-practice,7a4484552f85698fbf692284b9828d16a2f6297e,v:cluster_version,default,1.11,1.12,no
+W,LION-TECHNOLOGIES-PROS/joyce-practice,f3ab7c67da23554d4d744e46e51b5c7447a95633,module eks,worker_group_count,2,1,size
+N,LION-TECHNOLOGIES-PROS/joyce-practice,982541a4ec9298afec73590d5f2435929b339240,v:cluster_version,default,1.10,1.11,no
+W,LION-TECHNOLOGIES-PROS/joyce-practice,0180644770878a28bc9511b7a0ce285c0e7454db,module eks,worker_group_count,1,2,size
+W,MarsuperMammal/vaultdemo,d66c8fb83dc6414ee83dd31ef5f98228baaf51a6,,haproxy_node_count,3,1,size
+W,MaximumPigs/Docker_Deploy,7c9d493e57a59bdaf3811477ff984ae8adf4c3ed,locals > games > palworld,swap_size,4,8,unclear
+W,MaximumPigs/Docker_Deploy,7c9d493e57a59bdaf3811477ff984ae8adf4c3ed,locals > games > enshrouded,disk_size,44,45,size
+W,MaximumPigs/Docker_Deploy,7c9d493e57a59bdaf3811477ff984ae8adf4c3ed,locals > games > palworld,disk_size,20,18,size
+W,MaximumPigs/Docker_Deploy,7c9d493e57a59bdaf3811477ff984ae8adf4c3ed,locals > games > enshrouded,swap_size,4,8,unclear
+W,MaximumPigs/Docker_Deploy,4fca687c0bdd859c93e2c71d31c0132c3398f2e9,locals > games > palworld,disk_size,18,20,size
+W,MaximumPigs/Docker_Deploy,b8861cfeb2634b18df2ab11a311f0db4928c0091,locals > games > enshrouded,disk_size,40,44,size
+W,MaximumPigs/Docker_Deploy,b8861cfeb2634b18df2ab11a311f0db4928c0091,locals > games > palworld,disk_size,15,18,size
+W,MaximumPigs/Docker_Deploy,631ed04967f55edfee13c8f0151ef06f277e45a4,locals > games > palworld,disk_size,10,15,size
+N,MaximumPigs/Docker_Deploy,f5d6a0dc7058eaccabce01b0804ba1d97c1f8763,r:docker_container container > env,pal_egg_default_hatching_time,24,12,no
+N,MaximumPigs/Docker_Deploy,70fd4af49f3bcc0a80aeb065f7d1ddcc69ca147b,r:docker_container container > env,max_players,32,10,no
+W,MrE-Fog/kloud-3s,5fc303f18ccd0e5f38fd6364b66f8fc0ccc63c2e,v:debug_level,default,3,5,no
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,c2e4f3f48af694cb4e7af1372e91a3d13c85edf3,module advanced_ec2_with_multiple_volumes,external_volume_sizes,"20,10,15","500,15",size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,91d9c14343bd6fc6c19d3484e5f18ec8f2b077d6,v:num_suffix_digits,default,02,2,no
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,c9024483858a167d8456d34cc69513e012cf1651,v:num_suffix_digits,default,2,02,no
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,1969cf3012f996f2ffe9a93b7ee1c2a87a6ae7f1,module advanced_ec2_with_multiple_volumes,external_volume_sizes,"50,10,15","20,10,15",size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,1969cf3012f996f2ffe9a93b7ee1c2a87a6ae7f1,module multiple_ec2_with_multiple_volumes,external_volume_count,2,3,size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,1969cf3012f996f2ffe9a93b7ee1c2a87a6ae7f1,module multiple_ec2_with_multiple_volumes,external_volume_sizes,"5,10","5,6,7",size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,295848236aabd5562fd6f6dfed873450d2af0294,module multiple_ec2_with_multiple_volumes,external_volume_count,3,2,size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,295848236aabd5562fd6f6dfed873450d2af0294,module multiple_ec2_with_multiple_volumes,instance_count,2,4,size
+W,Naveenfxinnovation/fx-terraform-module-aws-virtual-machine,295848236aabd5562fd6f6dfed873450d2af0294,module multiple_ec2_with_multiple_volumes,external_volume_sizes,"5,10,15","5,10",size
+W,PA-NIHR-CRN/frf-infrastructure,d93c01361f2db35f82584d645a4b0462bae96b8d,v:names > default > prod,rds_instance_count,1,3,size
+W,PA-NIHR-CRN/frf-infrastructure,d93c01361f2db35f82584d645a4b0462bae96b8d,v:names > default > oat,rds_instance_count,1,3,size
+N,PowerDataHub/terraform-aws-airflow,f5ba2629f885c223e2ff2dc04a2541c63426db64,v:root_volume_size,default,30,35,size
+W,PowerDataHub/terraform-aws-airflow,f9c6f40b08ba445a8d7d05d049fef929897963f6,v:root_volume_size,default,50,30,size
+N,RaJiska/terraform-aws-fck-nat,ab69ccf34629e49033f52c4e6351e188be7a1f8f,v:ebs_root_volume_size,default,2,8,size
+N,RajDutta/HashiCorp-Vault,d3b52609b4cfa492f192bb8efdfd0f4b09aa07aa,v:consul_cluster_size,default,0,3,size
+W,RoweIT/CCSDevEnvironment,e866b5f0bc92a0832b4c0f71064f10b35643da06,v:elasticsearch_instance_class,default,t2.small.elasticsearch,c4.large.elasticsearch,size
+N,RoweIT/CCSDevEnvironment,51d70d85fc31e86ae153e759f76ed793a1941dac,v:api_cluster_instance_count,default,1,2,size
+N,RoweIT/CCSDevEnvironment,51d70d85fc31e86ae153e759f76ed793a1941dac,v:app_cluster_instance_count,default,1,2,size
+W,Sakuten/infrastructure,2f6ba630cac3722b17ea1ff6c6e757c6c3821d5e,r:aws_lambda_function dbgen,memory_size,2048,512,size
+W,Sakuten/infrastructure,7a91946aaac62202dd2699876f2294055044b426,r:aws_lambda_function dbgen,memory_size,512,2048,size
+N,Sakuten/infrastructure,ec18ddfdb4fffb78678d0e38086830aafbb50ba8,v:asg_desired,default,3,4,size
+N,Sakuten/infrastructure,ec18ddfdb4fffb78678d0e38086830aafbb50ba8,v:asg_min,default,2,3,size
+N,Sakuten/infrastructure,8ef03721d95648186f8000ba3a1b10d70a18060f,v:asg_desired,default,2,3,size
+N,Sakuten/infrastructure,02be7ed7c399dd0c34fc905104c49d49e1686c0c,v:asg_max,default,4,5,size
+N,Sakuten/infrastructure,2eb0b1361acaea2c5cbd9b78d62fe260629a9f5e,v:asg_desired,default,1,2,size
+N,Sakuten/infrastructure,2eb0b1361acaea2c5cbd9b78d62fe260629a9f5e,v:asg_max,default,2,4,size
+N,Sakuten/infrastructure,2eb0b1361acaea2c5cbd9b78d62fe260629a9f5e,v:asg_min,default,1,2,size
+N,Saurav0310/springboot_ecs,820b3e344998d09436847905d568916532262103,module ecs,container_memory,736,1024,size
+N,Saurav0310/springboot_ecs,820b3e344998d09436847905d568916532262103,module ecs,container_cpu,512,1024,size
+N,Selvamraju007/Terraform-aws-eks,442f81faa009c688a0380233d3a0f5c262b42264,v:kubernetes_version,default,1.17,1.19,no
+N,Selvamraju007/Terraform-aws-eks,138f7b491ea2560f3e1cdf6eea813a8d969be7f5,node_groups >  > instances_distribution,spot_max_price,0.07,0.036,no
+W,Selvamraju007/Terraform-aws-eks,5cd90a5fb7903fc22859a521d0952a47f8e4f2dd,node_groups > spot > instances_distribution,spot_max_price,0.03,0.07,no
+W,Selvamraju007/Terraform-aws-eks,2f6826994abe3241da77cb2de8057f41ceb21b6e,v:kubernetes_version,default,1.14,1.17,no
+N,Smana/cloud-native-ref,3844b3c3b87436942041ad36f4b18664085b7a7f,v:cluster_version,default,1.30,1.31,no
+N,Smana/cloud-native-ref,3727a3db90852f16cefc1a541e6debfe6889eb12,v:cluster_version,default,1.29,1.30,no
+N,TimothyChheang/Cloudgoats,41d52ade6d7fd8f37792c0dc763a99df1b705571,r:aws_instance cloudgoat_instance,count,6,1,size
+N,TimothyChheang/Cloudgoats,cf13c3efc4f788ee1eab5a79fe17980027ae0f64,r:aws_instance cloudgoat_instance,count,1,6,size
+N,UKHomeOffice/dq-tf-ops,772915be9ffcca6d72da3d34daebdacec98ba907,locals,windows,0,1,no
+N,UKHomeOffice/dq-tf-ops,4b15f149507c795faab3412a3105b97300d5dbaa,locals,windows,1,0,no
+N,UKHomeOffice/dq-tf-ops,6d689b2ec95bcf91f247678b1cda1f404d268ed6,locals,windows,0,1,no
+N,UKSpaceAgency/sst-beta-infra,a4422911bb472bc9e6713eeb1799a43b2d2517dc,module db,instances_no,1,2,size
+N,UKSpaceAgency/sst-beta-infra,b7778b2aa4eac1aac17293371aee8ea3b522f44f,module db,max_acu,64,4,size
+W,UrsysOrg/auth0challenge,189a53f8819a382574ae7d680d6029b81cf56232,locals,instance_count,20,50,size
+W,UrsysOrg/auth0challenge,b949db43ada4213c01b3746fca368c388a827b1c,locals,instance_count,2,20,size
+N,VJ-CCS-Tech-ops/cmpdevforcode,0cb0d3c203c2983c704d200abae05154481bb36d,v:default_db_storage,default,20,40,size
+W,VJ-CCS-Tech-ops/cmpdevforcode,1bc6f9d46c1a76d6be81ab1319d85e63d0330de9,r:aws_appautoscaling_policy service_up > step_scaling_policy_configuration > step_adjustment,scaling_adjustment,1,3,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,55b77f0add4cc3bfb0f24a5bc2b01cd482885f0a, > widgets: > ,y,0,12,no
+N,VJ-CCS-Tech-ops/cmpdevforcode,4bcdf1222c8d074e7bfda247b839a24a6447b90d,v:timeout,default,5,30,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,0636918d4de8267526345c3af01504e7214a58e3, > widgets: > ,y,33,48,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,0636918d4de8267526345c3af01504e7214a58e3, > widgets: > ,y,42,54,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,0636918d4de8267526345c3af01504e7214a58e3, > widgets: > ,y,12,33,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,0636918d4de8267526345c3af01504e7214a58e3, > widgets: > ,y,6,63,no
+W,VJ-CCS-Tech-ops/cmpdevforcode,12d3d9a6e079f94b3d08d8e4f0e181b630a7ca29,module component,task_count,1,2,size
+N,VidyasagarMSC/vpc-tutorials,867fdc94b9f867fef8ec870356d181f8ac3f7c87,v:generation,default,1,2,no
+N,VidyasagarMSC/vpc-tutorials,867fdc94b9f867fef8ec870356d181f8ac3f7c87,v:generation,default,1,2,no
+N,VidyasagarMSC/vpc-tutorials,a15a4a7ff4602966aa1027f222f08aa5b827c9c0,v:generation,default,1,2,no
+N,VidyasagarMSC/vpc-tutorials,a15a4a7ff4602966aa1027f222f08aa5b827c9c0,v:generation,default,1,2,no
+W,WasabiAiR/terraform-aws-platform,1952aeed558a70f4af83c323f7fdc50e05c85cf6,v:rds_allocated_storage,default,50,100,size
+N,YanaPIIDXer/SlotSNS,7c32e9b394c5430f869a7f7894e1440ab7e3a038,v:cpu,default,256,1024,size
+N,YanaPIIDXer/SlotSNS,7c32e9b394c5430f869a7f7894e1440ab7e3a038,v:memory,default,512,800,size
+N,Young-ook/terraform-aws-spinnaker,2ab7c17868664c34e2d6e028038e8d0c19961593,v:kube_version,default,1.11,1.14,no
+N,adrianmeraz/am-terraform,8c1f42dfc9b7f11661c6054af7e94916d5dbe793,v:lambda_memory_MB,default,128,256,size
+N,adrianmeraz/am-terraform,8c1f42dfc9b7f11661c6054af7e94916d5dbe793,v:lambda_memory_MB,default,128,256,size
+W,adrianmeraz/am-terraform,bcc80451212354abb9cdfe96bebcd7ca1e99468e,locals > lambda,memory_size,128,512,size
+W,adrianmeraz/am-terraform,0b8a6a27a6c9c2b636a9991556df2458d08d460b,v:allocated_storage,default,10,20,size
+N,alexander-grieco/Hashistack-Nomad-Cluster,4ec49475cba69eec894698809468fd74cbefd83f,v:server_count,default,3,1,size
+N,alphagov/govuk-infrastructure,ec73afca10aaa24049d21fe1c947dd53b3aca0d5,v:frontend_desired_count,default,1,2,size
+W,alphagov/govuk-infrastructure,b54762207dd645bc8123ebefe3e79b952fd3c177,v:container_ingress_port,default,3068,80,no
+W,alphagov/govuk-infrastructure,b0f1feff5af244eec393e12cb931e1d6674325be,v:container_ingress_port,default,3093,80,no
+W,amer/resinfra,5dfa4b4fc236baafd91e078109e119e47f7fe455,r:proxmox_vm_qemu proxmox_vm,cores,4,2,size
+N,amineelkouhen/terramine,b45b6b6f80e2754cbc43e654b95f3a70dcac687b,v:cluster_size,default,3,1,size
+N,andreswebs/terraform-aws-ecs-fsx-sftp,68d16830e2594baf846fed1e9087441163a9c385,module sftp,sftp_uid_start,1001,2001,no
+N,andreswebs/terraform-aws-ecs-fsx-sftp,68d16830e2594baf846fed1e9087441163a9c385,v:sftp_uid_start,default,1001,2001,no
+W,andreygubarev/terraform-aws-cloud,759b0e0af7f4a10a6cd7b9b5a2a6b24422e4a39a,v:volume_size,default,32,8,size
+N,aoggz/terraform-aws-fargate-service,b2787c00d3f309fe518ea7e60f5a710e6cb83171,v:web_cpu,default,64,128,size
+N,aoggz/terraform-aws-fargate-service,b2787c00d3f309fe518ea7e60f5a710e6cb83171,v:web_memory,default,128,256,size
+W,aoggz/terraform-aws-fargate-service,74053d3ba83b575c65f2c3884244df5341b6eb39,v:web_cpu,default,128,64,size
+W,aoggz/terraform-aws-fargate-service,74053d3ba83b575c65f2c3884244df5341b6eb39,v:web_memory,default,256,128,size
+N,asksac/PrivateRouting,618793b21f229ddd690b47f492df5fbd68f364a6, >  > ulimits: > ,softlimit,16384,65535,no
+N,asksac/PrivateRouting,618793b21f229ddd690b47f492df5fbd68f364a6, >  > ulimits: > ,hardlimit,16384,65535,no
+N,atlassian-labs/data-center-terraform,0b6d8b5e0ad31d487c5b090786fa1db3ccfdbf2c,locals > engine_version = lookup > ,13,13.5,13.7,no
+W,atlassian-labs/data-center-terraform,d59e3a4e26b6b521dff40af24a45330aea41bee7,v:requests_memory,default,256Mi,1Gi,size
+W,atlassian-labs/data-center-terraform,d59e3a4e26b6b521dff40af24a45330aea41bee7,v:limits_memory,default,256Mi,2Gi,size
+W,atlassian-labs/data-center-terraform,d59e3a4e26b6b521dff40af24a45330aea41bee7,v:requests_cpu,default,0.25,1,size
+W,atlassian-labs/data-center-terraform,d59e3a4e26b6b521dff40af24a45330aea41bee7,v:limits_cpu,default,0.25,2,size
+N,atlassian-labs/data-center-terraform,69787357aee561a87ec954267a6bdad51fbcdf5c,v:jira_cpu,default,2,1,size
+W,atlassian-labs/data-center-terraform,b9d0f3f660a27aaa4b2f16c9df0acceb7b1d0112,v:bamboo_db_allocated_storage,default,1000,100,size
+N,atlassian-labs/data-center-terraform,cb4fac187788a767bc8878973bacbe64d8f0af8c,v:number_of_bamboo_agents,default,50,5,size
+W,atmosly/opentofu-aws-eks,bb3525076fc9aaa6acadb52d166667b4ef8a00e7,module managed_node_group_production,capacity_type,SPOT,ON_DEMAND,no
+W,atmosly/opentofu-aws-eks,bb3525076fc9aaa6acadb52d166667b4ef8a00e7,module eks,capacity_type,SPOT,ON_DEMAND,no
+W,atmosly/opentofu-aws-eks,685734f68998b60b6d1b2bdb32cb0b5fa4885567,module managed_node_group_production,capacity_type,ON_DEMAND,SPOT,no
+W,atmosly/opentofu-aws-eks,685734f68998b60b6d1b2bdb32cb0b5fa4885567,module eks,capacity_type,ON_DEMAND,SPOT,no
+W,austincloudguru/terraform-aws-ecs-service,6a40ab0bea855af47f12b9dc570cd4db90b8681e,v:service_memory,default,1024,null,no
+W,avinashsurapaneni5/terraform-aws,8d87e513bc1f2f3b5bc8bd94d1f2c3bfb46d9104,v:mongodb_version,default,3.6,4.0,no
+N,aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry,301543d149b7f0e24ba4e2838d1f57c4d49f2f41,v:kubernetes_version,default,1.23,1.24,no
+N,aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry,0fcaa0d61311a56e02f78a70ba75ef938fc186bd,v:kubernetes_version,default,1.21,1.23,no
+N,aws-samples/terraform-eks-code,b8394efa9f8915e2593dec5851827d831067f439,,default,7,8,size
+N,awsandy/Terraform-EKS-Code,20259b6d2c119268da3e20ad58319e6d8f184fed,v:eks_version,default,1.20,1.21,no
+W,awsandy/Terraform-EKS-Code,6f5e70b3824ec547423d9e0ef51c0af26f37531c,r:kubernetes_deployment game-2048__deployment-2048 > spec,replicas,4,2,size
+W,awsandy/Terraform-EKS-Code,dc7907179fb667411c32e0439d13b2adb51dcac6,r:kubernetes_deployment game-2048__deployment-2048 > spec,replicas,4,2,size
+N,awsandy/ecs-squid,7176413853fe02d1c7ed5dfeac7ae48a9c49c357,v:container_port,default,80,8080,no
+N,awsandy/ecs-squid,7176413853fe02d1c7ed5dfeac7ae48a9c49c357,v:host_port,default,80,8080,no
+N,ayltai/hknews-infrastructure,cde9d2b816ac4c047c2637f047b5add78bc8a89f,v:storage_size,default,20,10,size
+N,bernadinm/terraform-openvpn,66ab63ddbffc7bd26cebf0ff851365fa8577fd91,,num_of_remote_private_agents_group_2,1,0,unclear
+N,bernadinm/terraform-openvpn,66ab63ddbffc7bd26cebf0ff851365fa8577fd91,,num_of_remote_private_agents_group_1,1,0,unclear
+N,bernadinm/terraform-openvpn,66ab63ddbffc7bd26cebf0ff851365fa8577fd91,,num_of_remote_private_agents_group_3,1,0,unclear
+N,billymartin910/Terraform-Redo,6c3843f2d28a531828927e01937cdd3d85c16868,module VPC > tags,quarter,4,1,no
+N,bowtieworks/terraform-bowtie-control-plane,e4cebbf183893f98220217f2be89ab8b674fd907,module bowtie_us_west_2 > subnets > ,number_of_controllers,2,1,size
+W,bpamos/tf-aws-redis-enterprise-cluster,0ff709175f3e511044ce1ccc87a553fe462f3bc6,v:allow-public-ssh,default,0,1,no
+N,bpamos/tf-aws-redis-enterprise-cluster,936ba5c43e91b3e3b755aa491c6733eaa0736f9b,v:allow-public-ssh,default,0,1,no
+N,bpamos/tfmodule-aws-redis-enterprise-aa-demo,cd788420c1a6e996c2ef5c6c921c43bb80736c94,v:crdb_port,default,14017,12000,no
+W,bradmccoydev/terraform-modules,b1e3db1df54baf437cb8f61872d2d2b60be227f5,r:azurerm_kubernetes_cluster default > default_node_pool,max_count,10,5,size
+W,bradmccoydev/terraform-modules,b1e3db1df54baf437cb8f61872d2d2b60be227f5,r:azurerm_kubernetes_cluster default > default_node_pool,max_pods,200,250,no
+W,brianslab/homelab-in-a-box,284f49d512bbdf9a3a348f5ebb2e50e1d2e95d0c,module compute,instance_count,2,5,size
+W,brianslab/homelab-in-a-box,261c20e44cf4d1a1e523706e70b74ea93b57cd1f,module compute,instance_count,1,2,size
+N,bruvio/tf_fargate_django,abfb30099a813910a35710ae7491fa457482eb3f,v:rds_storage,default,2,5,size
+N,btower-labz/terraform-sca,406007d51d6948e69b9c82d3ce29d21bcbf3cb1e,,default,1,2,size
+N,btower-labz/terraform-sca,406007d51d6948e69b9c82d3ce29d21bcbf3cb1e,,default,1,2,size
+N,btower-labz/terraform-sca,406007d51d6948e69b9c82d3ce29d21bcbf3cb1e,,default,1,2,size
+N,btower-labz/terraform-sca,d8dbcf4c3f1b61562b1158ac7727f876c29a2a3b,,default,0,1,size
+N,btower-labz/terraform-sca,d8dbcf4c3f1b61562b1158ac7727f876c29a2a3b,,default,0,1,size
+N,btower-labz/terraform-sca,d8dbcf4c3f1b61562b1158ac7727f876c29a2a3b,,default,0,1,size
+W,byuoitav/aws,b93a2f4659743897a32fb77c18bfebe8ee3c1ec3,r:kubernetes_stateful_set couchdb > spec > template > spec > container > resources > requests,cpu,.5,500m,size
+W,byuoitav/aws,f08191a4d6bf89a48ef62fb716360906ef6f577a,r:kubernetes_stateful_set couchdb > spec,replicas,1,3,size
+W,calsev/terraform_aws_modules,94a5c6500f3fc3792356d14024098e54f302e423,v:job_resource_memory_host_gib_default,default,0.375,null,no
+W,calsev/terraform_aws_modules,94a5c6500f3fc3792356d14024098e54f302e423,v:task_resource_memory_host_gib_default,default,0.5,null,no
+W,calsev/terraform_aws_modules,6b135c26dc52d414db96b8cc685fa6773c2d8d4f,v:db_allocated_storage_max_gib_default,default,0,80,size
+W,calsev/terraform_aws_modules,6b135c26dc52d414db96b8cc685fa6773c2d8d4f,v:db_backup_retention_period_day_default,default,0,1,no
+W,calsev/terraform_aws_modules,6b135c26dc52d414db96b8cc685fa6773c2d8d4f,v:db_allocated_storage_gib_default,default,30,20,size
+W,calsev/terraform_aws_modules,7a862b26ebcf284e6ae28c3b7215409754e817cf,v:log_retention_days,default,30,14,no
+W,calsev/terraform_aws_modules,7a862b26ebcf284e6ae28c3b7215409754e817cf,v:bucket_lifecycle_expiration_days,default,30,14,no
+W,camillehe1992/aws-terraform-examples,cf5f29bb1fbbcba7b5801471a7ff78e8cc87f690,v:memory,default,128,50,size
+W,camillehe1992/aws-terraform-examples,4b04d8efc08832efa6ed06c5361dc37c2912c226,v:retention_in_days,default,60,14,no
+N,camillehe1992/aws-terraform-examples,6d381812c09b7c504c1e87e102cf5a3d4004bb7e,v:retention_in_days,default,60,14,no
+W,camillehe1992/aws-terraform-examples,c65d07c29845fc7ac36049b552ab434b0a6a2201,v:max_capacity,default,10,5,size
+W,carlosrodlop/terraform-lib,96baaeed407d94ef7b9a234d8a2f0d0d4493926e,v:k8s_version,default,1.25,1.24,no
+N,carlosrodlop/terraform-lib,2a548894bf48c98e46a52a672ca3c1e66e985ed8,module aws_s3_bucket,count,0,2,size
+N,ccoulombe/magic_infra,cbf6aa2023025b5b9dab4281bb7a628db9829170,v:shared_storage_size,default,50,20,size
+N,ccoulombe/magic_infra,cbf6aa2023025b5b9dab4281bb7a628db9829170,v:nb_users,default,20,5,no
+N,cds-snc/cds-website-terraform,e616b30cd56df99bcfc0e393d691233d44b3b09d,r:aws_route_table_association website-cms-private,count,3,2,no
+N,cds-snc/cds-website-terraform,e616b30cd56df99bcfc0e393d691233d44b3b09d,r:aws_route_table website-cms-private_subnet,count,3,2,no
+N,cds-snc/cds-website-terraform,0237f08dc72a2ce10061a4eca7e7a4a1a210a06f,r:aws_ecr_lifecycle_policy policy >  > rules: >  > selection:,countnumber,20,10,no
+W,champ-oss/terraform-aws-app,e57a7424dcfb4806fac4f703211bd2120c80fba6,v:max_capacity,default,10,1,size
+W,champ-oss/terraform-aws-app,e57a7424dcfb4806fac4f703211bd2120c80fba6,v:desired_count,default,1,null,no
+N,charles-d-burton/tf_ecs_service,b58c135ba9be881c7579ae1fa076ace40e028c08,v:container_port,default,3000,0,no
+N,chris-xops/terraform-aft-account-customizations,f332c01550376ca69ef5140b83bf3e105444812f,v:vpc_cidr,default,10.2,10.44,no
+N,chris-xops/terraform-aft-account-customizations,f332c01550376ca69ef5140b83bf3e105444812f,v:vpc_cidr,default,10.2,10.45,no
+N,cihejimba/aws,76bbdb94d2e7dbf4ccc695db73c646afebdd94a0,v:health_check_interval,default,0,90,no
+N,cisagov/domain-manager-cicd,1e917a057194b45960e0c3c4e9e44bd16c2ecaa9,locals > api_environment,workers,4,6,no
+N,cisagov/domain-manager-cicd,1e917a057194b45960e0c3c4e9e44bd16c2ecaa9,locals > api_environment,debug,1,0,no
+N,cisagov/freeipa-replica-tf-module,d6c0f1ca5ff4f3c637ab2cba5b0cbfa311cf71e1,v:ami_owner_account_id,default,344440683180,563873274798,no
+N,cisagov/freeipa-server-tf-module,69fd99f068b43393890b4b79ec4417deff5b1057,v:ami_owner_account_id,default,344440683180,563873274798,no
+N,cisagov/openvpn-server-tf-module,f0aca8b949b16a5fa6655000177bb02d5813af04,v:ttl,default,86400,60,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_log_data_access_backup_container_assign,scope,azurerm_storage_container.cdp_backup_storage.resource_manage,azurerm_storage_container.cdp_backup_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_ranger_audit_data_container_assign,scope,azurerm_storage_container.cdp_data_storage.resource_manager_,azurerm_storage_container.cdp_data_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_datalake_admin_data_container_assign,scope,azurerm_storage_container.cdp_data_storage.resource_manager_,azurerm_storage_container.cdp_data_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_log_data_access_log_container_assign,scope,azurerm_storage_container.cdp_log_storage.resource_manager_i,azurerm_storage_container.cdp_log_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_ranger_audit_log_container_assign,scope,azurerm_storage_container.cdp_log_storage.resource_manager_i,azurerm_storage_container.cdp_log_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_datalake_admin_backup_container_assign,scope,azurerm_storage_container.cdp_backup_storage.resource_manage,azurerm_storage_container.cdp_backup_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_datalake_admin_log_container_assign,scope,azurerm_storage_container.cdp_log_storage.resource_manager_i,azurerm_storage_container.cdp_log_storage.id,no
+W,cloudera-labs/terraform-cdp-modules,bba32ae66c543dff2378a85203cbb7823527da7f,r:azurerm_role_assignment cdp_ranger_audit_backup_container_assign,scope,azurerm_storage_container.cdp_backup_storage.resource_manage,azurerm_storage_container.cdp_backup_storage.id,no
+N,clusterinthecloud/terraform,f5138ccbde1a86278040993e4f082bab5423b3df,v:ansible_branch,default,5,6,no
+N,clusterinthecloud/terraform,9905468e9c537fd842d6cbd34d8bc5ff1a513239,v:ansible_branch,default,5,centos8,no
+N,clusterinthecloud/terraform,9905468e9c537fd842d6cbd34d8bc5ff1a513239,v:ansible_branch,default,5,centos8,no
+N,clusterinthecloud/terraform,98c72c3edd3d7f4462385c6a37c1f630eb12d8a7,r:oci_core_security_list ClusterSecurityList > ingress_security_rules > tcp_options,min,3000,1024,no
+N,clusterinthecloud/terraform,98c72c3edd3d7f4462385c6a37c1f630eb12d8a7,r:oci_core_security_list ClusterSecurityList > ingress_security_rules > tcp_options,max,3000,65535,no
+N,clusterinthecloud/terraform,5058fa8348248f030c5a7675d3e51581d86b0578,v:ansible_branch,default,4,5,no
+N,clusterinthecloud/terraform,5058fa8348248f030c5a7675d3e51581d86b0578,v:ansible_branch,default,4,5,no
+W,code4romania/terraform-ngohub,e920d15cad04a5e9bfb25af47a066716fc8f27c0,module ecs_cluster,on_demand_base_capacity,1,0,unclear
+W,code4romania/terraform-ngohub,e920d15cad04a5e9bfb25af47a066716fc8f27c0,module ecs_cluster,capacity_rebalance,true,false,no
+W,cogini/multi-env-deploy,89873f937c8dd3d8375a0a1947aaee3ed3a94717,v:max_size,default,2,3,size
+N,companieshouse/logging-stack,cdca92f53a6f00f12fa21fdb4e70f3c1b4ab22ad,v:instance_count,default,2,3,size
+N,companieshouse/ocr-api-stack,05f83d99a786f269476012bd779a9ab9226c185c,v:asg_max_instance_count,default,1,3,size
+N,companieshouse/ocr-api-stack,05f83d99a786f269476012bd779a9ab9226c185c,v:asg_desired_instance_count,default,1,2,size
+N,companieshouse/ocr-api-stack,05f83d99a786f269476012bd779a9ab9226c185c,v:asg_min_instance_count,default,1,2,size
+N,companieshouse/ois-tuxedo-stack,478eba0caca6e82c2fd5620593606955648780e8,v:tuxedo_services > default,ois,30000,38100,no
+W,confluentinc/ccloud-tools,37fac87209a56b00aaa85ab7c15dd1d6d59615d5,v:instance_count > default,rest_proxy,0,1,size
+W,confluentinc/ccloud-tools,37fac87209a56b00aaa85ab7c15dd1d6d59615d5,v:instance_count > default,kafka_connect,0,1,size
+N,confluentinc/ccloud-tools,e3b6cfc3880e9be7b263bf6ee9a5d25b7da438f0,v:instance_count > default,bastion_server,0,1,size
+N,confluentinc/ccloud-tools,e3b6cfc3880e9be7b263bf6ee9a5d25b7da438f0,v:instance_count > default,kafka_connect,1,0,size
+N,confluentinc/ccloud-tools,e3b6cfc3880e9be7b263bf6ee9a5d25b7da438f0,v:instance_count > default,rest_proxy,1,0,size
+N,confluentinc/ccloud-tools,92ce2854fbdb53b22c9447df8bc31e7313613604,v:instance_count > default,bastion_server,1,0,size
+W,confluentinc/ccloud-tools,4bf97b90132cf17d2eaec6a75cbef9408f48e18f,v:instance_count > default,bastion_server,0,1,size
+W,cookiecutter-openedx/cookiecutter-openedx-devops,7a7129d4fae7a3f02fb349766a23cb5de17188e4,locals,horizontalautoscalingmaxreplicas,2,1,size
+W,cookiecutter-openedx/cookiecutter-openedx-devops,95495a1de75997639a8b082fec4138e95acdab2c,module eks > eks_managed_node_groups > k8s_nodes_idle,capacity_type,ON_DEMAND,SPOT,no
+N,coreos/tectonic-installer,8d7a067f722ddf0436a1518e96730dd3ce5d8688,data ignition_file ingress_ca_cert_pem,mode,0400,0444,no
+N,coreos/tectonic-installer,8d7a067f722ddf0436a1518e96730dd3ce5d8688,data ignition_file kube_ca_cert_pem,mode,0400,0444,no
+N,coreos/tectonic-installer,8d7a067f722ddf0436a1518e96730dd3ce5d8688,data ignition_file etcd_ca_cert_pem,mode,0400,0444,no
+N,coreos/tectonic-installer,8d7a067f722ddf0436a1518e96730dd3ce5d8688,data ignition_file custom_ca_cert_pem,mode,0400,0444,no
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_worker_vm_size,Standard_D1_v2,Standard_D2_v2,size
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_etcd_vm_size,Standard_D1_v2,Standard_D2_v2,size
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_worker_vm_size,Standard_D1_v2,Standard_D2_v2,size
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_worker_vm_size,Standard_D1_v2,Standard_D2_v2,size
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_worker_vm_size,Standard_D1_v2,Standard_D2_v2,size
+W,coreos/tectonic-installer,40213fb0612c46c71187736e266dda23ab080d65,,tectonic_azure_worker_vm_size,Standard_D1_v2,Standard_D2_v2,size
+N,coreos/tectonic-installer,d2aab0fdfb718cbc89a9942e41331d57531f3a14,,tectonic_master_count,1,2,size
+N,coreos/tectonic-installer,d2aab0fdfb718cbc89a9942e41331d57531f3a14,,tectonic_etcd_count,3,2,size
+N,coreos/tectonic-installer,d2aab0fdfb718cbc89a9942e41331d57531f3a14,,tectonic_worker_count,2,1,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_master_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_etcd_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_worker_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_master_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_etcd_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_worker_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_master_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_etcd_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_worker_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_master_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_etcd_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_worker_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_master_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_etcd_vm_size,Standard_D2,Standard_D2_v2,size
+W,coreos/tectonic-installer,639744b955f064ea887761e8d064edce4aaca700,,tectonic_azure_worker_vm_size,Standard_D1,Standard_D1_v2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_etcd_count,3,1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_worker_count,2,1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_vm_size,Standard_DS2_v2,Standard_D1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_vm_size,Standard_DS3_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_worker_count,2,1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_vm_size,Standard_DS2_v2,Standard_D1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_vm_size,Standard_DS3_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_worker_count,2,1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_vm_size,Standard_DS2_v2,Standard_D1,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_master_vm_size,Standard_DS3_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_vm_size,Standard_DS2_v2,Standard_D2,size
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_etcd_storage_account_type,Premium_LRS,Standard_LRS,no
+W,coreos/tectonic-installer,a369ff5851736dc59059bcfb544c0adc76f7b9a3,,tectonic_azure_worker_vm_size,Standard_DS2_v2,Standard_D1,size
+W,coreos/tectonic-installer,aed0e8ed6d3b4d8e9f5b3549278ff16fcd12fece,,tectonic_azure_master_vm_size,Standard_DS3_v2,Standard_DS2_v2,size
+W,coreos/tectonic-installer,54be4a9225587f6867b6c391831db4d90a54b79c,v:tectonic_azure_config_version,default,1.0,1.1,no
+N,curtisblanchette/dominion-terraform,7686b3661085e800712472079a0009ad29905985,v:container_port,default,443,80,no
+W,curtisblanchette/dominion-terraform,ac99c6fe7d6fae4759d29d93943cda9305db0fcd,v:container_port,default,8000,443,no
+W,curtisblanchette/dominion-terraform,ac99c6fe7d6fae4759d29d93943cda9305db0fcd,v:service_desired_count,default,2,1,size
+N,cycloid-community-catalog/stack-eks,89675178cc43e778cbe75d2da3a09dcef5bbf5a6,v:cluster_version,default,1.14,1.16,no
+W,cycloid-community-catalog/stack-eks,4a5b2ef821d939138b470fd92277872209e7a444,v:node_asg_max_size,default,2,10,size
+N,cycloid-community-catalog/stack-lemp,d17db41d5655e520fd505a1030b155a3f61c9727,v:front_update_min_in_service,default,0,1,no
+N,czembower/open5gs-consul-multicloud,6036214cb7a9978f9a7e8ed0ce94886062e437dc,r:vault_pki_secret_backend_intermediate_cert_request intermediate,key_bits,512,384,no
+W,danilomodica/AWSS,b5a141146ffc1cfbda43d926f0a318374abaf62f,r:aws_elasticsearch_domain AWSSOpenSearch > cluster_config,instance_count,3,2,size
+W,danilomodica/AWSS,a079b99ed20f6c2d63d2fb2160b4e60517a80308,r:aws_elasticsearch_domain AWSSOpenSearch > cluster_config,instance_count,1,3,size
+W,danilomodica/AWSS,e079e543fa9562e352dfac43d34c2b637ab491a7,r:aws_sqs_queue inputFIFOQueue > redrive_policy = jsonencode,maxreceivecount,100,2,no
+W,danilomodica/AWSS,e079e543fa9562e352dfac43d34c2b637ab491a7,r:aws_sqs_queue sendMailQueue > redrive_policy = jsonencode,maxreceivecount,100,2,no
+W,dashpay/dash-network-deploy,13ba598fcbeb442640935978573209024bbc3992,,masternode_count,3,13,size
+W,dashpay/dash-network-deploy,13ba598fcbeb442640935978573209024bbc3992,,masternode_count,3,13,size
+W,dashpay/dash-network-deploy,13ba598fcbeb442640935978573209024bbc3992,,masternode_count,3,13,size
+W,dashpay/dash-network-deploy,d978c72269ee983a23b6112e41d3c64e43a5666e,,miner_count,2,1,size
+W,dashpay/dash-network-deploy,d978c72269ee983a23b6112e41d3c64e43a5666e,,masternode_count,2,3,size
+W,dashpay/dash-network-deploy,d978c72269ee983a23b6112e41d3c64e43a5666e,v:masternode_count,default,1,3,size
+W,dashpay/dash-network-deploy,d835142a7ca1d2d7feff204682e1e0ea58cb5dae,,masternode_count,13,2,size
+N,datagrok-ai/tf-module-datagrok-core,3d89cff4beb60d9e1dd222ce90831b0f4ebcbedd,v:grok_connect_container_cpu,default,512,256,size
+N,datagrok-ai/tf-module-datagrok-core,3d89cff4beb60d9e1dd222ce90831b0f4ebcbedd,v:datagrok_container_cpu,default,1024,512,size
+W,datagrok-ai/tf-module-datagrok-core,9616cb03585286cc6d690e2385613f70332bb0f0,v:datagrok_container_cpu,default,512,1024,size
+N,datagrok-ai/tf-module-datagrok-core,f49379dcf73ffc39f6c235dfc797f228b25ef0b4,v:datagrok_container_cpu,default,1024,512,size
+N,datagrok-ai/tf-module-datagrok-cvm,6e261d8a7d627ea854b90b135b28562a83c42bfa,v:jn_container_memory_reservation,default,2048,1024,size
+N,datagrok-ai/tf-module-datagrok-cvm,6e261d8a7d627ea854b90b135b28562a83c42bfa,v:grok_compute_container_memory_reservation,default,2048,1024,size
+N,datagrok-ai/tf-module-datagrok-cvm,6e261d8a7d627ea854b90b135b28562a83c42bfa,v:h2o_container_memory_reservation,default,2048,1024,size
+N,datarootsio/terraform-aws-ecs-airflow,6c2e564459b9a728b74c404e3c377c797c46051c,v:rds_version,default,13.3,12.7,no
+N,datarootsio/terraform-aws-ecs-airflow,168d24ccdff0fad5ae249fa6eece522386875a22,v:rds_version,default,11.8,13.3,no
+N,datarootsio/terraform-aws-ecs-airflow,a0f65335da415bb274ab052b2f05059405c30a7c,v:ecs_cpu,default,256,1024,size
+N,datarootsio/terraform-aws-ecs-airflow,a0f65335da415bb274ab052b2f05059405c30a7c,v:ecs_memory,default,512,2048,size
+N,deborahfayemi/weasel-crm,d0334ff4ce444b5bb47efa2bf1640841dd69eca8,v:db_allocated_storage,default,20,10,size
+W,dfds/terraform-aws-rds,29240f02dbab3c097639e2e75abdfcabdd5741d3,v:cloudwatch_log_group_retention_in_days,default,1,-1,no
+W,dfds/terraform-aws-rds,82e2925997667fcb5e88ddf4d11eb030522efa47,v:engine_version,default,14,14.9,no
+N,diggerhq/target-aws,a6c634411193518b43a0971abfadd060f628cc2c,v:allocated_storage,default,10,100,size
+N,diggerhq/target-fargate,38b8657622af233420c6ef3a9ec66b6cf54d236b,v:allocated_storage,default,10,100,size
+W,digihunch/cloudkube,dbe15ae2cc8d6cc80edc3c503a3a1534a377db9a,module aks-cluster > aks_spec > workload_node_pools,vm_size,Standard_D2s_v3,Standard_DS3_v2,size
+W,digihunch/cloudkube,dbe15ae2cc8d6cc80edc3c503a3a1534a377db9a,module aks-cluster > aks_spec > system_node_pool,vm_size,Standard_D2s_v3,Standard_DS3_v2,size
+W,digihunch/cloudkube,8342fb5038f06b909b5ae8ac7a51c356e2dca846,module aks-cluster > aks_spec > workload_node_pools,vm_size,Standard_D2s_v4,Standard_D2s_v3,size
+W,digihunch/cloudkube,8342fb5038f06b909b5ae8ac7a51c356e2dca846,module aks-cluster > aks_spec > system_node_pool,cluster_auto_scaling_min_node_count,3,1,size
+W,digihunch/cloudkube,8342fb5038f06b909b5ae8ac7a51c356e2dca846,module aks-cluster > aks_spec > system_node_pool,cluster_auto_scaling_max_node_count,3,1,size
+W,digihunch/cloudkube,8342fb5038f06b909b5ae8ac7a51c356e2dca846,module aks-cluster > aks_spec > system_node_pool,vm_size,Standard_D2s_v4,Standard_D2s_v3,size
+W,digihunch/cloudkube,5dde2ddbb5eeb9e07b59093ca19511e5b15b72ef,module aks-cluster > aks_spec > workload_node_pools,vm_size,Standard_A2_v2,Standard_D2s_v4,size
+W,digihunch/cloudkube,5dde2ddbb5eeb9e07b59093ca19511e5b15b72ef,module aks-cluster > aks_spec > system_node_pool,vm_size,Standard_A2_v2,Standard_D2s_v4,size
+W,digihunch/cloudkube,5dde2ddbb5eeb9e07b59093ca19511e5b15b72ef,v:aks_spec > default > system_node_pool,vm_size,Standard_A8_v2,Standard_D2s_v4,size
+W,digihunch/cloudkube,5dde2ddbb5eeb9e07b59093ca19511e5b15b72ef,v:aks_spec > default > workload_node_pools,vm_size,Standard_A8_v2,Standard_D2s_v4,size
+W,digihunch/cloudkube,ca14477000c4cc5295fb286e7fa66497c82ece65,module aks-cluster > aks_spec > system_node_pool,vm_size,Standard_A8_v2,Standard_A2_v2,size
+W,digihunch/cloudkube,ca14477000c4cc5295fb286e7fa66497c82ece65,module aks-cluster > aks_spec > system_node_pool,node_count,3,1,size
+W,digihunch/cloudkube,ca14477000c4cc5295fb286e7fa66497c82ece65,module aks-cluster > aks_spec > workload_node_pools,vm_size,Standard_A8_v2,Standard_A2_v2,size
+N,dojimanetwork/blockscout-terraform,52df5aaaabd170f049e6c8e1c9189b3c70d91b4f,v:db_storage,default,20,100,size
+N,dojimanetwork/blockscout-terraform,89ac340af4ea59953ec6e4639f3fc0e1f8953b94,r:aws_ssm_parameter port,value,80,4000,no
+W,dvdhrm/imagebuilder-terraform,c1bc5d96ca9f5167f144b72b453ee5dc495ad18e,r:aws_spot_fleet_request workers_internal_x86,target_capacity,1,0,size
+W,dvdhrm/imagebuilder-terraform,86d8cc83b57c2ca4daa1fa4cdacf2a3712d074bd,r:aws_spot_fleet_request workers_external_x86,target_capacity,25,1,size
+W,dvdhrm/imagebuilder-terraform,a4d96ba2dde71bcc9f00a310de0c8f372caa4adc,r:aws_spot_fleet_request workers_external_x86,target_capacity,10,25,size
+W,dvdhrm/imagebuilder-terraform,a39544a3400e6d304ccc2aec04d7653e7f5e8460,r:aws_spot_fleet_request workers_external_x86,target_capacity,5,10,size
+W,dvdhrm/imagebuilder-terraform,ed5313387e3f330527bd6298dd745fc3ef1f5655,r:aws_spot_fleet_request workers_external_x86,target_capacity,1,5,size
+W,dvdhrm/imagebuilder-terraform,9ab6cbf3f851ac5476ad9a11adfaf21cb50ed0cd,r:aws_spot_fleet_request imagebuilder_worker_brew_x86,target_capacity,0,1,size
+W,dvdhrm/imagebuilder-terraform,c4093ba1ec60c796e6e097fbc1cee6fbd63953ee,r:aws_spot_fleet_request imagebuilder_worker_brew_x86,target_capacity,1,0,size
+W,dvdhrm/imagebuilder-terraform,c82181ea82f5c8f0ea1ff931780bc9d5c426a634,r:aws_spot_fleet_request imagebuilder_worker_x86,target_capacity,1,0,size
+N,dwp/dataworks-aws-data-egress,a9eb9d2efc3de6f85ef40727877479838ed266b0,v:receiver_memory > default,production,4096,8192,size
+N,dwp/dataworks-aws-data-egress,a9eb9d2efc3de6f85ef40727877479838ed266b0,v:receiver_memory > default,preprod,4096,8192,size
+N,dwp/dataworks-aws-data-egress,14f065e5161fee14c286c34df7db9f5516ef9bb6,v:data_egress_server_ebs_volume_size > default,qa,15000,1000,size
+N,dwp/dataworks-aws-data-egress,14f065e5161fee14c286c34df7db9f5516ef9bb6,v:data_egress_server_ebs_volume_size > default,preprod,15000,1000,size
+N,dwp/dataworks-aws-data-egress,14f065e5161fee14c286c34df7db9f5516ef9bb6,v:data_egress_server_ebs_volume_size > default,development,15000,1000,size
+N,dwp/dataworks-aws-data-egress,14f065e5161fee14c286c34df7db9f5516ef9bb6,v:data_egress_server_ebs_volume_size > default,integration,15000,1000,size
+N,dwp/dataworks-aws-ingest-consumers,adab1d3d6956ee4e605a87ed012c5398a5a1b5fc,locals > batch_coalescer_compute_environment_max_cpus,preprod,100,650,size
+W,dwp/dataworks-aws-ingest-consumers,72b85b7a682e9021cff09c59588e81fe4f9eec8f,v:image_version > default,corporate_storage_coalescer,0.0.45,0.0.46,no
+W,dwp/dataworks-aws-ingest-consumers,68c9d869d0cad74bc61241baba765b98eacb7240,v:image_version > default,corporate_storage_coalescer,0.0.40,0.0.45,no
+W,dwp/dataworks-aws-ingest-consumers,15b904babccd5a91ac1692fdfd285d2aefa578b0,v:image_version > default,corporate_storage_coalescer,0.0.36,0.0.40,no
+W,dwp/dataworks-aws-ingest-consumers,4c73a83b902f47731095be40ed3e36bc9da8fc57,v:image_version > default,corporate_storage_coalescer,0.0.35,0.0.36,no
+W,dwp/dataworks-aws-ingest-consumers,4d0a727ef08987ac1277d44d759929724572bbda,v:image_version > default,corporate_storage_coalescer,0.0.33,0.0.35,no
+W,dwp/dataworks-aws-ingest-consumers,10ecc5b59a96cbe5b8bcc0e130c97433a48b8df5,v:image_version > default,corporate_storage_coalescer,0.0.32,0.0.33,no
+W,dwp/dataworks-aws-ingest-consumers,0145c12abcb0d59784932b396fa7eb9228e6082c,v:image_version > default,corporate_storage_coalescer,0.0.31,0.0.32,no
+W,dwp/dataworks-aws-ingest-consumers,b0c8ff6408fddb8ba7429064f8171fe961d272fd,v:image_version > default,corporate_storage_coalescer,0.0.21,0.0.31,no
+W,dwp/dataworks-aws-ingest-consumers,3e3872de1720294370d6a4090e655233ae8c4342,v:image_version > default,corporate_storage_coalescer,0.0.20,0.0.21,no
+W,dwp/dataworks-aws-ingest-consumers,00ded9899959a2041b99bd7fb963dba4c96206d8,v:image_version > default,corporate_storage_coalescer,0.0.19,0.0.20,no
+W,dwp/dataworks-aws-ingest-consumers,36b937c249dcd189d673258d4586f1943eccb316,v:image_version > default,corporate_storage_coalescer,0.0.18,0.0.19,no
+N,dwp/dataworks-aws-ingest-consumers,071621ab921bbe24d8d3e88186e0bb6704d72b29,v:k2hb_audit_ireland_asg_desired > default,production,20,0,size
+N,dwp/dataworks-aws-ingest-consumers,071621ab921bbe24d8d3e88186e0bb6704d72b29,v:k2hb_audit_ireland_asg_max > default,production,20,0,size
+N,dwp/dataworks-aws-ingest-consumers,071621ab921bbe24d8d3e88186e0bb6704d72b29,v:k2hb_audit_london_asg_max > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,071621ab921bbe24d8d3e88186e0bb6704d72b29,v:k2hb_audit_london_asg_desired > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,fce3b7b0eba5b134e3a73da66b0148b2a8b56380,v:k2hb_audit_ireland_asg_max > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,fce3b7b0eba5b134e3a73da66b0148b2a8b56380,v:k2hb_audit_ireland_asg_desired > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_equalities_corporate_storage_coalesce_max_files,qa,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_equalities_corporate_storage_coalesce_max_files,preprod,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_equalities_corporate_storage_coalesce_max_files,development,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_audit_corporate_storage_coalesce_max_files,production,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_main_corporate_storage_coalesce_max_files,production,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_equalities_corporate_storage_coalesce_max_files,production,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_audit_corporate_storage_coalesce_max_files,preprod,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_main_corporate_storage_coalesce_max_files,integration,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_equalities_corporate_storage_coalesce_max_files,integration,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_audit_corporate_storage_coalesce_max_files,qa,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_audit_corporate_storage_coalesce_max_files,integration,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_audit_corporate_storage_coalesce_max_files,development,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_main_corporate_storage_coalesce_max_files,qa,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_main_corporate_storage_coalesce_max_files,preprod,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a439e449d8e5cda8c87ae006d297ab4a7b24120d,locals > k2hb_main_corporate_storage_coalesce_max_files,development,1000,1000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_equalities_corporate_storage_coalesce_max_size_bytes,integration,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_equalities_corporate_storage_coalesce_max_size_bytes,qa,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_equalities_corporate_storage_coalesce_max_size_bytes,preprod,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_equalities_corporate_storage_coalesce_max_size_bytes,development,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_audit_corporate_storage_coalesce_max_size_bytes,integration,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_equalities_corporate_storage_coalesce_max_size_bytes,production,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_main_corporate_storage_coalesce_max_size_bytes,integration,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_audit_corporate_storage_coalesce_max_size_bytes,qa,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_audit_corporate_storage_coalesce_max_size_bytes,preprod,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_audit_corporate_storage_coalesce_max_size_bytes,development,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_main_corporate_storage_coalesce_max_size_bytes,qa,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_audit_corporate_storage_coalesce_max_size_bytes,production,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_main_corporate_storage_coalesce_max_size_bytes,preprod,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_main_corporate_storage_coalesce_max_size_bytes,development,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,a2740dd4246518b3840ff234fbc5d3f8559a7b86,locals > k2hb_main_corporate_storage_coalesce_max_size_bytes,production,100000000,128000000,no
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_dedicated_ireland_asg_desired > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_ireland_asg_desired > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_equality_ireland_asg_desired > default,production,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_equality_ireland_asg_max > default,production,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_dedicated_london_asg_desired > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_ireland_asg_max > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_equality_london_asg_max > default,production,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_dedicated_ireland_asg_max > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_london_asg_max > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_equality_london_asg_desired > default,production,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_dedicated_london_asg_max > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,de41f6d1670b23d0cd0a7aa44c71ca03f377543d,v:k2hb_main_london_asg_desired > default,production,0,20,size
+N,dwp/dataworks-aws-ingest-consumers,6c62a2e2144feaad1b21c8adb833ad2219d9086e,v:k2hb_audit_ireland_asg_max > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,6c62a2e2144feaad1b21c8adb833ad2219d9086e,v:k2hb_audit_ireland_asg_desired > default,production,15,0,size
+N,dwp/dataworks-aws-ingest-consumers,21b5e8f1543d2ee1b64e57bb065c06d2b4391734,v:k2hb_audit_ireland_asg_max > default,production,10,21,size
+N,dwp/dataworks-aws-ingest-consumers,21b5e8f1543d2ee1b64e57bb065c06d2b4391734,v:k2hb_main_ireland_asg_desired > default,production,11,21,size
+N,dwp/dataworks-aws-ingest-consumers,21b5e8f1543d2ee1b64e57bb065c06d2b4391734,v:k2hb_main_ireland_asg_max > default,production,11,21,size
+N,dwp/dataworks-aws-ingest-consumers,21b5e8f1543d2ee1b64e57bb065c06d2b4391734,v:k2hb_audit_ireland_asg_desired > default,production,10,21,size
+N,dwp/dataworks-aws-ingest-consumers,cf7b8e1fa00da0fd02d5c68dc38ee975a5806ae3,v:k2hb_audit_ireland_asg_max > default,production,1,10,size
+N,dwp/dataworks-aws-ingest-consumers,cf7b8e1fa00da0fd02d5c68dc38ee975a5806ae3,v:k2hb_audit_ireland_asg_desired > default,production,1,10,size
+N,dwp/dataworks-aws-ingest-consumers,a28a372b4100787debc493202e76a6d5392d99e8,v:k2hb_audit_ireland_asg_max > default,production,5,1,size
+N,dwp/dataworks-aws-ingest-consumers,a28a372b4100787debc493202e76a6d5392d99e8,v:k2hb_audit_ireland_asg_desired > default,production,5,1,size
+N,dwp/dataworks-aws-ingest-consumers,f3af50675f3e166d5b45249741e1f7d596a7e044,locals > k2hb_audit_max_poll_records_count,production,1000,2000,no
+N,dwp/dataworks-aws-ingest-consumers,f3af50675f3e166d5b45249741e1f7d596a7e044,v:k2hb_audit_ireland_asg_max > default,production,1,5,size
+N,dwp/dataworks-aws-ingest-consumers,f3af50675f3e166d5b45249741e1f7d596a7e044,v:k2hb_audit_ireland_asg_desired > default,production,1,5,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_max > default,integration,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_desired > default,qa,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_max > default,development,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_max > default,development,0,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_max > default,preprod,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_london_asg_desired > default,development,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_desired > default,qa,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_desired > default,preprod,1,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_desired > default,qa,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_desired > default,production,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_max > default,integration,1,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_london_asg_max > default,qa,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_desired > default,preprod,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_max > default,qa,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_max > default,development,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_desired > default,preprod,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_desired > default,development,0,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_max > default,integration,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_max > default,qa,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_max > default,qa,0,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_london_asg_desired > default,qa,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_max > default,preprod,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_desired > default,development,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_desired > default,integration,1,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_desired > default,development,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_audit_london_asg_max > default,production,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_desired > default,development,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_desired > default,integration,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_london_asg_max > default,development,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_max > default,preprod,1,2,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_asg_max > default,qa,2,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_desired > default,integration,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_equality_asg_max > default,development,1,0,size
+N,dwp/dataworks-aws-ingest-consumers,08773d4ca6ee9dedddc0a1b9a8a355b65028733a,v:k2hb_main_london_asg_desired > default,qa,0,2,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_equality_london_asg_desired > default,integration,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_equality_london_asg_max > default,qa,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_audit_london_asg_max > default,qa,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_equality_london_asg_max > default,development,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_main_london_asg_max > default,qa,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_audit_london_asg_desired > default,integration,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_audit_london_asg_max > default,development,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_main_london_asg_max > default,development,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_equality_london_asg_max > default,production,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_equality_london_asg_desired > default,preprod,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_main_london_asg_desired > default,integration,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_main_london_asg_max > default,production,1,0,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_main_london_asg_desired > default,preprod,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_audit_london_asg_desired > default,preprod,0,1,size
+W,dwp/dataworks-aws-ingest-consumers,3028bfaacafd371ab4cb2d155fae28371bee14fc,v:k2hb_audit_london_asg_desired > default,production,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,491bcf3a0dd6441a4d39c531746be790b0e0dfc3,v:k2hb_main_ha_cluster_asg_max > default,production,10,21,size
+N,dwp/dataworks-aws-ingest-consumers,491bcf3a0dd6441a4d39c531746be790b0e0dfc3,v:k2hb_main_ha_cluster_asg_desired > default,production,10,21,size
+N,dwp/dataworks-aws-ingest-consumers,8d55c59627b379073d333a378502d6d98d5637ce,v:k2hb_main_ha_cluster_asg_max > default,production,0,10,size
+N,dwp/dataworks-aws-ingest-consumers,8d55c59627b379073d333a378502d6d98d5637ce,v:k2hb_equality_asg_max > default,production,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,8d55c59627b379073d333a378502d6d98d5637ce,v:k2hb_equality_asg_desired > default,production,0,1,size
+N,dwp/dataworks-aws-ingest-consumers,8d55c59627b379073d333a378502d6d98d5637ce,v:k2hb_main_ha_cluster_asg_desired > default,production,0,10,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,d1368d37338e43a22c1b4fcb1b5bbad6e98f68b3,locals > task_count,production,3,6,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0c1d7de557f60e288b30a85ecdc157754867befb,locals > task_count,production,0,3,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0c1d7de557f60e288b30a85ecdc157754867befb,locals > task_count,integration,0,3,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0c1d7de557f60e288b30a85ecdc157754867befb,locals > task_count,preprod,0,3,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0a37c4c01c52c01d71f843c3763dedf5b8f27e65,locals > task_count,production,3,0,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0a37c4c01c52c01d71f843c3763dedf5b8f27e65,locals > task_count,integration,3,0,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0a37c4c01c52c01d71f843c3763dedf5b8f27e65,locals > task_count,preprod,3,0,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0e0323b6c57c2a5abdf77835f8164f8346183041,locals > task_count,production,0,3,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0e0323b6c57c2a5abdf77835f8164f8346183041,locals > task_count,integration,0,3,size
+N,dwp/dataworks-aws-ucfs-claimant-consumer,0e0323b6c57c2a5abdf77835f8164f8346183041,locals > task_count,preprod,0,3,size
+N,entigolabs/entigo-infralib-release,e34724adbe7e065bd89ad2d71c88ddd79dca7710,v:eks_cluster_version,default,1.28,1.29,no
+N,entigolabs/entigo-infralib-release,6f1785da7b1a4af102f0512a924a79f1fb327fe0,v:eks_cluster_version,default,1.27,1.28,no
+N,entigolabs/entigo-infralib-release,303b91603f76b6c4bc36abb53cfe829b240a81b1,v:eks_cluster_version,default,1.26,1.27,no
+N,faizan35/3-Tier-Custom-Terraform-Module,f127efbfa6034457c6bec88ed5f6068492915fba,,count_of_instance,1,2,size
+N,faizan35/3-Tier-Custom-Terraform-Module,5081f3d699ae2ccc9800b7df68b750a5abda45da,,count_of_instance,2,1,size
+N,ferdowsahmady/terraform-final-project,e250b64d75595304843ba82f6d4c8be52891cb58,r:aws_autoscaling_policy project-asg-policy > target_tracking_configuration,target_value,20.0,30.0,no
+N,ferdowsahmady/terraform-final-project,e250b64d75595304843ba82f6d4c8be52891cb58,r:aws_autoscaling_policy project-asg-policy2 > target_tracking_configuration,target_value,30.0,40.0,no
+N,ferdowsahmady/terraform-final-project,bd597b21ccb8a027b5939e12bf141c08691662fa,r:aws_autoscaling_policy project-asg-policy > target_tracking_configuration,target_value,50.0,20.0,no
+N,ferdowsahmady/terraform-final-project,bd597b21ccb8a027b5939e12bf141c08691662fa,r:aws_autoscaling_policy project-asg-policy2 > target_tracking_configuration,target_value,50.0,30.0,no
+N,ferdowsahmady/terraform-final-project,592504f74f7a1a0af9f376b5c8c6a83ba3235620,r:aws_autoscaling_policy project-asg-policy > target_tracking_configuration,target_value,1.0,50.0,no
+N,ferdowsahmady/terraform-final-project,592504f74f7a1a0af9f376b5c8c6a83ba3235620,r:aws_autoscaling_policy project-asg-policy2 > target_tracking_configuration,target_value,1.0,50.0,no
+N,ferdowsahmady/terraform-final-project,9190b1ccf199cf72385a75273197cf4a8f011db4,r:aws_autoscaling_policy project-asg-policy > target_tracking_configuration,target_value,50.0,1.0,no
+N,ferdowsahmady/terraform-final-project,9190b1ccf199cf72385a75273197cf4a8f011db4,r:aws_autoscaling_policy project-asg-policy2 > target_tracking_configuration,target_value,50.0,1.0,no
+W,finboxio/rancher-aws,b2bfc49e1aaebb0c44261edfb64a0f74e1d3fe02,r:aws_spot_fleet_request rancher-fleet,target_capacity,0,1,size
+W,franckies/multicloud-terraform,44ac5f9e0affc4ad82dbfe740662da90f78a5063,v:asg_min_size,default,2,1,size
+W,freeCodeCamp/infra,ea1cf47e7725b5af7fd77296396074d945307bbc,locals,api_node_count,3,6,size
+W,freeCodeCamp/infra,ea1cf47e7725b5af7fd77296396074d945307bbc,locals,api_node_count,3,6,size
+N,freeCodeCamp/infra,f0850f20ab4d77cfffdd707bd42224665a1ce79a,r:linode_volume stg_oldeworld_nws_volume__data,size,120,60,size
+N,gautam4921/aws-poc,b43d52bb100d28aecdf06db38b11a71664cfaa9a,r:aws_ebs_volume ebsvolume,size,1,10,size
+N,gautam4921/aws-poc,b17a2b424307da227a9d2ae140abcf193c77e765,r:aws_ebs_volume ebsvolume,size,10,1,size
+N,gautam4921/aws-poc,290f3a64b9c70e41ef63a45a126ad64e3ceea2ec,r:aws_ebs_volume ebsvolume,size,1,10,size
+N,gautam4921/aws-poc,90793b41b95ea01e99571d52ada819fe184ffd8d,r:aws_ebs_volume ebsvolume,size,17,15,size
+N,gautam4921/aws-poc,e8e4c777517e7d95d420a74f55bd919a1fa02412,r:aws_ebs_volume ebsvolume,size,15,17,size
+N,gautam4921/aws-poc,9fed47bb7f813fd52748eb1be90bce337033ed68,r:aws_ebs_volume ebsvolume,size,10,15,size
+N,gautam4921/aws-poc,a298452296d3383c49a56ee5008e81d16686c856,r:aws_ebs_volume ebsvolume,size,15,10,size
+N,gautam4921/aws-poc,504b1feb550b0f756caeb22a5d46853343d3f58f,r:aws_ebs_volume ebsvolume,size,10,15,size
+W,georgian-io-archive/hydra,97409e9ccc5936069b266ee79653e2c602ebc219,v:max_tasks,default,8,16,size
+N,giantswarm/giantnetes-terraform,8a19639628538ba54b9f7d79036e077caec4ae86,v:worker_count,default,4,3,size
+W,giantswarm/giantnetes-terraform,53ed24b573947c73ea9f0f4f8b477c44b7de2d54,v:worker_count,default,4,3,size
+W,hashicorp/learn-nomad-external-alb,b4c7117a66318918bcd8e4cd199977064afecf4d,,client_count,1,3,size
+N,hashicorp/terraform-aws-consul-ecs,186f4daf959c2bdd0c90d2bd86630ad60d3cb8e5,v:instance_count,default,3,4,size
+N,hashicorp/terraform-aws-hcp-consul,4c713ce68ff91ddd2984cf734fb572f6a3d0e06e,r:kubectl_manifest applications,count,33,34,no
+N,hashicorp/terraform-aws-hcp-consul,6a201fb9947b9eb55a5ac5b26419b44bf82d6dd1,r:kubectl_manifest applications,count,28,33,no
+N,hashicorp/terraform-aws-hcp-consul,81ada43fb2076d21328368d98fbbbc0ecb7fae95,r:kubectl_manifest applications,count,11,28,no
+N,hashicorp/terraform-aws-hcp-consul,28681f9f2c41b8676d1c87654d372071ffb7e9db,r:kubectl_manifest applications,count,10,11,no
+N,hashicorp/terraform-aws-vault-enterprise-hvd,63bc7de88d100a56a6cd6c154ce82b4395623a75,v:vault_raft_performance_multiplier,default,0,5,no
+N,hashicorp/terraform-aws-vault-enterprise-hvd,b148ce4aadd66179bed4cbd7603dc4e37ff57111,v:vault_raft_performance_multiplier,default,0,5,no
+N,hashicorp/terraform-aws-vault-enterprise-hvd,8cbb0394184006e3c5142010f3e6348123d45fdb,v:vault_raft_performance_multiplier,default,0,5,no
+N,hchiao/three-tier-architecture,91e86a7ed8602c6637a0b37259d6af14aadd076f,v:server_port,default,8080,80,no
+N,hchiao/three-tier-architecture,91e86a7ed8602c6637a0b37259d6af14aadd076f,v:server_port,default,8080,80,no
+N,hchiao/three-tier-architecture,91e86a7ed8602c6637a0b37259d6af14aadd076f,v:server_port,default,8080,80,no
+N,helecloud/terraform-training,9b69e8a906b8b42b20f090efbb99d645e9f0b175,v:project_tags > default,costcenter,0001,0002,no
+N,hemantic/aws-deploy-playground,4a6147d75eaf0c3f01da1fc251904f11c27d74c0,r:aws_cloudformation_stack stack > parameters,asgmaxsize,1,3,size
+N,homelabsz/homelabsz,0ddb5951ef8a8dcd8681973ac8e1dadb8e33206f,r:scaleway_instance_server rancher > root_volume,size_in_gb,15,20,size
+W,homelabsz/homelabsz,4bc407e0dedcecce4e443cbe9ced51fcad837a80,v:auto_scale_options > default,desired,6,3,size
+W,homelabsz/homelabsz,4bc407e0dedcecce4e443cbe9ced51fcad837a80,v:auto_scale_options > default,max,10,5,size
+W,homelabsz/homelabsz,4bc407e0dedcecce4e443cbe9ced51fcad837a80,v:auto_scale_options > default,min,4,3,size
+W,homelabsz/homelabsz,4bc407e0dedcecce4e443cbe9ced51fcad837a80,v:eks_version,default,1.23,1.27,no
+N,htec-infra/terraform-aws-mongodb-community,f82710081de888b855d596b256c5df6727ba45e0,v:service_discovery_dns_ttl,default,60,10,no
+N,hyprnz/terraform-aws-eks-module,a56a17d8d8f51397a91d4938eb98486896ea2001,terraform > required_providers,kubernetes,1.10,~>1.10,no
+W,ibm-cloud-architecture/terraform-openshift4-aws,a6de7d67c1fd5ac97990d86f10580e5f7f56861e,data template_file install_config_yaml,replicas,0,1,size
+N,imksoo/demoCI-proxy-infra,6b3cfb948ffa1d494f6ec4f879b382b66c0de5c8,r:aws_instance proxy_server,count,4,0,size
+N,imksoo/demoCI-proxy-infra,ff46f443e376f4b85745ffcad4bd217aea335968,r:aws_instance proxy_server,count,0,4,size
+N,imperva/dsfkit,5a82f324670882f50038da9121e7a9f613b193ea,v:dra_version,default,4.12,4.13,no
+N,imperva/dsfkit,f70cc0e893fcfa2bd651c8fee065828ef8367a72,v:sonar_version,default,4.12,4.13,no
+N,imperva/dsfkit,f70cc0e893fcfa2bd651c8fee065828ef8367a72,v:sonar_version,default,4.12,4.13,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:dra_version,default,4.11,4.12.0.10,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:dra_version,default,4.11,4.12.0.10,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:dra_version,default,4.11,4.12,no
+N,imperva/dsfkit,aff34d6f3870b7965363d5cce8754e4fad6fa746,v:sonar_version,default,4.11,4.12,no
+W,imperva/dsfkit,4702cf87acc9f98c523f610173bc304917d9f6ed,v:gw_group_ebs_details > default,disk_size,75,150,size
+W,imperva/dsfkit,4702cf87acc9f98c523f610173bc304917d9f6ed,v:gw_group_ebs_details > default,disk_size,75,150,size
+N,imperva/dsfkit,eda2e56950a60048eb8ac658a8fcccfecd7bfe04,v:agent_gw_count,default,1,2,size
+N,imperva/dsfkit,aa4ff7e7887e76b28ecb732546a121fcfb548d0c,v:gw_count,default,1,2,size
+N,imperva/dsfkit,6cf5ec6812b6063f7e6778a515c035238fcff8fb,v:gw_count,default,2,1,size
+N,imperva/dsfkit,6cf5ec6812b6063f7e6778a515c035238fcff8fb,v:gw_count,default,2,1,size
+N,imperva/dsfkit,79e8b61864525084a69464ef55927d8d0b71319f,v:gw_count,default,1,2,size
+N,imperva/terraform-aws-dsf-dra-admin,6ebcfee0ec63231f80f8715e27d51ab605db544a,v:dra_version,default,4.14,4.15,no
+N,imperva/terraform-aws-dsf-dra-admin,a897e22d25287d9e4db11c4ff5eb8d33e2c546a9,v:dra_version,default,4.13,4.14,no
+N,imperva/terraform-aws-dsf-dra-admin,98e10f1475197ffc3784924e0937a7bb40b35392,v:dra_version,default,4.14,4.13,no
+N,imperva/terraform-aws-dsf-dra-admin,bc678631b6f0cac464e5e15ff494d9fe3f6683dd,v:dra_version,default,4.13,4.14,no
+N,intel/terraform-intel-aws-mssql,27ca70f3e14f9480c5a8eb805b2b1f865d6c1a0d,v:db_engine_version,default,8.0,15.00,no
+N,intel/terraform-intel-aws-mssql,eeac32ec84d39a9dcf03add43a062aacb0693007,v:db_engine_version,default,8.0,15.00,no
+N,intel/terraform-intel-aws-mssql,2e1ae1560d5c8092afcbbc7a3144a602a0cd1400,v:egress_to_port,default,3306,1433,no
+N,intel/terraform-intel-aws-mssql,2e1ae1560d5c8092afcbbc7a3144a602a0cd1400,v:ingress_from_port,default,3306,1433,no
+N,intel/terraform-intel-aws-mssql,2e1ae1560d5c8092afcbbc7a3144a602a0cd1400,v:egress_from_port,default,3306,1433,no
+N,intel/terraform-intel-aws-mssql,2e1ae1560d5c8092afcbbc7a3144a602a0cd1400,v:ingress_to_port,default,3306,1433,no
+W,intel/terraform-intel-aws-vm,d358ee1122d1932aa33f312c140cedf0da5d5c1c,v:instance_type,default,t3.micro,m6i.large,size
+N,jay-li-0202/aws-infrastructure,5a38cfe8479f88ad60ccee1ea32dee35c7545804,r:aws_api_gateway_usage_plan gw-portal > throttle_settings,burst_limit,25,5,no
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module address-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module building-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module municipality-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module parcel-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module postal-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module public-api,max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module publicservice-registry,api_max_instances,3,4,size
+N,jay-li-0202/aws-infrastructure,81b62e8fe8b4283dfe4a5146897104dffad1d4bb,module streetname-registry,api_max_instances,3,4,size
+W,jay-li-0202/aws-infrastructure,71c0443a964d8874d9e246d2a88aa3762a00d178,module municipality-registry,port_range,2000,3000,no
+N,jjffggpp/jjffggpp,f879eeb97266927f43fe34ab251125fd03f39893,r:azurerm_network_security_group mysecgroup > security_rule,destination_port_range,9001,9002,no
+W,jjffggpp/jjffggpp,71a20f601602239d876056c90aee4b8faefb1054,v:memory,default,512,4096,size
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,1024,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,2048,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,3072,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,4096,80%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,5120,100%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,0,1,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,1025,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,2049,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,3073,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,4097,80%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,1024,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,2048,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,3072,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,4096,80%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,5120,100%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,0,1,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,1025,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,2049,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,3073,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,4097,80%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,1024,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,2048,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,3072,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,4096,80%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,end,5120,100%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,0,1,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,1025,20%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,2049,40%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,3073,60%,no
+N,jjffggpp/jjffggpp,36b2396d7a7fa6dc893de7c21e12cf3364a556d0,r:null_resource iscsi_provisioner > provisioner file,start,4097,80%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,end,1024,20%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,end,2048,40%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,end,3072,60%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,end,4096,80%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,end,5120,100%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,start,0,1,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,start,1025,20%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,start,2049,40%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,start,3073,60%,no
+N,jjffggpp/jjffggpp,2642e84d06628c41be09349ccf46b43e5668e6d9,r:null_resource iscsi_provisioner > provisioner file,start,4097,80%,no
+N,jjffggpp/jjffggpp,0c8463abf1853874dcfa369283cf9ee979e906ad,r:azurerm_image iscsi_srv > os_disk,size_gb,16,32,size
+W,jjffggpp/jjffggpp,5164305d496a74b2b37ea5228fc5f0769619f72c,,sap_hana_backup_size,500,200,size
+W,jjffggpp/jjffggpp,24fcb655ef048fd6612486b69e2f8eb5a9557877,r:google_compute_disk backup,size,100,500,size
+W,jjffggpp/jjffggpp,d3224c843bff7e26cbfd21e1e584ecf7ab219ea7,r:google_compute_disk node_data,size,50,1500,size
+N,joatmon08/terraform-aws-postgres,33b275d4ed5fd71442cfa2f8273f7aed6189c01c,v:postgres_db_version,default,14.9,16.1,no
+N,joatmon08/terraform-aws-postgres,bb8c258d2960543317f330d89c154c1503ec1f5c,v:postgres_db_version,default,13.11,14.9,no
+N,joatmon08/terraform-aws-postgres,af20fa69cc1f9dd2d27e7f591bc37153661ed757,v:postgres_db_version,default,14.9,13.11,no
+N,joatmon08/terraform-aws-postgres,0e95d9d28a99abb7ca2dd2b92af1615855d422db,v:postgres_db_version,default,13.11,14.9,no
+N,joatmon08/terraform-aws-postgres,7e06b90b6b9e6e33e1b9ea51367c63eac49b8f3d,v:postgres_db_version,default,14.9,13.11,no
+N,joatmon08/terraform-aws-postgres,c3e89c0e509490169caa2ee9e56a23e39a086a3d,v:postgres_db_version,default,13.11,14.9,no
+N,joatmon08/terraform-aws-postgres,2437d302482f76750ff200672b460ee79709ac12,v:postgres_db_version,default,14.9,13.11,no
+N,joatmon08/terraform-aws-postgres,fb336376f507c31c7bc5432eb8d0c25f9ba3039e,v:postgres_db_version,default,13.11,14.9,no
+N,joatmon08/terraform-aws-postgres,ad6f0ba05de1084a369e74825e98738114cf9846,r:boundary_target database_app,session_connection_limit,2,-1,no
+N,joatmon08/terraform-aws-postgres,ad6f0ba05de1084a369e74825e98738114cf9846,v:postgres_db_version,default,14.9,13.11,no
+N,joatmon08/terraform-aws-postgres,050e4ad5a965c80aefd85562281f221e9e72e9a7,v:postgres_db_version,default,13.11,14.9,no
+N,joatmon08/terraform-aws-postgres,d7f0dbec5ef480f17cd3e8ab8b2662c5130dfcc5,v:postgres_db_version,default,14.9,13.11,no
+N,joatmon08/terraform-aws-postgres,ee6ef82fe236a82cd7a407a78ab2fd23c35cb12f,v:postgres_db_version,default,13.11,14.9,no
+N,joestack/tfe-aws-bastion-ansible,2f2b7ccdc820c787413522a35d0192e00a42ff82,v:web_node_count,default,5,3,size
+N,joestack/tfe-aws-bastion-ansible,bb43b34239a26c3b153d7b466c666718540830ed,v:web_node_count,default,3,5,size
+N,joestack/tfe-aws-bastion-ansible,8b4b1b62a3b20461798504f94cb409aa14576ac6,v:web_node_count,default,2,3,size
+N,joestack/tfe-aws-bastion-ansible,cc4c7f83d9019db0b8d5ace478c75da512c2eb82,v:web_node_count,default,10,2,size
+N,joestack/tfe-aws-bastion-ansible,6e3b6cc823706fc8ffd3ad48ad3fbef96790f638,v:web_node_count,default,4,10,size
+N,joestack/tfe-aws-bastion-ansible,c1f94098a3f4b1a7f23f162217bfce2a7225338b,v:web_node_count,default,2,4,size
+N,joestack/tfe-aws-bastion-ansible,97a2115d4cb8dda684fa6128d58d84a9e07134b9,v:web_node_count,default,8,2,size
+N,joestack/tfe-aws-bastion-ansible,5edce50ca4b055af36f791e817fd428dc64d9222,v:web_node_count,default,4,8,size
+N,joestack/tfe-aws-bastion-ansible,c68f9a0f53b4795cd15f9dc2612b1bcec4e74b37,v:web_node_count,default,2,4,size
+N,jonhurtt/secure-sdlc,05580806a5327e8df29da3e027e0c02087e41735,v:app_count,default,1,3,size
+N,joshuamkite/terraform-aws-ssh-bastion-service,b95d2356b5e005bed59bca9933cd5a6560a304f1,v:elb_healthcheck_port,default,22,2222,no
+W,jpsecher/ds-gluster,7d5ceb370c638cec7141895afc5e4ba7d45a19c9,v:swarm-cluster-zones,default,2,1,no
+W,jpsecher/ds-gluster,7d5ceb370c638cec7141895afc5e4ba7d45a19c9,v:storage-cluster-zones,default,3,2,no
+N,jpsecher/ds-gluster,0267622aaaf1de61812f4c0ef9d178fc9ac3c80f,v:swarm-cluster-zones,default,2,3,no
+N,jpsecher/ds-gluster,0267622aaaf1de61812f4c0ef9d178fc9ac3c80f,v:storage-cluster-zones,default,2,3,no
+N,jpsecher/ds-gluster,1cb8b880dc0e5b2cd5c213527170c7f22b308e42,v:cluster_size,default,3,2,size
+N,jpsecher/ds-gluster,d1548502bacf69d31d241ddbfbfe6450a665489e,v:cluster_size,default,2,3,size
+W,kingtiger94/kube-aws-terraform,3e5d4aff370eeaa6f12c5531e90921bcd17ac046,v:cni_plugin_url,default,https://storage.googleapis.com/kubernetes-release/network-pl,https://storage.googleapis.com/kubernetes-release/network-pl,no
+W,kledsonhugo/app-notifier-efs-aws,6d80593c50fd4e9aef0c9807d7f2885b3b512539,v:front_ec2_asg_desired_capacity,default,4,2,size
+W,kledsonhugo/app-notifier-efs-aws,6d80593c50fd4e9aef0c9807d7f2885b3b512539,v:front_ec2_asg_min_size,default,2,1,size
+W,kloia/platform-modules,b95e34b3fc72e4851a58ebf475bf0040402adf65,v:stateless_instance_types,default,"\c5n.xlarge\,\c5n.2xlarge\,\c5n.4xlarge\,\c5n.9xlarge\","c5n.xlarge,c5n.2xlarge,c5n.4xlarge,c5n.9xlarge",size
+W,kloia/platform-modules,d3036cae9720f754acc74ce75fa52c5caddfa588,v:stateful_instance_types,default,"\c5n.xlarge\,\c5n.2xlarge\,\c5n.4xlarge\,\c5n.9xlarge\","r6a.xlarge,r6a.2xlarge,r6a.4xlarge,r6a.9xlarge",size
+W,kpskohli/test5,cf20cc8a7ac6a522ebe08bc90783050ea22a7fec,v:http_put_response_hop_limit,default,1,2,no
+N,kpskohli/test5,83019593dfca2922f5d9f5ea046b4dbd6c57f234,v:kubernetes_version,default,1.20,1.21,no
+W,kpskohli/test5,a7ceb8e7ca7e472f3161cf6482b9b794846ce2d1,v:kubernetes_version,default,1.19,1.20,no
+N,krispigeau/hashicat,b7aac63d0a12774b7a94a5a4b73f5fe1836d6252,r:aws_instance EC2,count,2,3,size
+W,kubenow/KubeNow,42cebc039dc5d97fddaace2a70f3bd0a2a52dedd,module node,extra_disk_size,0,10,size
+W,kuttleio/aws_ecs_cluster,f435fd8fb47c3f7cb2f7a3763fb95f73101e8484,r:aws_ecs_capacity_provider cluster_cp > auto_scaling_group_provider > managed_scaling,maximum_scaling_step_size,100,1000,no
+W,kuttleio/aws_ecs_cluster,f435fd8fb47c3f7cb2f7a3763fb95f73101e8484,r:aws_ecs_capacity_provider cluster_cp > auto_scaling_group_provider > managed_scaling,target_capacity,10,100,no
+W,kuttleio/aws_ecs_cluster,dac50104062704321415a0d722af6b50950977aa,r:aws_autoscaling_group cluster_asg > lifecycle,ignore_changes,desired_count,desired_capacity,no
+W,kuttleio/aws_ecs_cluster,f8b8872f6c4a5d0e42cc1f708af0e5bb2a2c1336,r:aws_autoscaling_group cluster_asg > lifecycle,ignore_changes,desired_capacity,desired_count,no
+W,kuttleio/aws_ecs_cluster,dac411f9149223c3b64e25a65893204bb64b4c1e,r:aws_autoscaling_group cluster_asg > mixed_instances_policy > instances_distribution,on_demand_base_capacity,100,0,unclear
+W,kuttleio/aws_ecs_cluster,530bd8090ef0eced63fe972d4e915a2228d0a4d1,r:aws_autoscaling_group cluster_asg > mixed_instances_policy > instances_distribution,on_demand_base_capacity,50,100,unclear
+W,kuttleio/aws_ecs_cluster,caa9b157f27892b77a7592cf187aab61cb6e3e4d,r:aws_autoscaling_group cluster_asg > mixed_instances_policy > instances_distribution,on_demand_base_capacity,0,50,unclear
+W,lacework-dev/detc-resources,473129242e4647e671dc682cf8e9a0c23506b2b6,r:azurerm_kubernetes_cluster default > default_node_pool,vm_size,Standard_D2_v2,Standard_D2_v5,size
+W,lacework-dev/detc-resources,a943a2819264e2a1404b09a8dc8f4c94e6424d39,r:azurerm_kubernetes_cluster default > default_node_pool,vm_size,standard_d2as_v5,Standard_D2_v2,size
+W,lacework-dev/detc-resources,8f64954c3e4cb85e6ff7cc3673808ae0dcd9867c,r:azurerm_kubernetes_cluster default > default_node_pool,vm_size,Standard_D2_v2,standard_d2as_v5,size
+N,lazzarello/eth-router,d1c9109d3fa4169bd4166334757065970a08739f,v:num_blockchain_nodes,default,3,1,size
+N,lesyk/CustomerConsentEthereum,95fc0a64ea766e4f60e0b68e2e3dd7ac4b8cafe0,r:docker_container ethereum_miner,count,2,0,size
+N,lfost42/aline-dev-infra,eddfdcc359584ecd158a66d602207b3040b3b55f,v:aline_az_count,default,5,1,no
+N,lfost42/aline-dev-infra,732b97fe2a813e226fdaa3062e57d1fb1de22780,v:instance_root_device_size,default,8,10,size
+W,lfost42/aline-dev-infra,719fc6cab012fed68f1132d0bbc7f2e54b263bd6,v:aline_az_count,default,2,5,no
+W,lfost42/aline-dev-infra,41acbd4f44a173766fdea696b0e7a588df17f83f,v:instance_root_device_size,default,4,8,size
+W,lfost42/aline-dev-infra,14ea176fca663675f14a8f1dd15ae8ff334fd76f,v:aline_cidr_bits,default,6,4,no
+W,lfost42/aline-dev-infra,14ea176fca663675f14a8f1dd15ae8ff334fd76f,v:aline_az_count,default,6,2,no
+W,lfost42/aline-dev-infra,14ea176fca663675f14a8f1dd15ae8ff334fd76f,v:aline_cidr_bits,default,8,4,no
+W,lfost42/aline-dev-infra,14ea176fca663675f14a8f1dd15ae8ff334fd76f,v:aline_cidr_bits,default,8,4,no
+W,lfost42/aline-dev-infra,14ea176fca663675f14a8f1dd15ae8ff334fd76f,v:aline_cidr_bits,default,8,5,no
+W,lfost42/aline-dev-infra,5d04d1a05780113b9f8fadd8eb53e21d199dbe1a,v:aline_cidr_bits,default,8,6,no
+W,lfost42/aline-dev-infra,5d04d1a05780113b9f8fadd8eb53e21d199dbe1a,v:aline_az_count,default,2,6,no
+N,lfost42/aline-dev-infra,98408b577aedc7e8d18b14a1cc87bd4025127f41,,aline_az_count,2,6,no
+N,lfost42/aline-dev-infra,98408b577aedc7e8d18b14a1cc87bd4025127f41,v:cluster_version,default,1.21,1.24,no
+N,lfost42/aline-dev-infra,0d5693c25a455317ef347a35d1b0ce819aebad9c,,aline_az_count,4,2,no
+N,lfost42/aline-dev-infra,bb5006ff9f8263c73cdfc4c345ef237a8d7fe8d2,v:aline_cidr_bits,default,9,8,no
+N,liatrio/hackathon-pipeline-terraform,a8cd6b987ca9f299b0c17fef80687347d29fc36c,v:agent_count,default,2,5,size
+N,mage-ai/mage-ai-terraform-templates,00b39e0a5bcf9ad5b1d1f0c81b1b64d11f9db1dc,r:aws_ecs_task_definition dev-task >  >  > ulimits: > ,softlimit,8192,16384,no
+N,mage-ai/mage-ai-terraform-templates,00b39e0a5bcf9ad5b1d1f0c81b1b64d11f9db1dc,r:aws_ecs_task_definition dev-task >  >  > ulimits: > ,hardlimit,16384,32768,no
+N,mage-ai/mage-ai-terraform-templates,7f42f0f8ea42440367292aac0afe3b7ec8ae7a7f,r:aws_ecs_task_definition aws-ecs-task >  >  > ulimits: > ,softlimit,8192,16384,no
+N,mage-ai/mage-ai-terraform-templates,7f42f0f8ea42440367292aac0afe3b7ec8ae7a7f,r:aws_ecs_task_definition aws-ecs-task >  >  > ulimits: > ,hardlimit,16384,32768,no
+N,mage-ai/mage-ai-terraform-templates,ff8563e8932865a98b25dbceac49cd160209ea97,v:aws_account_id,default,123456789012,12345678910,no
+N,mage-ai/mage-ai-terraform-templates,36fa1d3aab7209abfc4d02387b6ee8dfca78587c,v:container_memory,default,1G,2G,size
+W,magecloudkit/magecloudkit,796c61997a7f0571acdfe0e90031cde4774afecb,v:wait_for_capacity_timeout,default,10m,15m,no
+N,magecloudkit/magecloudkit,c45770ee20de9ae09fb3eedeb863a36a022badf0,data template_file ecs_web_task_container_definitions > vars,php_pm_max_requests,2000,1000,no
+N,magecloudkit/magecloudkit,c45770ee20de9ae09fb3eedeb863a36a022badf0,data template_file ecs_web_task_container_definitions > vars,php_pm_max_children,200,25,no
+N,magecloudkit/magecloudkit,c45770ee20de9ae09fb3eedeb863a36a022badf0,data template_file ecs_web_task_container_definitions > vars,php_pm_min_spare_servers,20,10,no
+N,magecloudkit/magecloudkit,c45770ee20de9ae09fb3eedeb863a36a022badf0,data template_file ecs_web_task_container_definitions > vars,php_pm_start_servers,20,10,no
+N,magecloudkit/magecloudkit,c45770ee20de9ae09fb3eedeb863a36a022badf0,data template_file ecs_web_task_container_definitions > vars,php_pm_max_spare_servers,60,15,no
+N,magecloudkit/magecloudkit,a161963cb6fb10d11bb9031d0111e65c6b1fbbf3,v:health_check_grace_period,default,600,300,no
+N,magecloudkit/magecloudkit,a61abf53cdefead4eff8c187bec38109fa6a3717,data template_file ecs_web_task_container_definitions > vars,php_pm_max_requests,1000,2000,no
+N,magecloudkit/magecloudkit,a61abf53cdefead4eff8c187bec38109fa6a3717,data template_file ecs_web_task_container_definitions > vars,php_pm_max_children,175,200,no
+N,magecloudkit/magecloudkit,a61abf53cdefead4eff8c187bec38109fa6a3717,data template_file ecs_web_task_container_definitions > vars,php_pm_min_spare_servers,5,20,no
+N,magecloudkit/magecloudkit,a61abf53cdefead4eff8c187bec38109fa6a3717,data template_file ecs_web_task_container_definitions > vars,php_pm_start_servers,10,20,no
+N,magecloudkit/magecloudkit,a61abf53cdefead4eff8c187bec38109fa6a3717,data template_file ecs_web_task_container_definitions > vars,php_pm_max_spare_servers,15,60,no
+W,magecloudkit/magecloudkit,c9d268093c7b9bfbfe0295387178d794f24e635e,r:aws_ecs_service service > lifecycle,ignore_changes,desired_count,"desired_count,task_definition,revision",no
+W,magecloudkit/magecloudkit,e5640beedfde6fa232e01ce5fb8b41112e5c847e,module ecs_api_service,desired_task_count,1,2,size
+W,magecloudkit/magecloudkit,e5640beedfde6fa232e01ce5fb8b41112e5c847e,module ecs_checkout_service,desired_task_count,1,2,size
+W,magecloudkit/magecloudkit,e5640beedfde6fa232e01ce5fb8b41112e5c847e,module ecs_web_service,desired_task_count,2,4,size
+W,manohar650/kube-aws-terraform,e81e6276d6f9b28954104e73eb304c6021033b8e,v:cni_plugin_url,default,https://storage.googleapis.com/kubernetes-release/network-pl,https://storage.googleapis.com/kubernetes-release/network-pl,no
+N,manraog/terraform-3tier-alb-ecs-rds,e8f2206f9eeb523ead9d70a1d91700714ec6f358,v:api_image_port,default,80,8080,no
+N,manraog/terraform-3tier-alb-ecs-rds,f0fa81c9a02c2913f9302ea22e0afbcbb0706d2f,v:api_image_port,default,8080,80,no
+W,mao-liu/realms-but-more-effort,437bb7bc49f17b117900cb74bce6212aa6257985,data archive_file gaia > source > response = ASG.update_auto_scaling_group,desiredcapacity,1,n,no
+W,mao-liu/realms-but-more-effort,437bb7bc49f17b117900cb74bce6212aa6257985,data archive_file gaia > source > response = ASG.update_auto_scaling_group,minsize,1,n,no
+W,mao-liu/realms-but-more-effort,437bb7bc49f17b117900cb74bce6212aa6257985,data archive_file gaia > source > response = ASG.update_auto_scaling_group,maxsize,1,n,no
+W,matihost/monorepo,b62a1a25267182ec6cf65ea61a95b1fe5e0b58f7,r:google_container_node_pool gke_nodes > lifecycle,ignore_changes,initial_node_count,"initial_node_count,node_count",no
+W,matihost/monorepo,25f0fb5b672d861fc00454efd83b322de3b477e6,r:google_container_node_pool gke_nodes > node_config,disk_size_gb,30,random_id.gke_node_pool_id.keepers.disk_size_gb,no
+W,matihost/monorepo,25f0fb5b672d861fc00454efd83b322de3b477e6,r:google_container_node_pool gke_internal_ingress_nodes > node_config,disk_size_gb,20,random_id.internal_pool_random.keepers.disk_size_gb,no
+W,matihost/monorepo,25f0fb5b672d861fc00454efd83b322de3b477e6,r:google_container_node_pool gke_external_ingress_nodes > autoscaling,max_node_count,5,6,size
+W,matihost/monorepo,25f0fb5b672d861fc00454efd83b322de3b477e6,r:google_container_node_pool gke_internal_ingress_nodes > autoscaling,max_node_count,5,6,size
+W,matihost/monorepo,25f0fb5b672d861fc00454efd83b322de3b477e6,r:google_container_node_pool gke_external_ingress_nodes > node_config,disk_size_gb,20,random_id.external_pool_random.keepers.disk_size_gb,no
+N,matihost/monorepo,23190f1917d30f4a773821ccbccd471882e48d47,r:google_container_cluster gke > cluster_autoscaling > resource_limits,minimum,2,0,size
+N,matihost/monorepo,23190f1917d30f4a773821ccbccd471882e48d47,r:google_container_cluster gke > cluster_autoscaling > resource_limits,minimum,4,0,size
+W,matihost/monorepo,277fe6cb6a5948ab969395b80e19835e6471e7e3,r:google_container_node_pool gke_nodes > autoscaling,max_node_count,3,5,size
+W,matihost/monorepo,277fe6cb6a5948ab969395b80e19835e6471e7e3,r:google_container_cluster gke > cluster_autoscaling > resource_limits,minimum,1,2,size
+W,matihost/monorepo,277fe6cb6a5948ab969395b80e19835e6471e7e3,r:google_container_cluster gke > cluster_autoscaling > resource_limits,minimum,1,4,size
+W,matihost/monorepo,277fe6cb6a5948ab969395b80e19835e6471e7e3,r:google_container_cluster gke > cluster_autoscaling > resource_limits,maximum,1,24,size
+W,matihost/monorepo,277fe6cb6a5948ab969395b80e19835e6471e7e3,r:google_container_cluster gke > cluster_autoscaling > resource_limits,maximum,1,48,size
+N,maxar-infrastructure/terraform-aws-couchbase,6a9e97babfea56846d296da1bad9454dd5858050,v:health_check_grace_period,default,300,600,no
+N,maxar-infrastructure/terraform-aws-couchbase,6dd9c23be562f33807f1e22ca7595a7e4ad3e1e5,v:idle_timeout,default,3600,30,no
+N,maxar-infrastructure/terraform-aws-couchbase,4e5c02d41c8854d88dbb8f20b5470f8ffa82ad83,v:sync_gateway_listener_rule_priority_https,default,100,110,no
+N,maxar-infrastructure/terraform-aws-couchbase,4e5c02d41c8854d88dbb8f20b5470f8ffa82ad83,v:sync_gateway_listener_rule_priority_http,default,100,110,no
+W,mbainter/minecraft-cackler,c1cd1bb9f8dfb1ba46b912c0cbd0dfb5fbfc4ed2,r:aws_ebs_volume minecraft_world,size,15,20,size
+W,mengesb/tf_chef_analytics,5a339e8dc5fa232a7949ff5e7a2500e2ef1cce8f,r:null_resource oc_id-analytics > provisioner local-exec,f_size,`wc-c<.analytics/attributes.json.orig`,`wc-c<.analytics/attributes.json.orig|tr-d`,no
+N,mengesb/tf_ghe_server,dd0912091c3c8ba1d772bc77f3568d1634e314a1,v:root_volume_size,default,20,60,size
+W,ministryofjustice/hmpps-mis-terraform-repo-fsx,de283ad1009718f268065090e851360b0b8c3c58,locals,admin_root_size,50,60,size
+N,mnmainguy/AIOps,020b4d5f26c056b259f3fbdea383dd28791841ea,locals > cluster_name > aws_ebs_size,train,10,15,size
+N,mnmainguy/AIOps,020b4d5f26c056b259f3fbdea383dd28791841ea,locals > cluster_name > aws_ebs_size,prod,10,15,size
+N,mnmainguy/AIOps,020b4d5f26c056b259f3fbdea383dd28791841ea,locals > cluster_name > aws_ebs_size,default,10,15,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_min_size,prod,1,2,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_max_size,default,2,3,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_max_size,train,2,3,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_desired_capacity,train,1,2,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_desired_capacity,prod,1,2,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_max_size,prod,2,3,size
+N,mnmainguy/AIOps,8d9da7673646b607267ae21ad09d8ccad248061d,locals > cluster_name > worker_min_size,train,1,2,size
+N,mnmainguy/AIOps,05e5c927fa8cfbda7d25182aa8250f3a298eb5cf,locals > cluster_name > worker_desired_capacity,default,2,1,size
+N,mnmainguy/AIOps,05e5c927fa8cfbda7d25182aa8250f3a298eb5cf,locals > cluster_name > worker_desired_capacity,train,2,1,size
+N,mnmainguy/AIOps,642fdc1d04fb568c8cca9b9de80214a7b526bcc5,locals > cluster_name > worker_min_size,prod,2,1,size
+N,mnmainguy/AIOps,642fdc1d04fb568c8cca9b9de80214a7b526bcc5,locals > cluster_name > worker_desired_capacity,prod,2,1,size
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > private_subnet_range,train,4,2,no
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > public_subnet_range,prod,5,2,no
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > cluster_name > worker_desired_capacity,default,1,2,size
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > aws_az_count,default,2,3,no
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > private_subnet_range,prod,6,4,no
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > cluster_name > worker_max_size,train,4,6,size
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > public_subnet_range,train,3,1,no
+N,mnmainguy/AIOps,9929daac45ea4fd98cbd0223c61eeff5b0dce5db,locals > cluster_name > worker_max_size,prod,4,6,size
+N,mnmainguy/AIOps,545097b0b3dbd70afb74cd056144a511c5927f62,locals > cluster_name > worker_min_size,prod,3,2,size
+N,mnmainguy/AIOps,545097b0b3dbd70afb74cd056144a511c5927f62,locals > cluster_name > worker_min_size,train,3,1,size
+W,mnmainguy/AIOps,2fe6d81f7bf898cf6ddc4765ff61be1b61bbfaf7,locals > aws_az_count,prod,3,4,no
+N,mnmainguy/AIOps,4e3263ec669a18a60fe7302c388046efa8ecb9b7,v:aws_availability_zone_count,default,4,3,no
+N,mnmainguy/AIOps,c8678d500c0ea681eb3bef272a547f05f9bb8e66,v:aws_private_subnet_count,default,11,9,no
+N,mnmainguy/AIOps,c8678d500c0ea681eb3bef272a547f05f9bb8e66,v:aws_public_subnet_count,default,11,9,no
+N,mnmainguy/AIOps,edbc0c7560d2cf6ddc6cd67279e4737a422db579,v:aws_private_subnet_count,default,12,11,no
+N,mnmainguy/AIOps,edbc0c7560d2cf6ddc6cd67279e4737a422db579,v:aws_public_subnet_count,default,12,11,no
+N,moffzilla/tmm-pso,28ffb38c830187150edbfc9e7357b44593b0b8d1,r:vsphere_virtual_machine vm,num_cpus,2,4,size
+W,mozilla-iam/iam-infra,46734f3cb959b75a7e3e5768eef5972558430ee9,module eks,worker_group_count,1,2,size
+W,mozilla-iam/iam-infra,46734f3cb959b75a7e3e5768eef5972558430ee9,r:aws_elasticsearch_domain graylog > cluster_config,instance_count,3,1,size
+W,mozilla-iam/iam-infra,03da6c9ea845f091c00eff8c7936e44a8a283265,module eks,worker_group_count,1,2,size
+N,mozilla-iam/iam-infra,d697e88330b9a338c408ed924df485358b60bce2,module eks-cluster-production-01,instance_max,3,10,size
+W,msfidelis/ecs-microservices-orchestration,b2b70fca4e616ed737ee9f91e7bbee9aeb665e75,module service_whois,cpu_to_scale_up,80,30,no
+W,msfidelis/ecs-microservices-orchestration,2550593456bf3c150d7a01eec558949ec5e3f315,r:aws_ecs_service service > lifecycle,ignore_changes,desired_count,"desired_count,task_definition",no
+N,msfidelis/eks-with-istio,bbab24e5da45fec84c7943923de955c6c22367a8,r:helm_release istio_egress > set,value,2,3,unclear
+N,msfidelis/eks-with-istio,bbab24e5da45fec84c7943923de955c6c22367a8,r:helm_release istio_ingress > set,value,2,3,unclear
+W,msfidelis/eks-with-istio,552caa9df3a37ef73d025672ca46d7df40b67344,v:auto_scale_options > default,desired,4,6,size
+W,mskrajnowski/terraform-factorio,985c14b4f734f2159eb9e160d8647e8656965933,r:aws_ecs_capacity_provider this > auto_scaling_group_provider > managed_scaling,target_capacity,90,100,no
+N,mzcdev/terraform-aws-gitlab,e5c1b780475e7fd6da7d6263b71590acea715b81,v:volume_size,default,128,64,size
+W,mzcdev/terraform-aws-gitlab,2727bda9158d20b9b3562ca638cc90a0da7feaf4,v:volume_size,default,64,128,size
+N,nabaaron/terraform-aws-testmod,abd79b46e1595aba57e433470442462d3976f596,v:node_disk_size,default,10,20,size
+N,nanoMFG/gsaweb-terraform,0a9006ba5b8e507fc002ad0739cd3bd95451bb93,r:aws_lb_listener front_end_auth > default_action,order,100,1,no
+N,nationalarchives/ctd-omega-infrastructure,bd5048234efa5a5f2f6b7f06c93e940fc13e4e07,r:aws_eip vpc_subnet_nats,count,5,1,no
+W,nationalarchives/ctd-omega-infrastructure,877ea67be491d2c889928a00d3cad98e961bd042,r:aws_eip vpc_subnet_nats,count,2,5,no
+N,nationalarchives/ctd-omega-infrastructure,4b4c3c4826a96b94e45f67f31da1a6f195fe7107,r:aws_acmpca_certificate omega_ca_certificate > validity,value,3,5,no
+N,nationalarchives/ctd-omega-infrastructure,4b4c3c4826a96b94e45f67f31da1a6f195fe7107,r:aws_acmpca_certificate vpn_client_ca_certificate > validity,value,2,3,no
+N,nationalarchives/ctd-omega-infrastructure,4b4c3c4826a96b94e45f67f31da1a6f195fe7107,r:aws_acmpca_certificate vpn_server_certificate > validity,value,1,3,no
+N,nationalarchives/ctd-omega-infrastructure,82242190297e1701743b1aefc3262e7115e5f588,r:aws_eip vpc_subnet_nats,count,1,2,no
+N,nationalarchives/ctd-omega-infrastructure,cc2c30d35d7f0bd8fcd1478d52f5d31882f027ea,r:aws_acm_certificate_validation vpn_server > timeouts,create,1m,60m,no
+N,nationalarchives/ctd-omega-infrastructure,cc2c30d35d7f0bd8fcd1478d52f5d31882f027ea,r:aws_acm_certificate_validation vpn_client_root > timeouts,create,1m,60m,no
+N,nautible/nautible-infra,d102c2e130eff30921b8b7b29ed67ca3fc60ba65,v:eks_ng_desired_size,default,4,3,size
+N,nautible/nautible-infra,d102c2e130eff30921b8b7b29ed67ca3fc60ba65,v:eks_ng_min_size,default,4,3,size
+W,nautible/nautible-infra,6dab05c6e91f3bfdd54af6f9fd7392861f6a7f01,v:eks_cluster_version,default,1.21,1.22,no
+N,nautible/nautible-infra,377660451da8347cb60d7a7e87066e521fdb0fcd,v:eks_cluster_version,default,1.19,1.21,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,ac3ea59a5da5ca2ecec5f6db8d500b75debc6533,v:swarm_version,default,3.20,3.21,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,ac3ea59a5da5ca2ecec5f6db8d500b75debc6533,v:swarm_version,default,3.20,3.21,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,78e4d63a92c9f0326f47f5ff9c4b877a8dab912a,v:swarm_version,default,3.19,3.20,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,78e4d63a92c9f0326f47f5ff9c4b877a8dab912a,v:swarm_version,default,3.19,3.20,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,0d6e01ae2dda7dfb3868936164db07a0bbcb0f27,v:swarm_version,default,3.17,3.19,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,0d6e01ae2dda7dfb3868936164db07a0bbcb0f27,v:swarm_version,default,3.17,3.19,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,a264ab4f5bf26f8b457b41fcaf4a26b780656f84,v:swarm_version,default,3.15,3.17,no
+N,neiman-marcus/terraform-aws-jenkins-ha-agents,bced0f1ebe0c2fa5cc6aca9c197da63a7b12b075,v:swarm_version,default,3.15,3.17,no
+N,npalm/tf-gr-2,24632b0d0683faf98637c24afc7fa5f62e3a000d,v:docker_machine_spot_price_bid,default,0.03,0.04,no
+N,npalm/tf-gr-2,a339168ada89b55e13586de7f355c264b52c9f46,v:runners_limit,default,1,0,unclear
+W,odahu/odahu-automation,2631c027be0534560b3e173ee6205f3b5fd26ee9,r:random_string name,count,2,3,no
+W,odahu/odahu-automation,17b44d2c49b70b80a339be654205e8ad994145ee,locals,default_pods_max,64,32,no
+W,odahu/odahu-automation,18d4d91343fb1a6f614499931588cf802d337084,v:oauth_cookie_expire,default,3600,1h0m0s,no
+N,odahu/odahu-automation,0b81aa97b6a1fefcefece59aa0cdf9f401b37232,v:helm_timeout,default,600,900,no
+W,odahu/odahu-automation,83ab884a4ca841c5bb0150e8834ebd628ffdb6db,v:k8s_version,default,1.13,1.14,no
+W,odahu/odahu-automation,3dc61eb82ecc967d49fb9ae19728bee735fa230c,v:istio_helm_repo,default,https://storage.googleapis.com/istio-release/releases/1.4.3/,https://storage.googleapis.com/istio-release/releases/1.4.4/,no
+W,onur-zengin/aws-ec2-linux-docker,abfb761fa006fcac61d5331eb2da962a93ceedd4,v:demo_instance_count,default,1,0,no
+W,onur-zengin/aws-ec2-linux-docker,0026bc992ead5a3defb777100d54e389a2381935,v:demo_instance_count,default,0,1,no
+N,paul-schwendenman/minecraft-server-host,6d598c8585c693af5bb2ae37e16aa13f49d442a1,r:aws_ebs_volume minecraft_world,size,4,8,size
+N,perxhealth/terraform-aws-ecs-app,1cea60ee359260a01af99215e982203aa4e51846,v:codedeploy_wait_time_for_cutover,default,5,0,no
+N,philips-labs/terraform-aws-github-runner,0c43ffc1130649e4aae9ac7274e63acbc502559e,v:logging_retention_in_days,default,7,180,no
+N,philips-labs/terraform-aws-github-runner,0c43ffc1130649e4aae9ac7274e63acbc502559e,v:logging_retention_in_days,default,7,180,no
+N,philips-labs/terraform-aws-github-runner,1f105a9ce1fe7f523f8bfaa91fb7f7d84a71ea76,v:runners_scale_up_lambda_timeout,default,60,180,no
+N,piston-sh/tf-aws-modules,48d008e26e525f518dedf0591cf538574b807f65,v:dns_port,default,8600,53,no
+W,pivotal-cf/terraforming-aws-ops-manager,c0cd75ffc72199b3ef4701bb93948620a2dfbbc5,v:rds_instance_count,default,1,0,no
+W,plaroche1978/terraform-openshift4-aws,49c5401fa18615f2ba610696dd0ff1a931f0f827,data template_file install_config_yaml,replicas,0,1,size
+W,pnjlavtech/terragrunt-infrastructure-modules,167b0449946f40d7ff04623de0aa00802a449429,v:eks_cluster_version,default,1.30,1.29,no
+W,pnjlavtech/terragrunt-infrastructure-modules,ed12ddc1d4b5f026551270711af7a73cf87c94eb,v:eks_cluster_version,default,1.29,1.30,no
+N,polytomic/on-premises,4cdb16224948232d933cc3028f7877d1b14fb86f,v:database_engine_version,default,14.1,14.3,no
+N,polytomic/on-premises,7493b69f75519d315b9871a8d31efd24c33dd349,v:polytomic_tx_buffer_size,default,10000,50000,no
+W,polytomic/on-premises,beebf5dc1dc32acaf7b02895c4490d814ce941c7,v:polytomic_resource_sync_cpu,default,2048,4096,size
+W,praparn/github-action-any-cloud-env,3a6e0eed0322314303c950ca7de2501f924b99ed,,rds_size,50,55,size
+N,praparn/github-action-any-cloud-env,8f849003263d8ba126569951047a580bd817796c,,instances_per_az,3,1,size
+W,praparn/github-action-any-cloud-env,c9be282445d690e1bd07d21c9dbfac632294f4bb,,volume_size_boot_std,20,25,size
+W,praparn/github-action-any-cloud-env,e9086781a89aa58e8224cb377af1d4effbe67ae0,,volume_size_boot_std,10,20,size
+W,praparn/github-action-any-cloud-env,0d234503c2780735bb43c843aee0397711e0a167,,volume_size_boot_std,100,10,size
+W,praparn/github-action-any-cloud-env,0d234503c2780735bb43c843aee0397711e0a167,,instances,2,1,size
+W,praparn/github-action-any-cloud-env,41e5890bc0fe1804b672808bcd6bc1adfff298f6,,volume_size_boot_std,10,100,size
+W,praparn/github-action-any-cloud-env,8ea8b89e3350558a115f8315686b9086f15a95d2,,volume_size_boot_std,100,10,size
+W,praparn/github-action-any-cloud-env,8ea8b89e3350558a115f8315686b9086f15a95d2,,instances,1,2,size
+W,praparn/github-action-any-cloud-env,02ac3a31d135686625b74f13ba23e589080daf19,,volume_size_boot_std,10,100,size
+N,prashanthadda/tf4,7055b9be8068df136306fc398e54799a7a2143fb,v:listener_port,default,80,443,no
+N,punkdata/terraform-circleci-example,912d6fd2d887185d1a2dfb50821609380d24819e,v:count,default,1,2,size
+N,punkdata/terraform-circleci-example,f66b21da801f79702cfe3de492853df8b3121345,v:count,default,2,1,size
+W,pushaas/pushaas-aws-ecs-config,950f0101fab938b97fd0ce6dc484c7ff9c2bc1df,v:app_count,default,2,1,size
+W,pushaas/pushaas-aws-ecs-config,950f0101fab938b97fd0ce6dc484c7ff9c2bc1df,v:app_port,default,3000,80,no
+W,pushaas/pushaas-aws-ecs-config,dce453b1ac3dc80a7a20394ef8925a9f87a95ff9,v:app_count,default,3,2,size
+W,pushaas/pushaas-aws-ecs-config,dce453b1ac3dc80a7a20394ef8925a9f87a95ff9,v:app_port,default,80,3000,no
+W,pushaas/pushaas-aws-ecs-config,dce453b1ac3dc80a7a20394ef8925a9f87a95ff9,v:fargate_memory,default,2048,512,size
+W,pushaas/pushaas-aws-ecs-config,dce453b1ac3dc80a7a20394ef8925a9f87a95ff9,v:fargate_cpu,default,1024,256,size
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_transcoders_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_edges_capacity,300,200,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_relays_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_origins_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_transcoders_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_edges_capacity,300,200,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_relays_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,node_group_origins_capacity,30,20,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,module red5pro,red5pro_cloudstorage_postprocessor_enable,true,false,no
+W,red5pro/terraform-aws-red5pro,595ed23616db6d8fe99d0774286952bf18b3c84c,v:ubuntu_version,default,20.04,22.04,no
+W,red5pro/terraform-aws-red5pro,d12c64392b34449c11f787607f03eafa13d6f14b,v:ubuntu_version,default,22.04,20.04,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,module red5pro,node_group_transcoders,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,module red5pro,node_group_relays,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,module red5pro,node_group_transcoders,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,module red5pro,node_group_relays,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,v:node_group_edges,default,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,v:node_group_relays,default,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,v:node_group_transcoders,default,1,0,no
+N,red5pro/terraform-aws-red5pro,c485bb9767b9eebef45a1b45539553538e430042,v:node_group_origins,default,1,0,no
+N,remiljw/learn-terraform-aws-instance,cc821149abb8ec3c31d9e17310a3e852aeb487c0,v:instance_port,default,5000,8080,no
+N,remiljw/learn-terraform-aws-instance,1596b4d6f4b48ab05882d7d8ccbcdef3a4202868,v:instance_port,default,8080,5000,no
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,250m,true,size
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,512Mi,500m,size
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,512Mi,125m,size
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,250m,256Mi,size
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,512Mi,125m,size
+W,replicatedhq/terraform-kots-eks,49a88dc5dbe9be64158c48653ec478fd65438d25,r:helm_release datadog > set,value,250m,256Mi,size
+W,replicatedhq/terraform-kots-eks,aadd323e036afc8a83b50ccb7a4930e5bafade7a,r:local_file config,value,0,587,no
+W,replicatedhq/terraform-kots-eks,aadd323e036afc8a83b50ccb7a4930e5bafade7a,v:datadog_enabled,default,0,false,size
+W,rhythmictech/terraform-aws-awx,e23916bbf3fa6ae4346e5c20283545aa3020aba2,module ecs-cluster,desired_instances,0,2,size
+W,rhythmictech/terraform-aws-awx,e23916bbf3fa6ae4346e5c20283545aa3020aba2,module ecs-cluster,max_instances,0,8,size
+W,rhythmictech/terraform-aws-awx,e23916bbf3fa6ae4346e5c20283545aa3020aba2,module ecs-cluster,min_instances,0,2,size
+W,richlamdev/tf-syslog-ng,c833147a6054f96c89bfc5a31f968f8527111871,r:aws_instance public_test_instance,count,4,5,size
+N,richlamdev/tf-syslog-ng,1f91343ecb688c94cbe40fb995046cf53103199c,r:aws_instance public_test_instance,count,2,4,size
+N,rouxelec/microservices,6e364f232b555f2f5c800f5f0b67a1b841a4c59e,module ecs,ecs_autoscale_max_instances,2,4,size
+W,rouxelec/microservices,a9cc4aa3e41d962595ea8b64358a6ccd0f1992ee,r:aws_dynamodb_table deployment,read_capacity,5,20,unclear
+W,rouxelec/microservices,a9cc4aa3e41d962595ea8b64358a6ccd0f1992ee,r:aws_dynamodb_table microservice,write_capacity,5,20,unclear
+W,rouxelec/microservices,a9cc4aa3e41d962595ea8b64358a6ccd0f1992ee,r:aws_dynamodb_table deployment,write_capacity,5,20,unclear
+W,rouxelec/microservices,a9cc4aa3e41d962595ea8b64358a6ccd0f1992ee,r:aws_dynamodb_table microservice,read_capacity,5,20,unclear
+N,rpgd60/tfcta,beab061bbd506317ee291616da6551a052035b07,,num_instances,2,4,size
+N,rtertiaer/terraform-aws-fargate-service,5d606475479c97bbbe4629801950aead095e2497,v:cloudwatch_evaluation_periods,default,2,1,no
+W,rtertiaer/terraform-aws-fargate-service,1b234fe16ef29f1413da50774c2c1b3fb223a5d6,v:cpu_low_threshold,default,20,30,no
+W,rtertiaer/terraform-aws-fargate-service,9b342074df98bcfc2375f515d337a9cf9e4cdd94,r:aws_ecs_service service > lifecycle,ignore_changes,desired_count,"desired_count,task_definition",no
+N,rzdevelop/terraform-aws-modules,1b612ea0b18671dc65e075ef41e8c0d47f896a67,v:log_retention_in_days,default,10,7,no
+N,sakibstark11/ec2-openvpn-no-ip,4117e1a70ad36bcf40fb1d8b47dd9eced59004b5,v:spot_instance_above_market_percentage,default,2,3,no
+N,sakibstark11/ec2-openvpn-no-ip,71b6050ebb7397fe0d2d04e3c36bd0fd8e92007f,v:spot_instance_above_market_percentage,default,1,2,no
+W,sal12oni/aws_azure_migration,116543a728f1823addbbe96aca30c723838bdd7a,r:azurerm_storage_account storage_account,account_kind,BlobStorage,StorageV2,no
+W,sanG-github/nimble-devops-ic-infrastructure,05ec5f805191f16ecbf10c729f49c57ec0cb8049,locals,number_cache_clusters,1,2,size
+N,sawyerbrink/terraform-aws-sawyer,39d5357ba8cac0709d66df6c79fe3ddc6efaee0d,v:website-build-lambda-memory-size,default,512,128,size
+W,sawyerbrink/terraform-aws-sawyer,ab755f22f88772b5dac502d838975cef730a1657,v:website-build-lambda-memory-size,default,512,128,size
+N,scalzadonna/upc-cloud-arch-tfp-infra,57244545a271c1062779e8d11a8df285882a371d,v:eks_nodegroup_max_size,default,2,1,size
+N,shiftsecurityleft/example-nodejs-express-app,ed649b252abb38830db9847b933bcf13bcd2f1c0,module ecs,app_count,2,1,size
+N,sivakrishna2606/terraform-bluegreen,a0da0f1f23d709cd629c9f4469b85d161c7664db,v:health_check_grace_period,default,120,300,no
+N,sivakrishna2606/terraform-bluegreen,a0da0f1f23d709cd629c9f4469b85d161c7664db,v:health_check_grace_period,default,120,300,no
+W,sourcefuse/terraform-aws-arc-ecs,37d15bab033baef3c00068ecd64daeb927ec3ccf,v:log_group_retention_days,default,90,30,no
+W,stacklynx/lynx-tf,d4034267d37b03e12c739f0a19103938a132f822,r:aws_instance public-node,count,1,0,no
+N,stacklynx/lynx-tf,2b455ed4a752aa2e9280ec092592dad263eb3923,r:aws_security_group_rule master-cluster-ingress-trusted,count,4,1,no
+N,stacklynx/lynx-tf,2b455ed4a752aa2e9280ec092592dad263eb3923,r:aws_security_group_rule eks-node-ingress-corporate,count,4,1,no
+W,steep-wms/steep-montage-aws,09a4bc60f34756ee4cdb4087ea31bd39ff8bfff9,v:jobmanager_node_count,default,3,4,size
+W,steep-wms/steep-montage-aws,09a4bc60f34756ee4cdb4087ea31bd39ff8bfff9,v:mongodb_node_count,default,3,1,size
+N,stroeer/terraform-aws-ecs-fargate,11b6e3eb35805cf91ee343e497a7e51a4cedbe2a,r:aws_codebuild_project this > source,python,3.7,3.8,no
+N,tale-toul/OCP4baremetalIPI,3881978d2a5243ac1180d103a99a347b4ec52484,r:libvirt_volume worker_volumes,size,85899345920,128849018880,size
+N,tale-toul/OCP4baremetalIPI,3881978d2a5243ac1180d103a99a347b4ec52484,r:libvirt_volume master_volumes,size,85899345920,128849018880,size
+W,telia-oss/terraform-aws-ecs,7d7ac45c9c276aea129a7d7a42d7f26a80b0626f,v:instance_volume_size,default,8,30,size
+W,tesera/terraform-modules,a37a1fa5e648822a56874dd513e2d28e93eb5d7f,v:rateLimit,default,2000,10000,no
+N,tesera/terraform-modules,5070fb2dee777789ccb94837b9271dfae1eaa153,v:volume_size,default,8,30,size
+N,tesera/terraform-modules,e22fdf2a988ab0955afd02254bedbabcbdd518b7,v:ebs_iops,default,0,1000,no
+N,tesera/terraform-modules,e22fdf2a988ab0955afd02254bedbabcbdd518b7,v:ebs_volume_size,default,10,35,size
+N,tesera/terraform-modules,e22fdf2a988ab0955afd02254bedbabcbdd518b7,v:instance_count,default,1,2,size
+N,tesera/terraform-modules,e34f85fadd882c7996331af383800797c1ee8245,module vpc,az_count,1,3,no
+W,tesera/terraform-modules,9f88ed7a5652aefc2e60603b32eaa0dbac7a4ff2,v:desired_capacity,default,1,2,size
+W,tesera/terraform-modules,9f88ed7a5652aefc2e60603b32eaa0dbac7a4ff2,v:min_size,default,1,2,size
+W,tesera/terraform-modules,9f88ed7a5652aefc2e60603b32eaa0dbac7a4ff2,v:max_size,default,1,2,size
+W,tesera/terraform-modules,9f88ed7a5652aefc2e60603b32eaa0dbac7a4ff2,v:min_size,default,1,2,size
+N,tesera/terraform-modules,b54305bb5b40df9921314ae768c4d680e535ca51,v:instance_count,default,1,2,size
+N,tesera/terraform-modules,3f4b0f20d5c58d1117c30a1b12b2e69c2b68e345,v:allocated_storage,default,200,20,size
+N,tkam8/drone-demo,ee16e239ad59857638bb6bc0fc2af100281d73d1,v:primary_node_count,default,2,1,size
+N,tkam8/drone-demo,6e5deb4bfdc52a9b93247480b191d60ba29d33bb,v:primary_node_count,default,3,2,size
+N,tkam8/drone-demo,c81ef8713ca97995e22064b4980e9d85f12e3ac8,v:ubuntu_instance_count,default,2,1,size
+W,tkam8/drone-demo,ca7593bbf06771d9ee9e527892d82cda3cc6a65b,v:ubuntu_instance_count,default,1,2,size
+W,tkam8/drone-demo,70caca2f391f621f72a27ad517f11aa9e48d482b,v:ubuntu_instance_count,default,2,1,size
+N,tmknom/terraform-aws-ecs-fargate,48e159d15c0ad82bbfbdd7ee910ad05a9fb67495,v:health_check_grace_period_seconds,default,0,60,no
+W,tommybobbins/effective-carnival,e7a2e3b202172083e3d61d377d3783f060a93e1b,v:server_port,default,80,22,no
+N,torana-us/terraform-modules,9436d0d0e28ad30a8c6cd9cea635b5c4534c68d6,r:aws_ecr_lifecycle_policy this > policy = jsonencode > rules >  > selection,countnumber,5,15,no
+N,tothenew/terraform-aws-mongodb,7d9201ae750f18551023c3d6cb7c925cc95eb948,v:volume_size,default,10,50,size
+N,tothenew/terraform-aws-rds,04f370df8a1d98a9b7b23bd0a1f31961830acb73,v:max_allocated_storage,default,20,50,size
+N,tothenew/terraform-aws-rds,04f370df8a1d98a9b7b23bd0a1f31961830acb73,v:allocated_storage,default,10,20,size
+N,tothenew/terraform-aws-rds,591150994a0e9b968d0712669a6bccf3cbe171eb,v:max_allocated_storage,default,50,20,size
+N,tothenew/terraform-aws-rds,591150994a0e9b968d0712669a6bccf3cbe171eb,v:allocated_storage,default,20,10,size
+N,tothenew/terraform-aws-rds,fe15e5639063940f406a8f17ed5474a4a348ff2e,v:max_allocated_storage,default,20,50,size
+N,tothenew/terraform-aws-rds,fe15e5639063940f406a8f17ed5474a4a348ff2e,v:allocated_storage,default,10,20,size
+N,trade-tariff/trade-tariff-platform-terraform-modules,cd83c980dc2531e8b608e36fe559df305a979f56,v:deployment_maximum_percent,default,100,200,no
+N,trade-tariff/trade-tariff-platform-terraform-modules,cd83c980dc2531e8b608e36fe559df305a979f56,v:deployment_minimum_healthy_percent,default,0,100,no
+N,tungbq/devops-basics,4ab4e2be7d41db956c7671df241fcb893daa2822,v:server_port,default,8080,80,no
+W,u-shafiq/Eks,fef7f8aa5819a694958698dc8e6c344f517a8da7,v:memory,default,512,1024,size
+W,udhaye/terraform-aws-rds-aurora,163cd15d33300c773fc5cdffadc0de0ba193f020,v:engine_version_pg,default,12.4,13.3,no
+W,udhaye/terraform-aws-rds-aurora,163cd15d33300c773fc5cdffadc0de0ba193f020,v:engine_version_pg,default,12.4,13.3,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_iops > default,integration,5000,8000,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_iops > default,qa,200,8000,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_iops > default,preprod,5000,8000,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_iops > default,development,200,8000,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_volume_size > default,qa,20,2500,size
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_iops > default,production,5000,8000,no
+N,uk-gov-mirror/dwp.dataworks-aws-tarball-ingester,79aa1c0839a2cb851aa840dd83fda40bc6ece7c5,v:tarball_ingester_ebs_volume_size > default,development,20,2500,size
+N,uk-gov-mirror/dwp.emr-cluster-broker,7277929001c535b3c0f29cbb351315361d2b3e8e,v:container_port,default,8080,8443,no
+N,uk-gov-mirror/dwp.emr-cluster-broker,7277929001c535b3c0f29cbb351315361d2b3e8e,v:container_port,default,8080,8443,no
+N,uk-gov-mirror/dwp.emr-cluster-broker,7277929001c535b3c0f29cbb351315361d2b3e8e,v:container_port,default,8080,8443,no
+N,unifio/terraform-aws-vpc,cd000d2ce25e1cccd8ef6eb0812c531bd028caad,v:lans_per_az,default,1,2,no
+N,uyuni-project/sumaform,b0fdb5f0e0699a1e597e7533bf50ba276cf5b269,v:evil_minion_count,default,200,500,unclear
+N,uyuni-project/sumaform,cc3e23d1be7c4d5aafff24bc4b3de327344028cc,v:memory,default,512,1024,size
+N,uyuni-project/sumaform,d3b278d62ed5335936f35765f4f65c03438ada10,v:memory,default,512,1024,size
+N,victorhugojt/devops,8cded155581c607536fed159a5e400f22fe89e69,v:front_port,default,3030,8080,no
+N,vinocs24/ECS-Cluster,f8d177c0148c200db4c1dbed76e17c9cca635e9f,v:autoscale_desired,default,4,2,size
+N,weka/terraform-aws-weka,4340db4f82a6d1fe4511b541f52619a00334de28,v:containers_config_map > default > i3en.6xlarge,drive,1,2,unclear
+N,weka/terraform-aws-weka,4340db4f82a6d1fe4511b541f52619a00334de28,v:containers_config_map > default > i3en.6xlarge,compute,5,4,unclear
+W,weka/terraform-aws-weka,366b3e5054baf36a2a5c252f8fa0c06607a4df58,v:smb_protocol_gateway_fe_cores_num,default,2,1,size
+W,weka/terraform-aws-weka,366b3e5054baf36a2a5c252f8fa0c06607a4df58,v:client_frontend_cores,default,2,1,size
+W,weka/terraform-aws-weka,366b3e5054baf36a2a5c252f8fa0c06607a4df58,v:nfs_protocol_gateway_fe_cores_num,default,2,1,size
+W,wescale/hashistack,80ac9f2b0a5ee2ee5848e9511aef6c85795d91bf,v:ttl,default,300,600,no
+N,wescale/hashistack,a2944cbfc59e90a09e643a92e9c3a8d759cf99f5,r:vault_token consul_template,renew_min_lease,300,600,no
+N,wescale/hashistack,a2944cbfc59e90a09e643a92e9c3a8d759cf99f5,r:vault_token consul_template,renew_increment,300,600,no
+N,yardbirdsax/terraform-aws-ecs-codedeploy,08c2b5fef4aa794fa47b9461bf05cd3657d1d4b4,v:health_check_timeout,default,30,5,no
+W,zackbradys/terraform-aws-rke2-cluster,43cb5c4e415860747ac6a3411a287e997d317747,v:number_of_instances_worker,default,0,3,size
+W,zackbradys/terraform-aws-rke2-cluster,43cb5c4e415860747ac6a3411a287e997d317747,v:volume_size_bastion,default,16,32,size

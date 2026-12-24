@@ -1,0 +1,12372 @@
+{
+ "counts": {
+  "D": 821,
+  "N": 35083,
+  "W": 5061,
+  "cand_W": 1104,
+  "cand_N": 3450
+ },
+ "unavailable": [],
+ "attributes": {
+  "N": [
+   [
+    "version",
+    775
+   ],
+   [
+    "default",
+    499
+   ],
+   [
+    "to_port",
+    233
+   ],
+   [
+    "from_port / to_port",
+    201
+   ],
+   [
+    "to_port / from_port",
+    200
+   ],
+   [
+    "from_port",
+    198
+   ],
+   [
+    "?",
+    194
+   ],
+   [
+    "required_version",
+    133
+   ],
+   [
+    "source",
+    112
+   ],
+   [
+    "image",
+    68
+   ],
+   [
+    "projections_image",
+    63
+   ],
+   [
+    "import_api_image",
+    59
+   ],
+   [
+    "extract_api_image",
+    59
+   ],
+   [
+    "legacy_api_image",
+    59
+   ],
+   [
+    "port",
+    57
+   ],
+   [
+    "engine_version",
+    52
+   ],
+   [
+    "console",
+    51
+   ],
+   [
+    "syndication_image",
+    51
+   ],
+   [
+    "cidr_blocks",
+    47
+   ],
+   [
+    "timeout",
+    44
+   ],
+   [
+    "cidr_block",
+    43
+   ],
+   [
+    "description",
+    39
+   ],
+   [
+    "tag",
+    39
+   ],
+   [
+    "kube_version_operator",
+    30
+   ],
+   [
+    "region",
+    29
+   ],
+   [
+    "production",
+    29
+   ],
+   [
+    "count",
+    28
+   ],
+   [
+    "value",
+    25
+   ],
+   [
+    "name",
+    25
+   ],
+   [
+    "priority",
+    24
+   ],
+   [
+    "container_port",
+    24
+   ],
+   [
+    "command",
+    24
+   ],
+   [
+    "size",
+    23
+   ],
+   [
+    "interval",
+    22
+   ],
+   [
+    "kubernetes",
+    21
+   ],
+   [
+    "tectonic",
+    21
+   ],
+   [
+    "hyperkube",
+    20
+   ],
+   [
+    "ttl",
+    19
+   ],
+   [
+    "tectonic_prometheus_operator",
+    18
+   ],
+   [
+    "monitoring",
+    17
+   ],
+   [
+    "api_image",
+    17
+   ],
+   [
+    "orafin_image",
+    17
+   ],
+   [
+    "availability_zone",
+    16
+   ],
+   [
+    "preprod",
+    16
+   ],
+   [
+    "ui_image",
+    16
+   ],
+   [
+    "length",
+    15
+   ],
+   [
+    "threshold",
+    15
+   ],
+   [
+    "runtime",
+    15
+   ],
+   [
+    "max_history / timeout",
+    15
+   ],
+   [
+    "qa",
+    14
+   ],
+   [
+    "integration",
+    14
+   ],
+   [
+    "bootkube",
+    13
+   ],
+   [
+    "tectonic_channel_operator",
+    13
+   ],
+   [
+    "cluster_version",
+    13
+   ],
+   [
+    "subnet_id",
+    13
+   ],
+   [
+    "jenkins_version",
+    13
+   ],
+   [
+    "condition",
+    13
+   ],
+   [
+    "unhealthy_threshold",
+    13
+   ],
+   [
+    "interval / healthy_threshold",
+    12
+   ],
+   [
+    "cidr",
+    12
+   ],
+   [
+    "evaluation_periods",
+    11
+   ],
+   [
+    "kubernetes_version",
+    11
+   ],
+   [
+    "development",
+    11
+   ],
+   [
+    "healthy_threshold",
+    11
+   ],
+   [
+    "address_registry_version",
+    11
+   ],
+   [
+    "site_image",
+    11
+   ],
+   [
+    "healthy_threshold / interval",
+    10
+   ],
+   [
+    "hostport",
+    10
+   ],
+   [
+    "period",
+    10
+   ],
+   [
+    "aws",
+    10
+   ],
+   [
+    "prod",
+    10
+   ],
+   [
+    "api_version",
+    10
+   ],
+   [
+    "cache_image",
+    10
+   ],
+   [
+    "schedule_expression",
+    9
+   ],
+   [
+    "containerport",
+    9
+   ],
+   [
+    "error_message",
+    9
+   ],
+   [
+    "preprod / production",
+    9
+   ],
+   [
+    "production / preprod",
+    9
+   ],
+   [
+    "instance_port",
+    8
+   ],
+   [
+    "identity",
+    8
+   ],
+   [
+    "interval / timeout",
+    8
+   ],
+   [
+    "timeout / interval",
+    8
+   ],
+   [
+    "role_arn",
+    8
+   ],
+   [
+    "create_duration",
+    8
+   ],
+   [
+    "interval / unhealthy_threshold",
+    8
+   ],
+   [
+    "destination_port_range",
+    8
+   ],
+   [
+    "tectonic_cluo_operator",
+    8
+   ],
+   [
+    "cluo",
+    8
+   ],
+   [
+    "integration / preprod",
+    8
+   ],
+   [
+    "preprod / integration",
+    8
+   ],
+   [
+    "integration / production",
+    8
+   ],
+   [
+    "production / integration",
+    8
+   ],
+   [
+    "healthy_threshold / unhealthy_threshold",
+    8
+   ],
+   [
+    "public_api_version",
+    8
+   ],
+   [
+    "parcel_registry_version",
+    8
+   ],
+   [
+    "organisation_registry_version",
+    8
+   ],
+   [
+    "etcd_operator",
+    7
+   ],
+   [
+    "prometheus_operator",
+    7
+   ],
+   [
+    "matcher",
+    7
+   ],
+   [
+    "max_ttl",
+    7
+   ],
+   [
+    "evaluation_periods / period",
+    7
+   ],
+   [
+    "allowed_ports",
+    7
+   ],
+   [
+    "default_ttl / max_ttl",
+    7
+   ],
+   [
+    "elasticsearch_version",
+    7
+   ],
+   [
+    "dev",
+    7
+   ],
+   [
+    "addon_version",
+    7
+   ],
+   [
+    "building_registry_version",
+    7
+   ],
+   [
+    "postal_registry_version",
+    7
+   ],
+   [
+    "site_version",
+    7
+   ],
+   [
+    "ingress_controller",
+    6
+   ],
+   [
+    "healthy_threshold / port",
+    6
+   ],
+   [
+    "timeout / healthy_threshold",
+    6
+   ],
+   [
+    "ami",
+    6
+   ],
+   [
+    "values",
+    6
+   ],
+   [
+    "default_ttl",
+    6
+   ],
+   [
+    "family",
+    6
+   ],
+   [
+    "hostport / containerport",
+    6
+   ],
+   [
+    "containerport / hostport",
+    6
+   ],
+   [
+    "logging_es_nodes",
+    6
+   ],
+   [
+    "period / evaluation_periods",
+    6
+   ],
+   [
+    "volume_type",
+    6
+   ],
+   [
+    "max_ttl / default_ttl",
+    6
+   ],
+   [
+    "unhealthy_threshold / interval",
+    6
+   ],
+   [
+    "confluence_helm_chart_version",
+    6
+   ],
+   [
+    "rule_no",
+    6
+   ],
+   [
+    "datapoints_to_alarm",
+    6
+   ],
+   [
+    "host",
+    6
+   ],
+   [
+    "allowed_inbound_security_group_count",
+    6
+   ],
+   [
+    "unhealthy_threshold / healthy_threshold",
+    6
+   ],
+   [
+    "etcd",
+    5
+   ],
+   [
+    "interval / port",
+    5
+   ],
+   [
+    "retention_in_days",
+    5
+   ],
+   [
+    "error_code / response_code",
+    5
+   ],
+   [
+    "health_check_grace_period",
+    5
+   ],
+   [
+    "period / threshold",
+    5
+   ],
+   [
+    "threshold / period",
+    5
+   ],
+   [
+    "node_role_arn",
+    5
+   ],
+   [
+    "schemaversion",
+    5
+   ],
+   [
+    "alarm_name",
+    5
+   ],
+   [
+    "subnet_ids",
+    5
+   ],
+   [
+    "development / preprod",
+    5
+   ],
+   [
+    "integration / qa",
+    5
+   ],
+   [
+    "development / qa",
+    5
+   ],
+   [
+    "qa / integration",
+    5
+   ],
+   [
+    "preprod / qa",
+    5
+   ],
+   [
+    "integration / development",
+    5
+   ],
+   [
+    "preprod / development",
+    5
+   ],
+   [
+    "qa / preprod",
+    5
+   ],
+   [
+    "qa / development",
+    5
+   ],
+   [
+    "development / integration",
+    5
+   ],
+   [
+    "production / development",
+    5
+   ],
+   [
+    "development / production",
+    5
+   ],
+   [
+    "production / qa",
+    5
+   ],
+   [
+    "qa / production",
+    5
+   ],
+   [
+    "owners",
+    5
+   ],
+   [
+    "train",
+    5
+   ],
+   [
+    "http_port / https_port",
+    4
+   ],
+   [
+    "ssl_policy",
+    4
+   ],
+   [
+    "port / healthy_threshold",
+    4
+   ],
+   [
+    "timeout / port",
+    4
+   ],
+   [
+    "from_port / rule_no",
+    4
+   ],
+   [
+    "to_port / rule_no",
+    4
+   ],
+   [
+    "build_timeout",
+    4
+   ],
+   [
+    "response_code / error_code",
+    4
+   ],
+   [
+    "min_ret_servers / max_ret_servers",
+    4
+   ],
+   [
+    "max_ret_servers / min_ret_servers",
+    4
+   ],
+   [
+    "min_ret_servers",
+    4
+   ],
+   [
+    "max_ret_servers",
+    4
+   ],
+   [
+    "subnet_names",
+    4
+   ],
+   [
+    "evaluation_periods / threshold",
+    4
+   ],
+   [
+    "file_permission",
+    4
+   ],
+   [
+    "health_check_grace_period_seconds",
+    4
+   ],
+   [
+    "private_subnets",
+    4
+   ],
+   [
+    "bucket",
+    4
+   ],
+   [
+    "public_subnets",
+    4
+   ],
+   [
+    "vpc_id",
+    4
+   ],
+   [
+    "jira_helm_chart_version",
+    4
+   ],
+   [
+    "bamboo_agent_helm_chart_version",
+    4
+   ],
+   [
+    "bamboo_helm_chart_version",
+    4
+   ],
+   [
+    "byte_length",
+    4
+   ],
+   [
+    "target_value",
+    4
+   ],
+   [
+    "token_ttl / token_max_ttl",
+    4
+   ],
+   [
+    "token_max_ttl / token_ttl",
+    4
+   ],
+   [
+    "streetname_registry_version",
+    4
+   ],
+   [
+    "azs",
+    4
+   ],
+   [
+    "prod_git_last_modified_at",
+    4
+   ],
+   [
+    "target_groups_count",
+    4
+   ],
+   [
+    "allowed_db_security_group_count",
+    4
+   ],
+   [
+    "train / prod",
+    4
+   ],
+   [
+    "prod / train",
+    4
+   ],
+   [
+    "swarm_version",
+    4
+   ],
+   [
+    "url",
+    4
+   ],
+   [
+    "listener_priority",
+    4
+   ],
+   [
+    "lb_port / instance_port",
+    3
+   ],
+   [
+    "lb_port",
+    3
+   ],
+   [
+    "instance_port / lb_port",
+    3
+   ],
+   [
+    "kubedns",
+    3
+   ],
+   [
+    "kubednsmasq",
+    3
+   ],
+   [
+    "kubedns_sidecar",
+    3
+   ],
+   [
+    "iops",
+    3
+   ],
+   [
+    "prometheus",
+    3
+   ],
+   [
+    "mode",
+    3
+   ],
+   [
+    "target",
+    3
+   ],
+   [
+    "target_id",
+    3
+   ],
+   [
+    "port / timeout",
+    3
+   ],
+   [
+    "port / interval",
+    3
+   ],
+   [
+    "snapshot_id",
+    3
+   ],
+   [
+    "max_length",
+    3
+   ],
+   [
+    "ami_name_filter",
+    3
+   ],
+   [
+    "priority / destination_port_range",
+    3
+   ],
+   [
+    "destination_port_range / priority",
+    3
+   ],
+   [
+    "id_token_validity",
+    3
+   ],
+   [
+    "access_token_validity",
+    3
+   ],
+   [
+    "refresh_token_validity",
+    3
+   ],
+   [
+    "threshold / evaluation_periods",
+    3
+   ],
+   [
+    "preferred_backup_window",
+    3
+   ],
+   [
+    "event_rule_schedule_expression",
+    3
+   ],
+   [
+    "windows",
+    3
+   ],
+   [
+    "days",
+    3
+   ],
+   [
+    "termination_wait_time_in_minutes",
+    3
+   ],
+   [
+    "alarm_description",
+    3
+   ],
+   [
+    "timeout / unhealthy_threshold",
+    3
+   ],
+   [
+    "softlimit / hardlimit",
+    3
+   ],
+   [
+    "softlimit",
+    3
+   ],
+   [
+    "hardlimit",
+    3
+   ],
+   [
+    "bitbucket_helm_chart_version",
+    3
+   ],
+   [
+    "backoff_limit",
+    3
+   ],
+   [
+    "host_port",
+    3
+   ],
+   [
+    "target_group_arn",
+    3
+   ],
+   [
+    "rule_no / from_port",
+    3
+   ],
+   [
+    "port / matcher",
+    3
+   ],
+   [
+    "runtime_version",
+    3
+   ],
+   [
+    "argocd_image_version",
+    3
+   ],
+   [
+    "chart_version",
+    3
+   ],
+   [
+    "rule",
+    3
+   ],
+   [
+    "weight",
+    3
+   ],
+   [
+    "host1",
+    3
+   ],
+   [
+    "host2",
+    3
+   ],
+   [
+    "token_ttl",
+    3
+   ],
+   [
+    "default_lease_ttl_seconds",
+    3
+   ],
+   [
+    "vpc_cidr",
+    3
+   ],
+   [
+    "inline",
+    3
+   ],
+   [
+    "municipality_registry_version",
+    3
+   ],
+   [
+    "timeout / max_history",
+    3
+   ],
+   [
+    "rule_number / from_port",
+    3
+   ],
+   [
+    "rule_number / to_port",
+    3
+   ],
+   [
+    "message_retention_duration",
+    3
+   ],
+   [
+    "prod / default",
+    3
+   ],
+   [
+    "default / train",
+    3
+   ],
+   [
+    "train / default",
+    3
+   ],
+   [
+    "number_of_computed_ingress_with_ipv6_cidr_blocks",
+    3
+   ],
+   [
+    "number_of_computed_ingress_with_cidr_blocks",
+    3
+   ],
+   [
+    "private_ips",
+    3
+   ],
+   [
+    "unhealthy_threshold / port",
+    3
+   ],
+   [
+    "data_studio_container_version",
+    3
+   ],
+   [
+    "container_linux_update_operator",
+    2
+   ],
+   [
+    "tectonic_etcd_count",
+    2
+   ],
+   [
+    "tectonic_master_count",
+    2
+   ],
+   [
+    "tectonic_worker_count",
+    2
+   ],
+   [
+    "alertmanager",
+    2
+   ],
+   [
+    "flannel",
+    2
+   ],
+   [
+    "healthy_threshold / timeout",
+    2
+   ],
+   [
+    "interval / matcher",
+    2
+   ],
+   [
+    "timeout / matcher",
+    2
+   ],
+   [
+    "heartbeat_timeout",
+    2
+   ],
+   [
+    "min_length",
+    2
+   ],
+   [
+    "min_length / max_length",
+    2
+   ],
+   [
+    "max_length / min_length",
+    2
+   ],
+   [
+    "quantity",
+    2
+   ],
+   [
+    "modelservice_instances / anomaly_validator_memory_request",
+    2
+   ],
+   [
+    "modelservice_memory_limit / anomaly_validator_jvm_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / modelservice_memory_limit",
+    2
+   ],
+   [
+    "modelservice_instances / anomaly_validator_jvm_memory_limit",
+    2
+   ],
+   [
+    "modelservice_jvm_memory_limit / anomaly_validator_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / modelservice_memory_request",
+    2
+   ],
+   [
+    "modelservice_jvm_memory_limit / anomaly_validator_memory_request",
+    2
+   ],
+   [
+    "anomaly_validator_memory_limit / modelservice_jvm_memory_limit",
+    2
+   ],
+   [
+    "modelservice_memory_request / anomaly_validator_jvm_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_memory_limit / modelservice_instances",
+    2
+   ],
+   [
+    "anomaly_validator_memory_request / modelservice_jvm_memory_limit",
+    2
+   ],
+   [
+    "modelservice_memory_limit / anomaly_validator_instances",
+    2
+   ],
+   [
+    "modelservice_instances / anomaly_validator_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_instances / modelservice_memory_limit",
+    2
+   ],
+   [
+    "modelservice_jvm_memory_limit / anomaly_validator_instances",
+    2
+   ],
+   [
+    "anomaly_validator_instances / modelservice_memory_request",
+    2
+   ],
+   [
+    "modelservice_memory_request / anomaly_validator_instances",
+    2
+   ],
+   [
+    "anomaly_validator_memory_request / modelservice_instances",
+    2
+   ],
+   [
+    "anomaly_validator_instances / modelservice_jvm_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / modelservice_instances",
+    2
+   ],
+   [
+    "memory_limit",
+    2
+   ],
+   [
+    "memory_limit / memory_request",
+    2
+   ],
+   [
+    "jvm_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_memory_request / anomaly_validator_memory_limit",
+    2
+   ],
+   [
+    "metric_router_memory_limit",
+    2
+   ],
+   [
+    "pewma_detector_memory_limit",
+    2
+   ],
+   [
+    "constant_detector_memory_request / constant_detector_memory_limit",
+    2
+   ],
+   [
+    "metric_router_memory_limit / metric_router_memory_request",
+    2
+   ],
+   [
+    "ewma_detector_memory_request / ewma_detector_memory_limit",
+    2
+   ],
+   [
+    "constant_detector_memory_limit",
+    2
+   ],
+   [
+    "ewma_detector_memory_request",
+    2
+   ],
+   [
+    "ewma_detector_memory_limit",
+    2
+   ],
+   [
+    "metric_router_memory_request",
+    2
+   ],
+   [
+    "anomaly_validator_memory_request",
+    2
+   ],
+   [
+    "constant_detector_memory_request",
+    2
+   ],
+   [
+    "pewma_detector_memory_request / pewma_detector_memory_limit",
+    2
+   ],
+   [
+    "anomaly_validator_memory_limit",
+    2
+   ],
+   [
+    "metric_router_memory_request / metric_router_memory_limit",
+    2
+   ],
+   [
+    "pewma_detector_memory_request",
+    2
+   ],
+   [
+    "ewma_detector_memory_limit / ewma_detector_memory_request",
+    2
+   ],
+   [
+    "pewma_detector_memory_limit / pewma_detector_memory_request",
+    2
+   ],
+   [
+    "constant_detector_memory_limit / constant_detector_memory_request",
+    2
+   ],
+   [
+    "anomaly_validator_memory_limit / anomaly_validator_memory_request",
+    2
+   ],
+   [
+    "span_timeseries_transformer_cpu_limit",
+    2
+   ],
+   [
+    "memory_limit_in_mb",
+    2
+   ],
+   [
+    "k8s_datastores_heap_memory_in_mb",
+    2
+   ],
+   [
+    "image_id",
+    2
+   ],
+   [
+    "postgres",
+    2
+   ],
+   [
+    "account_id",
+    2
+   ],
+   [
+    "ad_log_retention_in_days",
+    2
+   ],
+   [
+    "https / http",
+    2
+   ],
+   [
+    "http / ssh",
+    2
+   ],
+   [
+    "ssh / http",
+    2
+   ],
+   [
+    "ssh / https",
+    2
+   ],
+   [
+    "http / https",
+    2
+   ],
+   [
+    "https / ssh",
+    2
+   ],
+   [
+    "thomas",
+    2
+   ],
+   [
+    "deployment_minimum_healthy_percent",
+    2
+   ],
+   [
+    "priority / limit",
+    2
+   ],
+   [
+    "backupretentionperiod",
+    2
+   ],
+   [
+    "2_of_3",
+    2
+   ],
+   [
+    "3_of_3",
+    2
+   ],
+   [
+    "period / datapoints_to_alarm",
+    2
+   ],
+   [
+    "evaluation_periods / datapoints_to_alarm",
+    2
+   ],
+   [
+    "amifamily",
+    2
+   ],
+   [
+    "failure_threshold",
+    2
+   ],
+   [
+    "status_code / port",
+    2
+   ],
+   [
+    "max_acu / default_monitoring_interval",
+    2
+   ],
+   [
+    "esadiscos",
+    2
+   ],
+   [
+    "startperiod",
+    2
+   ],
+   [
+    "provider",
+    2
+   ],
+   [
+    "delay_seconds",
+    2
+   ],
+   [
+    "max_ttl / min_ttl",
+    2
+   ],
+   [
+    "default_ttl / min_ttl",
+    2
+   ],
+   [
+    "min_ttl / max_ttl",
+    2
+   ],
+   [
+    "min_ttl / default_ttl",
+    2
+   ],
+   [
+    "us_east_1",
+    2
+   ],
+   [
+    "git_clone_depth",
+    2
+   ],
+   [
+    "us_west_1a",
+    2
+   ],
+   [
+    "ami_id",
+    2
+   ],
+   [
+    "target_group_port",
+    2
+   ],
+   [
+    "listener_port",
+    2
+   ],
+   [
+    "vpc_cidr_block",
+    2
+   ],
+   [
+    "rule_no / to_port",
+    2
+   ],
+   [
+    "first_netnum",
+    2
+   ],
+   [
+    "countnumber",
+    2
+   ],
+   [
+    "deletion_window_in_days",
+    2
+   ],
+   [
+    "ttl / failure_threshold",
+    2
+   ],
+   [
+    "ttl / port",
+    2
+   ],
+   [
+    "ttl / request_interval",
+    2
+   ],
+   [
+    "max / min",
+    2
+   ],
+   [
+    "min",
+    2
+   ],
+   [
+    "max",
+    2
+   ],
+   [
+    "min / max",
+    2
+   ],
+   [
+    "bastion_server",
+    2
+   ],
+   [
+    "alm",
+    2
+   ],
+   [
+    "calico",
+    2
+   ],
+   [
+    "ports",
+    2
+   ],
+   [
+    "heapster",
+    2
+   ],
+   [
+    "addon_resizer",
+    2
+   ],
+   [
+    "working_directory",
+    2
+   ],
+   [
+    "backup_window",
+    2
+   ],
+   [
+    "recurrence",
+    2
+   ],
+   [
+    "threshold / datapoints_to_alarm",
+    2
+   ],
+   [
+    "datapoints_to_alarm / threshold",
+    2
+   ],
+   [
+    "rule_number",
+    2
+   ],
+   [
+    "remote_selfip",
+    2
+   ],
+   [
+    "count_of_instance",
+    2
+   ],
+   [
+    "token_max_ttl",
+    2
+   ],
+   [
+    "token_period",
+    2
+   ],
+   [
+    "example_1",
+    2
+   ],
+   [
+    "length / min_upper",
+    2
+   ],
+   [
+    "length / min_numeric",
+    2
+   ],
+   [
+    "length / min_lower",
+    2
+   ],
+   [
+    "gateway_id",
+    2
+   ],
+   [
+    "permissions",
+    2
+   ],
+   [
+    "costcenter",
+    2
+   ],
+   [
+    "resource",
+    2
+   ],
+   [
+    "minimum_password_length / max_password_age",
+    2
+   ],
+   [
+    "minimum_password_length / password_reuse_prevention",
+    2
+   ],
+   [
+    "ip",
+    2
+   ],
+   [
+    "rds_cluster_engine_version",
+    2
+   ],
+   [
+    "listener_rule_prio / service_port",
+    2
+   ],
+   [
+    "sql_version",
+    2
+   ],
+   [
+    "cache_redis_version",
+    2
+   ],
+   [
+    "api_anonymous_rate_limit_per_5min",
+    2
+   ],
+   [
+    "sql_backup_retention_period",
+    2
+   ],
+   [
+    "filename",
+    2
+   ],
+   [
+    "end / start",
+    2
+   ],
+   [
+    "start",
+    2
+   ],
+   [
+    "trusted_cidr_blocks",
+    2
+   ],
+   [
+    "cluster_min_master_version",
+    2
+   ],
+   [
+    "arn",
+    2
+   ],
+   [
+    "provider_aws_version",
+    2
+   ],
+   [
+    "aline_az_count",
+    2
+   ],
+   [
+    "aline_cidr",
+    2
+   ],
+   [
+    "ip_cidr_range",
+    2
+   ],
+   [
+    "php_pm_min_spare_servers / php_pm_start_servers",
+    2
+   ],
+   [
+    "php_pm_start_servers / php_pm_max_spare_servers",
+    2
+   ],
+   [
+    "php_pm_min_spare_servers / php_pm_max_spare_servers",
+    2
+   ],
+   [
+    "php_pm_max_spare_servers",
+    2
+   ],
+   [
+    "php_pm_min_spare_servers / php_pm_max_children",
+    2
+   ],
+   [
+    "php_pm_max_requests / php_pm_start_servers",
+    2
+   ],
+   [
+    "php_pm_max_children",
+    2
+   ],
+   [
+    "php_pm_max_spare_servers / php_pm_max_requests",
+    2
+   ],
+   [
+    "php_pm_max_requests / php_pm_min_spare_servers",
+    2
+   ],
+   [
+    "php_pm_max_spare_servers / php_pm_min_spare_servers",
+    2
+   ],
+   [
+    "php_pm_start_servers / php_pm_max_children",
+    2
+   ],
+   [
+    "php_pm_max_children / php_pm_max_spare_servers",
+    2
+   ],
+   [
+    "php_pm_start_servers",
+    2
+   ],
+   [
+    "php_pm_min_spare_servers",
+    2
+   ],
+   [
+    "php_pm_max_requests / php_pm_max_children",
+    2
+   ],
+   [
+    "php_pm_min_spare_servers / php_pm_max_requests",
+    2
+   ],
+   [
+    "php_pm_start_servers / php_pm_max_requests",
+    2
+   ],
+   [
+    "php_pm_max_children / php_pm_max_requests",
+    2
+   ],
+   [
+    "php_pm_max_children / php_pm_min_spare_servers",
+    2
+   ],
+   [
+    "php_pm_max_spare_servers / php_pm_start_servers",
+    2
+   ],
+   [
+    "php_pm_max_children / php_pm_start_servers",
+    2
+   ],
+   [
+    "php_pm_start_servers / php_pm_min_spare_servers",
+    2
+   ],
+   [
+    "php_pm_max_requests",
+    2
+   ],
+   [
+    "php_pm_max_spare_servers / php_pm_max_children",
+    2
+   ],
+   [
+    "php_pm_max_requests / php_pm_max_spare_servers",
+    2
+   ],
+   [
+    "to_port / rule_number",
+    2
+   ],
+   [
+    "from_port / rule_number",
+    2
+   ],
+   [
+    "version_prefix",
+    2
+   ],
+   [
+    "default / prod",
+    2
+   ],
+   [
+    "intra_subnets",
+    2
+   ],
+   [
+    "ecs_service_lb_contaiener_port",
+    2
+   ],
+   [
+    "https_port / http_port",
+    2
+   ],
+   [
+    "connection_draining_timeout / port",
+    2
+   ],
+   [
+    "connection_draining_timeout / interval",
+    2
+   ],
+   [
+    "connection_draining_timeout / unhealthy_threshold",
+    2
+   ],
+   [
+    "connection_draining_timeout / healthy_threshold",
+    2
+   ],
+   [
+    "homolog",
+    2
+   ],
+   [
+    "special_port / num_instances",
+    2
+   ],
+   [
+    "tower_container_version",
+    2
+   ],
+   [
+    "subnets",
+    2
+   ],
+   [
+    "head",
+    2
+   ],
+   [
+    "performance_insights_retention_period",
+    1
+   ],
+   [
+    "idle_timeout / connection_draining_timeout",
+    1
+   ],
+   [
+    "bootstrap_etcd_service_ip",
+    1
+   ],
+   [
+    "node_exporter",
+    1
+   ],
+   [
+    "to_port / source_port_range",
+    1
+   ],
+   [
+    "from_port / destination_port_range",
+    1
+   ],
+   [
+    "master_count",
+    1
+   ],
+   [
+    "deregistration_delay / instance_port",
+    1
+   ],
+   [
+    "port / lb_port",
+    1
+   ],
+   [
+    "deregistration_delay / lb_port",
+    1
+   ],
+   [
+    "offset_minutes",
+    1
+   ],
+   [
+    "matcher / interval",
+    1
+   ],
+   [
+    "matcher / timeout",
+    1
+   ],
+   [
+    "backup_retention_period",
+    1
+   ],
+   [
+    "monthly_spend_limit",
+    1
+   ],
+   [
+    "sid",
+    1
+   ],
+   [
+    "stat",
+    1
+   ],
+   [
+    "monitoring_interval",
+    1
+   ],
+   [
+    "database_scale",
+    1
+   ],
+   [
+    "execution_timeout",
+    1
+   ],
+   [
+    "query",
+    1
+   ],
+   [
+    "path",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / modelservice_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_request / modelservice_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_limit / modelservice_memory_request",
+    1
+   ],
+   [
+    "anomaly_validator_memory_limit / modelservice_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_request / anomaly_validator_memory_request",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / anomaly_validator_jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_limit / anomaly_validator_memory_request",
+    1
+   ],
+   [
+    "modelservice_memory_limit / anomaly_validator_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_request / modelservice_memory_request",
+    1
+   ],
+   [
+    "modelservice_memory_request / anomaly_validator_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_request / modelservice_jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / modelservice_memory_request",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / modelservice_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_request / modelservice_memory_limit",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_limit / modelservice_jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_limit / modelservice_memory_request",
+    1
+   ],
+   [
+    "modelservice_memory_request",
+    1
+   ],
+   [
+    "modelservice_memory_limit",
+    1
+   ],
+   [
+    "memory_request / memory_limit",
+    1
+   ],
+   [
+    "memory_limit / jvm_memory_limit",
+    1
+   ],
+   [
+    "jvm_memory_limit / memory_request",
+    1
+   ],
+   [
+    "jvm_memory_limit / memory_limit",
+    1
+   ],
+   [
+    "memory_request",
+    1
+   ],
+   [
+    "memory_request / jvm_memory_limit",
+    1
+   ],
+   [
+    "firehose_writer_firehose_maxretrysleep / firehose_writer_firehose_initialretrysleep",
+    1
+   ],
+   [
+    "firehose_writer_firehose_initialretrysleep / firehose_writer_firehose_maxretrysleep",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / anomaly_validator_memory_request",
+    1
+   ],
+   [
+    "pewma_detector_jvm_memory_limit / pewma_detector_memory_limit",
+    1
+   ],
+   [
+    "constant_detector_jvm_memory_limit / constant_detector_memory_request",
+    1
+   ],
+   [
+    "ewma_detector_memory_request / ewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "pewma_detector_jvm_memory_limit / pewma_detector_memory_request",
+    1
+   ],
+   [
+    "constant_detector_jvm_memory_limit / constant_detector_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit",
+    1
+   ],
+   [
+    "metric_router_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_request / anomaly_validator_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_limit / anomaly_validator_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / anomaly_validator_memory_limit",
+    1
+   ],
+   [
+    "metric_router_jvm_memory_limit / metric_router_memory_request",
+    1
+   ],
+   [
+    "metric_router_jvm_memory_limit / metric_router_memory_limit",
+    1
+   ],
+   [
+    "constant_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "metric_router_memory_limit / metric_router_jvm_memory_limit",
+    1
+   ],
+   [
+    "ewma_detector_memory_limit / ewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "pewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "pewma_detector_memory_request / pewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "constant_detector_memory_request / constant_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "ewma_detector_jvm_memory_limit / ewma_detector_memory_request",
+    1
+   ],
+   [
+    "ewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "ewma_detector_jvm_memory_limit / ewma_detector_memory_limit",
+    1
+   ],
+   [
+    "pewma_detector_memory_limit / pewma_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "metric_router_memory_request / metric_router_jvm_memory_limit",
+    1
+   ],
+   [
+    "constant_detector_memory_limit / constant_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "span_timeseries_transformer_memory_limit",
+    1
+   ],
+   [
+    "span_timeseries_transformer_memory_limit / span_timeseries_transformer_memory_request",
+    1
+   ],
+   [
+    "timeseries_aggregator_cpu_limit",
+    1
+   ],
+   [
+    "graph_builder_memory_limit",
+    1
+   ],
+   [
+    "kafka_producer_cpu_limit",
+    1
+   ],
+   [
+    "node_finder_cpu_limit",
+    1
+   ],
+   [
+    "node_finder_memory_limit / node_finder_memory_request",
+    1
+   ],
+   [
+    "node_finder_memory_limit",
+    1
+   ],
+   [
+    "graph_builder_memory_limit / graph_builder_memory_request",
+    1
+   ],
+   [
+    "graph_builder_cpu_limit",
+    1
+   ],
+   [
+    "json_transformer_cpu_limit",
+    1
+   ],
+   [
+    "secret_detector_memory_limit / secret_detector_memory_request",
+    1
+   ],
+   [
+    "secret_detector_cpu_limit",
+    1
+   ],
+   [
+    "secret_detector_memory_limit",
+    1
+   ],
+   [
+    "indexer_memory_limit",
+    1
+   ],
+   [
+    "reader_memory_limit / reader_memory_request",
+    1
+   ],
+   [
+    "firehose_writer_memory_limit / firehose_writer_memory_request",
+    1
+   ],
+   [
+    "kinesis_span_collector_memory_limit",
+    1
+   ],
+   [
+    "cpu_limit",
+    1
+   ],
+   [
+    "indexer_memory_limit / indexer_memory_request",
+    1
+   ],
+   [
+    "http_poster_cpu_limit",
+    1
+   ],
+   [
+    "timeseries_aggregator_memory_limit / timeseries_aggregator_memory_request",
+    1
+   ],
+   [
+    "firehose_writer_memory_limit",
+    1
+   ],
+   [
+    "timeseries_aggregator_memory_limit",
+    1
+   ],
+   [
+    "kinesis_span_collector_memory_limit / kinesis_span_collector_memory_request",
+    1
+   ],
+   [
+    "kafka_producer_memory_limit",
+    1
+   ],
+   [
+    "reader_memory_limit",
+    1
+   ],
+   [
+    "http_poster_memory_limit / http_poster_memory_request",
+    1
+   ],
+   [
+    "kafka_producer_memory_limit / kafka_producer_memory_request",
+    1
+   ],
+   [
+    "firehose_writer_cpu_limit",
+    1
+   ],
+   [
+    "kinesis_span_collector_cpu_limit",
+    1
+   ],
+   [
+    "json_transformer_memory_limit / json_transformer_memory_request",
+    1
+   ],
+   [
+    "http_poster_memory_limit",
+    1
+   ],
+   [
+    "reader_cpu_limit",
+    1
+   ],
+   [
+    "json_transformer_memory_limit",
+    1
+   ],
+   [
+    "indexer_cpu_limit",
+    1
+   ],
+   [
+    "memory_limit_in_mb / jvm_memory_limit",
+    1
+   ],
+   [
+    "jvm_memory_limit / memory_limit_in_mb",
+    1
+   ],
+   [
+    "external_port",
+    1
+   ],
+   [
+    "external_kafka_broker_port",
+    1
+   ],
+   [
+    "default_memory_limit",
+    1
+   ],
+   [
+    "master_3_asg_id",
+    1
+   ],
+   [
+    "protocol / to_port",
+    1
+   ],
+   [
+    "from_port / protocol",
+    1
+   ],
+   [
+    "to_port / protocol",
+    1
+   ],
+   [
+    "ami_name",
+    1
+   ],
+   [
+    "database_subnet_cidrs",
+    1
+   ],
+   [
+    "timeout_milliseconds",
+    1
+   ],
+   [
+    "message_retention_seconds",
+    1
+   ],
+   [
+    "bid_percentage",
+    1
+   ],
+   [
+    "max_vcpus",
+    1
+   ],
+   [
+    "min_farspark_servers",
+    1
+   ],
+   [
+    "min_farspark_servers / max_farspark_servers",
+    1
+   ],
+   [
+    "max_farspark_servers / min_farspark_servers",
+    1
+   ],
+   [
+    "max_farspark_servers",
+    1
+   ],
+   [
+    "janus_ws_port / janus_wss_port",
+    1
+   ],
+   [
+    "janus_ws_port",
+    1
+   ],
+   [
+    "ret_webrtc_port / janus_rtp_port_to",
+    1
+   ],
+   [
+    "ret_webrtc_port / janus_ws_port",
+    1
+   ],
+   [
+    "ret_webrtc_port / janus_rtp_port_from",
+    1
+   ],
+   [
+    "ret_webrtc_port / janus_admin_port",
+    1
+   ],
+   [
+    "private_ranges",
+    1
+   ],
+   [
+    "public_ranges",
+    1
+   ],
+   [
+    "aws_ebs_csi_driver",
+    1
+   ],
+   [
+    "coredns",
+    1
+   ],
+   [
+    "kube_proxy",
+    1
+   ],
+   [
+    "vpc_cni",
+    1
+   ],
+   [
+    "subnet_prefixes",
+    1
+   ],
+   [
+    "values / owners",
+    1
+   ],
+   [
+    "kibana_web_port / ssh_port",
+    1
+   ],
+   [
+    "ssh_port / velociraptor_web_port",
+    1
+   ],
+   [
+    "any_port / velociraptor_web_port",
+    1
+   ],
+   [
+    "ssh_port / velociraptor_agent_port",
+    1
+   ],
+   [
+    "any_port / kibana_web_port",
+    1
+   ],
+   [
+    "kibana_web_port / velociraptor_agent_port",
+    1
+   ],
+   [
+    "any_port / ssh_port",
+    1
+   ],
+   [
+    "ssh_port / kibana_web_port",
+    1
+   ],
+   [
+    "ssh_port / any_port",
+    1
+   ],
+   [
+    "kibana_web_port / any_port",
+    1
+   ],
+   [
+    "any_port / velociraptor_agent_port",
+    1
+   ],
+   [
+    "kibana_web_port / velociraptor_web_port",
+    1
+   ],
+   [
+    "networks",
+    1
+   ],
+   [
+    "expiration / glacier",
+    1
+   ],
+   [
+    "glacier / expiration",
+    1
+   ],
+   [
+    "max_aggregation_interval",
+    1
+   ],
+   [
+    "limit_amount",
+    1
+   ],
+   [
+    "port / duration",
+    1
+   ],
+   [
+    "host_project",
+    1
+   ],
+   [
+    "min_memory_mib",
+    1
+   ],
+   [
+    "allowed_inbound_cidr_blocks",
+    1
+   ],
+   [
+    "pal_egg_default_hatching_time",
+    1
+   ],
+   [
+    "max_players",
+    1
+   ],
+   [
+    "instance_ip",
+    1
+   ],
+   [
+    "external",
+    1
+   ],
+   [
+    "internal / external",
+    1
+   ],
+   [
+    "internal",
+    1
+   ],
+   [
+    "external / internal",
+    1
+   ],
+   [
+    "deployment_maximum_percent",
+    1
+   ],
+   [
+    "deployment_maximum_percent / deployment_minimum_healthy_percent",
+    1
+   ],
+   [
+    "deployment_minimum_healthy_percent / deployment_maximum_percent",
+    1
+   ],
+   [
+    "ecs_cpu / ecs_memory",
+    1
+   ],
+   [
+    "ecs_memory / ecs_cpu",
+    1
+   ],
+   [
+    "type",
+    1
+   ],
+   [
+    "hostname",
+    1
+   ],
+   [
+    "container_port / period_seconds",
+    1
+   ],
+   [
+    "container_port / failure_threshold",
+    1
+   ],
+   [
+    "container_port / success_threshold",
+    1
+   ],
+   [
+    "port / target_port",
+    1
+   ],
+   [
+    "container_port / timeout_seconds",
+    1
+   ],
+   [
+    "container_port / initial_delay_seconds",
+    1
+   ],
+   [
+    "clusterstarttimeout / workerstarttimeout",
+    1
+   ],
+   [
+    "workerstarttimeout",
+    1
+   ],
+   [
+    "workerstarttimeout / clusterstarttimeout",
+    1
+   ],
+   [
+    "clusterstarttimeout",
+    1
+   ],
+   [
+    "timeoutseconds",
+    1
+   ],
+   [
+    "min_nodes / max_nodes",
+    1
+   ],
+   [
+    "max_nodes / min_nodes",
+    1
+   ],
+   [
+    "spot_max_price",
+    1
+   ],
+   [
+    "aws_region",
+    1
+   ],
+   [
+    "request_interval / failure_threshold",
+    1
+   ],
+   [
+    "request_interval",
+    1
+   ],
+   [
+    "failure_threshold / request_interval",
+    1
+   ],
+   [
+    "port / status_code",
+    1
+   ],
+   [
+    "image_name",
+    1
+   ],
+   [
+    "postgres_port / postgres_version",
+    1
+   ],
+   [
+    "any_port / postgres_version",
+    1
+   ],
+   [
+    "any_port / postgres_port",
+    1
+   ],
+   [
+    "postgres_port / any_port",
+    1
+   ],
+   [
+    "secondary_suffix",
+    1
+   ],
+   [
+    "instances_no / default_monitoring_interval",
+    1
+   ],
+   [
+    "instances_no",
+    1
+   ],
+   [
+    "instances_no / max_acu",
+    1
+   ],
+   [
+    "expiration_days",
+    1
+   ],
+   [
+    "app_mem / app_cpu",
+    1
+   ],
+   [
+    "app_mem / app_port_num",
+    1
+   ],
+   [
+    "app_alb_priority / app_instances_num",
+    1
+   ],
+   [
+    "app_cpu / app_instances_num",
+    1
+   ],
+   [
+    "app_port_num / app_cpu",
+    1
+   ],
+   [
+    "app_alb_priority / app_port_num",
+    1
+   ],
+   [
+    "app_cpu / app_alb_priority",
+    1
+   ],
+   [
+    "app_instances_num / app_mem",
+    1
+   ],
+   [
+    "app_instances_num / app_cpu",
+    1
+   ],
+   [
+    "app_port_num / app_alb_priority",
+    1
+   ],
+   [
+    "app_mem / app_alb_priority",
+    1
+   ],
+   [
+    "app_mem / app_instances_num",
+    1
+   ],
+   [
+    "app_alb_priority / app_cpu",
+    1
+   ],
+   [
+    "app_alb_priority / app_mem",
+    1
+   ],
+   [
+    "app_cpu / app_mem",
+    1
+   ],
+   [
+    "app_port_num / app_instances_num",
+    1
+   ],
+   [
+    "app_instances_num / app_alb_priority",
+    1
+   ],
+   [
+    "app_instances_num / app_port_num",
+    1
+   ],
+   [
+    "app_port_num / app_mem",
+    1
+   ],
+   [
+    "app_cpu / app_port_num",
+    1
+   ],
+   [
+    "max_acu",
+    1
+   ],
+   [
+    "app_directory",
+    1
+   ],
+   [
+    "app_binary_archive",
+    1
+   ],
+   [
+    "count / port",
+    1
+   ],
+   [
+    "port / count",
+    1
+   ],
+   [
+    "bc1_32x128",
+    1
+   ],
+   [
+    "bc1_16x64",
+    1
+   ],
+   [
+    "bc1_2x8",
+    1
+   ],
+   [
+    "mc1_8x64",
+    1
+   ],
+   [
+    "mc1_4x32",
+    1
+   ],
+   [
+    "bc1_4x16",
+    1
+   ],
+   [
+    "mc1_2x16",
+    1
+   ],
+   [
+    "mc1_16x128",
+    1
+   ],
+   [
+    "bc1_8x32",
+    1
+   ],
+   [
+    "ingress_cidr_blocks",
+    1
+   ],
+   [
+    "cw_api_http503_alarm_name",
+    1
+   ],
+   [
+    "timeout_seconds",
+    1
+   ],
+   [
+    "payload_format_version",
+    1
+   ],
+   [
+    "memory_mb / vcpu",
+    1
+   ],
+   [
+    "vcpu / memory_mb",
+    1
+   ],
+   [
+    "default / public",
+    1
+   ],
+   [
+    "default / private",
+    1
+   ],
+   [
+    "private_subnet",
+    1
+   ],
+   [
+    "public_subnet",
+    1
+   ],
+   [
+    "minimum_protocol_version",
+    1
+   ],
+   [
+    "major_engine_version",
+    1
+   ],
+   [
+    "production_aws_account_id / concourse_aws_account_id",
+    1
+   ],
+   [
+    "production_aws_account_id / test_aws_account_id",
+    1
+   ],
+   [
+    "concourse_aws_account_id / production_aws_account_id",
+    1
+   ],
+   [
+    "concourse_aws_account_id / test_aws_account_id",
+    1
+   ],
+   [
+    "production_aws_account_id / integration_aws_account_id",
+    1
+   ],
+   [
+    "concourse_aws_account_id / integration_aws_account_id",
+    1
+   ],
+   [
+    "container_ingress_ports",
+    1
+   ],
+   [
+    "custom_container_services",
+    1
+   ],
+   [
+    "1",
+    1
+   ],
+   [
+    "europe_west1_c",
+    1
+   ],
+   [
+    "us_east1_c",
+    1
+   ],
+   [
+    "sftp_uid_start",
+    1
+   ],
+   [
+    "database_subnets",
+    1
+   ],
+   [
+    "source_cidr_blocks",
+    1
+   ],
+   [
+    "vpc_route_table_id",
+    1
+   ],
+   [
+    "server_ssh_ports / server_http_ports",
+    1
+   ],
+   [
+    "server_http_ports / server_https_ports",
+    1
+   ],
+   [
+    "server_https_ports / server_http_ports",
+    1
+   ],
+   [
+    "server_https_ports / server_ssh_ports",
+    1
+   ],
+   [
+    "server_http_ports / server_ssh_ports",
+    1
+   ],
+   [
+    "server_ssh_ports / server_https_ports",
+    1
+   ],
+   [
+    "hardlimit / softlimit",
+    1
+   ],
+   [
+    "13",
+    1
+   ],
+   [
+    "random_password_length / port",
+    1
+   ],
+   [
+    "delivery_service_port / demo_app_port",
+    1
+   ],
+   [
+    "userarn",
+    1
+   ],
+   [
+    "id",
+    1
+   ],
+   [
+    "awslogs_region",
+    1
+   ],
+   [
+    "network_border_group",
+    1
+   ],
+   [
+    "location",
+    1
+   ],
+   [
+    "load_balancer_arn",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_3",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_1 / num_of_remote_private_agents_group_3",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_1",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_2",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_3 / num_of_remote_private_agents_group_2",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_1 / num_of_remote_private_agents_group_2",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_2 / num_of_remote_private_agents_group_3",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_2 / num_of_remote_private_agents_group_1",
+    1
+   ],
+   [
+    "num_of_remote_private_agents_group_3 / num_of_remote_private_agents_group_1",
+    1
+   ],
+   [
+    "quarter",
+    1
+   ],
+   [
+    "stg",
+    1
+   ],
+   [
+    "layer_version",
+    1
+   ],
+   [
+    "layer_version / datadog_account_id",
+    1
+   ],
+   [
+    "number_of_controllers",
+    1
+   ],
+   [
+    "security_groups",
+    1
+   ],
+   [
+    "volume_id",
+    1
+   ],
+   [
+    "private_subnet_cidrs",
+    1
+   ],
+   [
+    "public_subnet_cidrs",
+    1
+   ],
+   [
+    "newbits / first_netnum",
+    1
+   ],
+   [
+    "matcher / port",
+    1
+   ],
+   [
+    "site_name",
+    1
+   ],
+   [
+    "depends_on",
+    1
+   ],
+   [
+    "ves_io_site_name",
+    1
+   ],
+   [
+    "vpc_peering_connection_id",
+    1
+   ],
+   [
+    "scenario_1_users",
+    1
+   ],
+   [
+    "project_tag",
+    1
+   ],
+   [
+    "subnet_second_octet",
+    1
+   ],
+   [
+    "cluster_family",
+    1
+   ],
+   [
+    "browserless_count / tasks_timeout",
+    1
+   ],
+   [
+    "browserless_count / tasks_memory",
+    1
+   ],
+   [
+    "shared_services_role",
+    1
+   ],
+   [
+    "image_url",
+    1
+   ],
+   [
+    "workers",
+    1
+   ],
+   [
+    "debug",
+    1
+   ],
+   [
+    "api_load_balancer_port",
+    1
+   ],
+   [
+    "max_connections_percent",
+    1
+   ],
+   [
+    "max_idle_connections_percent / max_connections_percent",
+    1
+   ],
+   [
+    "user_init_max_retry_minutes",
+    1
+   ],
+   [
+    "operating_system_version",
+    1
+   ],
+   [
+    "gitlab_version",
+    1
+   ],
+   [
+    "ocr_api_application_port",
+    1
+   ],
+   [
+    "ois / ceu",
+    1
+   ],
+   [
+    "ois",
+    1
+   ],
+   [
+    "ois / publ",
+    1
+   ],
+   [
+    "ois / xml",
+    1
+   ],
+   [
+    "xml / ois",
+    1
+   ],
+   [
+    "chic / ois",
+    1
+   ],
+   [
+    "chd / ois",
+    1
+   ],
+   [
+    "port / ttl",
+    1
+   ],
+   [
+    "rest_proxy / kafka_connect",
+    1
+   ],
+   [
+    "kafka_connect / rest_proxy",
+    1
+   ],
+   [
+    "rest_proxy",
+    1
+   ],
+   [
+    "kafka_connect",
+    1
+   ],
+   [
+    "error_server",
+    1
+   ],
+   [
+    "tectonic_master_count / tectonic_worker_count",
+    1
+   ],
+   [
+    "tectonic_master_count / tectonic_etcd_count",
+    1
+   ],
+   [
+    "tectonic_etcd_count / tectonic_master_count",
+    1
+   ],
+   [
+    "tectonic_worker_count / tectonic_master_count",
+    1
+   ],
+   [
+    "calico_cni",
+    1
+   ],
+   [
+    "validity_period_hours",
+    1
+   ],
+   [
+    "node_agent",
+    1
+   ],
+   [
+    "tectonic_etcd_operator",
+    1
+   ],
+   [
+    "kube_state_metrics",
+    1
+   ],
+   [
+    "prometheus_config_reload",
+    1
+   ],
+   [
+    "minsuccessfulinstancespercent",
+    1
+   ],
+   [
+    "initial_delay_seconds",
+    1
+   ],
+   [
+    "validity_period_hours / max_trailing_logs",
+    1
+   ],
+   [
+    "key_bits",
+    1
+   ],
+   [
+    "error_caching_min_ttl",
+    1
+   ],
+   [
+    "compute_resource_bid_percentage",
+    1
+   ],
+   [
+    "maintenance_window",
+    1
+   ],
+   [
+    "idle_timeout",
+    1
+   ],
+   [
+    "from_port / unhealthy_threshold",
+    1
+   ],
+   [
+    "from_port / interval",
+    1
+   ],
+   [
+    "from_port / port",
+    1
+   ],
+   [
+    "to_port / port",
+    1
+   ],
+   [
+    "to_port / unhealthy_threshold",
+    1
+   ],
+   [
+    "to_port / interval",
+    1
+   ],
+   [
+    "ecdsa_curve",
+    1
+   ],
+   [
+    "alb_port",
+    1
+   ],
+   [
+    "lab",
+    1
+   ],
+   [
+    "staging",
+    1
+   ],
+   [
+    "memory_utilization_low_evaluation_periods / memory_utilization_low_period",
+    1
+   ],
+   [
+    "cpu_utilization_high_evaluation_periods / cpu_utilization_high_period",
+    1
+   ],
+   [
+    "cpu_utilization_low_period / cpu_utilization_low_evaluation_periods",
+    1
+   ],
+   [
+    "cpu_utilization_low_threshold / cpu_utilization_high_threshold",
+    1
+   ],
+   [
+    "cpu_utilization_low_evaluation_periods / cpu_utilization_high_period",
+    1
+   ],
+   [
+    "cpu_utilization_low_period / cpu_utilization_high_evaluation_periods",
+    1
+   ],
+   [
+    "memory_utilization_low_period / memory_utilization_low_evaluation_periods",
+    1
+   ],
+   [
+    "cpu_utilization_high_period / cpu_utilization_high_evaluation_periods",
+    1
+   ],
+   [
+    "cpu_utilization_high_period / cpu_utilization_low_evaluation_periods",
+    1
+   ],
+   [
+    "cpu_utilization_high_evaluation_periods / cpu_utilization_low_period",
+    1
+   ],
+   [
+    "cpu_utilization_high_threshold / cpu_utilization_low_threshold",
+    1
+   ],
+   [
+    "cpu_utilization_low_evaluation_periods / cpu_utilization_low_period",
+    1
+   ],
+   [
+    "node_subnet_cidr_block",
+    1
+   ],
+   [
+    "pod_subnet_cidr_block",
+    1
+   ],
+   [
+    "mgmt_subnet_cidr_block",
+    1
+   ],
+   [
+    "cookie_expiration_period / port",
+    1
+   ],
+   [
+    "management / qa",
+    1
+   ],
+   [
+    "management / production",
+    1
+   ],
+   [
+    "management_dev / development",
+    1
+   ],
+   [
+    "management_dev / preprod",
+    1
+   ],
+   [
+    "management / development",
+    1
+   ],
+   [
+    "management_dev / integration",
+    1
+   ],
+   [
+    "management / preprod",
+    1
+   ],
+   [
+    "management_dev / qa",
+    1
+   ],
+   [
+    "management_dev / production",
+    1
+   ],
+   [
+    "management / integration",
+    1
+   ],
+   [
+    "cron_00_20_every_day",
+    1
+   ],
+   [
+    "datapoints_to_alarm / evaluation_periods",
+    1
+   ],
+   [
+    "datapoints_to_alarm / period",
+    1
+   ],
+   [
+    "custodiarule",
+    1
+   ],
+   [
+    "cooling_off_period",
+    1
+   ],
+   [
+    "cfversion",
+    1
+   ],
+   [
+    "as3version",
+    1
+   ],
+   [
+    "custom_user_data",
+    1
+   ],
+   [
+    "gateway",
+    1
+   ],
+   [
+    "local_selfip",
+    1
+   ],
+   [
+    "us_west_1b",
+    1
+   ],
+   [
+    "connection_draining_timeout",
+    1
+   ],
+   [
+    "matcher / healthy_threshold",
+    1
+   ],
+   [
+    "matcher / unhealthy_threshold",
+    1
+   ],
+   [
+    "port / unhealthy_threshold",
+    1
+   ],
+   [
+    "default_lease_ttl_seconds / token_explicit_max_ttl",
+    1
+   ],
+   [
+    "default_lease_ttl_seconds / token_num_uses",
+    1
+   ],
+   [
+    "max_ttl / ttl",
+    1
+   ],
+   [
+    "ttl / max_ttl",
+    1
+   ],
+   [
+    "example_2",
+    1
+   ],
+   [
+    "frontend_port_end / frontend_port",
+    1
+   ],
+   [
+    "frontend_port_end / backend_port",
+    1
+   ],
+   [
+    "ip_range",
+    1
+   ],
+   [
+    "ipam_block_consul_svr / hostnum_start_svr_nomad",
+    1
+   ],
+   [
+    "cluster_wkr_count / count_svr_consul",
+    1
+   ],
+   [
+    "consul_svr_count / count_wkr_nomad",
+    1
+   ],
+   [
+    "ipam_block_cluster_wkr / hostnum_start_svr_nomad",
+    1
+   ],
+   [
+    "ipam_block_cluster_wkr / hostnum_start_svr_consul",
+    1
+   ],
+   [
+    "ipam_block_nomad_svr / hostnum_start_svr_nomad",
+    1
+   ],
+   [
+    "cluster_wkr_count / count_svr_nomad",
+    1
+   ],
+   [
+    "nomad_svr_count / count_wkr_nomad",
+    1
+   ],
+   [
+    "ipam_block_nomad_svr / hostnum_start_wkr_nomad",
+    1
+   ],
+   [
+    "ipam_block_consul_svr / hostnum_start_wkr_nomad",
+    1
+   ],
+   [
+    "ipam_block_consul_svr / hostnum_start_svr_consul",
+    1
+   ],
+   [
+    "ip_start_block_nomad_svr / ipam_block_nomad_svr",
+    1
+   ],
+   [
+    "ip_start_block_cluster_wkr / ipam_block_consul_svr",
+    1
+   ],
+   [
+    "ip_start_block_cluster_wkr / ipam_block_cluster_wkr",
+    1
+   ],
+   [
+    "ip_start_block_consul_svr / ipam_block_consul_svr",
+    1
+   ],
+   [
+    "ip_start_block_consul_svr / ipam_block_cluster_wkr",
+    1
+   ],
+   [
+    "ip_start_block_consul_svr / ipam_block_nomad_svr",
+    1
+   ],
+   [
+    "ip_start_block_nomad_svr / ipam_block_cluster_wkr",
+    1
+   ],
+   [
+    "ipam_block_cluster_wkr / ip_start_block_nomad_svr",
+    1
+   ],
+   [
+    "ipam_block_cluster_wkr / ip_start_block_cluster_wkr",
+    1
+   ],
+   [
+    "ipam_block_consul_svr / ip_start_block_consul_svr",
+    1
+   ],
+   [
+    "ipam_block_cluster_wkr / ip_start_block_consul_svr",
+    1
+   ],
+   [
+    "ipam_block_consul_svr / ip_start_block_cluster_wkr",
+    1
+   ],
+   [
+    "ipam_block_nomad_svr / ip_start_block_consul_svr",
+    1
+   ],
+   [
+    "ipam_block_nomad_svr / ip_start_block_nomad_svr",
+    1
+   ],
+   [
+    "repo",
+    1
+   ],
+   [
+    "repo_3",
+    1
+   ],
+   [
+    "protocol",
+    1
+   ],
+   [
+    "route_table_id",
+    1
+   ],
+   [
+    "subnet1",
+    1
+   ],
+   [
+    "asn / mtu",
+    1
+   ],
+   [
+    "recovery_window_in_days",
+    1
+   ],
+   [
+    "nomad_autoscaler_image",
+    1
+   ],
+   [
+    "frontend_port / public_api_port",
+    1
+   ],
+   [
+    "frontend_port / product_db_port",
+    1
+   ],
+   [
+    "port / deregistration_delay",
+    1
+   ],
+   [
+    "frontend_port / product_api_port",
+    1
+   ],
+   [
+    "frontend_port / payment_api_port",
+    1
+   ],
+   [
+    "frontend_port",
+    1
+   ],
+   [
+    "target_group_index / port",
+    1
+   ],
+   [
+    "port / target_group_index",
+    1
+   ],
+   [
+    "securityingressfromport / securityingresstoport",
+    1
+   ],
+   [
+    "securityingressfromport",
+    1
+   ],
+   [
+    "securityingresstoport / securityingressfromport",
+    1
+   ],
+   [
+    "securityingresstoport",
+    1
+   ],
+   [
+    "asgmaxsize",
+    1
+   ],
+   [
+    "size_in_gb",
+    1
+   ],
+   [
+    "minimum_password_length",
+    1
+   ],
+   [
+    "vpc_subnet_cidr_list",
+    1
+   ],
+   [
+    "target_version",
+    1
+   ],
+   [
+    "length / min_special",
+    1
+   ],
+   [
+    "conf_timeout",
+    1
+   ],
+   [
+    "byte_length / rsa_bits",
+    1
+   ],
+   [
+    "byte_length / to_port",
+    1
+   ],
+   [
+    "byte_length / from_port",
+    1
+   ],
+   [
+    "wms_db_type",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_projections_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_import_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_memory / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_api_cpu / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_api_min_instances",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_api_max_instances / address_registry_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_api_max_instances",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_cache_cpu",
+    1
+   ],
+   [
+    "address_registry_import_api_cpu / address_registry_cache_warmer_cpu",
+    1
+   ],
+   [
+    "address_registry_cache_cpu / address_registry_import_api_memory",
+    1
+   ],
+   [
+    "address_registry_import_api_memory / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_cache_memory / address_registry_projections_memory",
+    1
+   ],
+   [
+    "address_registry_api_min_instances / address_registry_api_cpu",
+    1
+   ],
+   [
+    "address_registry_projections_cpu / address_registry_cache_memory",
+    1
+   ],
+   [
+    "address_registry_projections_memory / address_registry_cache_warmer_memory",
+    1
+   ],
+   [
+    "public_api_extract_bundler_version",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_reporting_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_delegations_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_api_max_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_elasticsearch_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_api_max_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_api_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_delegations_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_api_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_api_max_instances",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_batch_agentschapzorgengezondheidftpdump_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_ui_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_delegations_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_batch_vlaanderenbe_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_reporting_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_api_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_batch_vlaanderenbe_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_projections_delegations_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_api_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_projections_elasticsearch_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_projections_elasticsearch_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_batch_vlaanderenbe_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_api_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_projections_reporting_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_elasticsearch_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_reporting_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_api_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_batch_agentschapzorgengezondheidftpdump_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_ui_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_delegations_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_api_max_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_api_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_elasticsearch_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_batch_vlaanderenbe_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_api_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_batch_vlaanderenbe_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_api_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_ui_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_projections_reporting_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_ui_cpu",
+    1
+   ],
+   [
+    "organisation_registry_ui_memory / organisation_registry_ui_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_api_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_api_min_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_batch_vlaanderenbe_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_cpu / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_projections_delegations_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_max_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_cpu / organisation_registry_batch_agentschapzorgengezondheidftpdump_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_ui_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_batch_agentschapzorgengezondheidftpdump_cpu",
+    1
+   ],
+   [
+    "organisation_registry_api_min_instances / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_reporting_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_api_max_instances",
+    1
+   ],
+   [
+    "organisation_registry_api_memory / organisation_registry_projections_elasticsearch_memory",
+    1
+   ],
+   [
+    "organisation_registry_ui_min_instances / organisation_registry_ui_cpu",
+    1
+   ],
+   [
+    "burst_limit",
+    1
+   ],
+   [
+    "rate_limit / burst_limit",
+    1
+   ],
+   [
+    "burst_limit / rate_limit",
+    1
+   ],
+   [
+    "rate_limit",
+    1
+   ],
+   [
+    "extracts_expiration_days",
+    1
+   ],
+   [
+    "extracts_expiration_days / api_anonymous_rate_limit_per_5min",
+    1
+   ],
+   [
+    "extracts_expiration_days / cloudtrail_expiration_days",
+    1
+   ],
+   [
+    "extracts_expiration_days / logs_expiration_days",
+    1
+   ],
+   [
+    "extract_bundler_image",
+    1
+   ],
+   [
+    "ui_cpu / ui_memory",
+    1
+   ],
+   [
+    "cache_memory / cache_cpu",
+    1
+   ],
+   [
+    "api_cpu / api_memory",
+    1
+   ],
+   [
+    "ui_memory / ui_cpu",
+    1
+   ],
+   [
+    "min_instances / max_instances",
+    1
+   ],
+   [
+    "orafin_cpu / orafin_memory",
+    1
+   ],
+   [
+    "max_instances / min_instances",
+    1
+   ],
+   [
+    "projections_cpu / projections_memory",
+    1
+   ],
+   [
+    "orafin_memory / orafin_cpu",
+    1
+   ],
+   [
+    "cache_cpu / cache_memory",
+    1
+   ],
+   [
+    "projections_memory / projections_cpu",
+    1
+   ],
+   [
+    "api_memory / api_cpu",
+    1
+   ],
+   [
+    "max_instances",
+    1
+   ],
+   [
+    "api_max_instances",
+    1
+   ],
+   [
+    "size_gb",
+    1
+   ],
+   [
+    "suse_updates_sle_ha_12_sp4",
+    1
+   ],
+   [
+    "datacenter_region",
+    1
+   ],
+   [
+    "consul_helm_version",
+    1
+   ],
+   [
+    "app_port",
+    1
+   ],
+   [
+    "ttl / count",
+    1
+   ],
+   [
+    "allocation_id",
+    1
+   ],
+   [
+    "number",
+    1
+   ],
+   [
+    "name_regex",
+    1
+   ],
+   [
+    "http_put_response_hop_limit",
+    1
+   ],
+   [
+    "count_availability_zone",
+    1
+   ],
+   [
+    "max_history / gameserver_maxport",
+    1
+   ],
+   [
+    "gameserver_minport / gameserver_maxport",
+    1
+   ],
+   [
+    "max_history / gameserver_minport",
+    1
+   ],
+   [
+    "gameserver_maxport / gameserver_minport",
+    1
+   ],
+   [
+    "gameserver_maxport / timeout",
+    1
+   ],
+   [
+    "timeout / gameserver_maxport",
+    1
+   ],
+   [
+    "timeout / gameserver_minport",
+    1
+   ],
+   [
+    "gameserver_minport / timeout",
+    1
+   ],
+   [
+    "disk_type",
+    1
+   ],
+   [
+    "aws_for_fluent_bit_image_tag",
+    1
+   ],
+   [
+    "kube_proxy_addon_version",
+    1
+   ],
+   [
+    "coredns_addon_version",
+    1
+   ],
+   [
+    "vpc_cni_addon_version",
+    1
+   ],
+   [
+    "opentelemetry_max_standalone_collectors / opentelemetry_min_standalone_collectors",
+    1
+   ],
+   [
+    "opentelemetry_min_standalone_collectors / opentelemetry_max_standalone_collectors",
+    1
+   ],
+   [
+    "ekslog_retention_in_days",
+    1
+   ],
+   [
+    "tags",
+    1
+   ],
+   [
+    "docker_bridge_cidr",
+    1
+   ],
+   [
+    "aline_az_count / aline_cidr_bits",
+    1
+   ],
+   [
+    "aline_cidr_bits / aline_az_count",
+    1
+   ],
+   [
+    "phpfpm_pm_start_servers / php_pm_start_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_max_spare_servers / php_pm_max_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_start_servers / php_pm_max_children",
+    1
+   ],
+   [
+    "phpfpm_pm_min_spare_servers / php_pm_max_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_min_spare_servers / php_pm_max_requests",
+    1
+   ],
+   [
+    "phpfpm_pm_start_servers / php_pm_max_requests",
+    1
+   ],
+   [
+    "phpfpm_pm_max_children / php_pm_max_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_min_spare_servers / php_pm_max_children",
+    1
+   ],
+   [
+    "phpfpm_pm_max_spare_servers / php_pm_max_children",
+    1
+   ],
+   [
+    "phpfpm_pm_max_spare_servers / php_pm_min_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_max_spare_servers / php_pm_start_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_max_spare_servers / php_pm_max_requests",
+    1
+   ],
+   [
+    "phpfpm_pm_min_spare_servers / php_pm_min_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_start_servers / php_pm_max_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_max_children / php_pm_min_spare_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_min_spare_servers / php_pm_start_servers",
+    1
+   ],
+   [
+    "phpfpm_pm_max_children / php_pm_max_children",
+    1
+   ],
+   [
+    "phpfpm_pm_max_children / php_pm_max_requests",
+    1
+   ],
+   [
+    "phpfpm_pm_start_servers / php_pm_min_spare_servers",
+    1
+   ],
+   [
+    "appports",
+    1
+   ],
+   [
+    "minimum",
+    1
+   ],
+   [
+    "server",
+    1
+   ],
+   [
+    "client",
+    1
+   ],
+   [
+    "tools / prod",
+    1
+   ],
+   [
+    "tools / default",
+    1
+   ],
+   [
+    "tools / train",
+    1
+   ],
+   [
+    "qa / tools",
+    1
+   ],
+   [
+    "dev / train",
+    1
+   ],
+   [
+    "prod / qa",
+    1
+   ],
+   [
+    "prod / dev",
+    1
+   ],
+   [
+    "qa / prod",
+    1
+   ],
+   [
+    "cloudwatch_schedule_expression",
+    1
+   ],
+   [
+    "num_cpus / wait_for_guest_net_timeout",
+    1
+   ],
+   [
+    "num_cpus",
+    1
+   ],
+   [
+    "num_cpus / wait_for_guest_ip_timeout",
+    1
+   ],
+   [
+    "instance_max",
+    1
+   ],
+   [
+    "container_port / interval",
+    1
+   ],
+   [
+    "container_port / timeout",
+    1
+   ],
+   [
+    "container_port / matcher",
+    1
+   ],
+   [
+    "container_port / healthy_threshold",
+    1
+   ],
+   [
+    "container_port / unhealthy_threshold",
+    1
+   ],
+   [
+    "nat_rcon_port / nat_port",
+    1
+   ],
+   [
+    "nat_port / nat_rcon_port",
+    1
+   ],
+   [
+    "router_port / nat_rcon_port",
+    1
+   ],
+   [
+    "router_rcon_port / nat_port",
+    1
+   ],
+   [
+    "max_lease_ttl_seconds",
+    1
+   ],
+   [
+    "default_lease_ttl_seconds / max_lease_ttl_seconds",
+    1
+   ],
+   [
+    "order",
+    1
+   ],
+   [
+    "instance_port / port",
+    1
+   ],
+   [
+    "tcp_port_ranges",
+    1
+   ],
+   [
+    "throughput",
+    1
+   ],
+   [
+    "create",
+    1
+   ],
+   [
+    "count / to_port",
+    1
+   ],
+   [
+    "count / from_port",
+    1
+   ],
+   [
+    "max_password_age / minimum_password_length",
+    1
+   ],
+   [
+    "password_reuse_prevention / minimum_password_length",
+    1
+   ],
+   [
+    "password_reuse_prevention / max_password_age",
+    1
+   ],
+   [
+    "max_password_age / password_reuse_prevention",
+    1
+   ],
+   [
+    "lb_listener_rule_port",
+    1
+   ],
+   [
+    "ingress_to_port / ingress_from_port",
+    1
+   ],
+   [
+    "ingress_from_port",
+    1
+   ],
+   [
+    "ingress_from_port / ingress_to_port",
+    1
+   ],
+   [
+    "ingress_to_port",
+    1
+   ],
+   [
+    "webserver_port / http_port",
+    1
+   ],
+   [
+    "webserver_port",
+    1
+   ],
+   [
+    "airflow_helm_version",
+    1
+   ],
+   [
+    "helm_version",
+    1
+   ],
+   [
+    "pg_version",
+    1
+   ],
+   [
+    "deploy_helm_timeout",
+    1
+   ],
+   [
+    "alb_listener_port",
+    1
+   ],
+   [
+    "cache_redis_timeout",
+    1
+   ],
+   [
+    "port / priority",
+    1
+   ],
+   [
+    "update",
+    1
+   ],
+   [
+    "argocd_version",
+    1
+   ],
+   [
+    "update_timeout",
+    1
+   ],
+   [
+    "delete_timeout",
+    1
+   ],
+   [
+    "instance_public_ip_address",
+    1
+   ],
+   [
+    "create_timeout",
+    1
+   ],
+   [
+    "http_port / origin_read_timeout",
+    1
+   ],
+   [
+    "http_port / origin_keepalive_timeout",
+    1
+   ],
+   [
+    "https_port / origin_read_timeout",
+    1
+   ],
+   [
+    "https_port / origin_keepalive_timeout",
+    1
+   ],
+   [
+    "min_ttl",
+    1
+   ],
+   [
+    "any_port / value",
+    1
+   ],
+   [
+    "http_port / value",
+    1
+   ],
+   [
+    "https_port / backend_port",
+    1
+   ],
+   [
+    "any_port / http_port",
+    1
+   ],
+   [
+    "any_port / backend_port",
+    1
+   ],
+   [
+    "any_port / https_port",
+    1
+   ],
+   [
+    "http_port / backend_port",
+    1
+   ],
+   [
+    "timeout / reserved_concurrent_executions",
+    1
+   ],
+   [
+    "task_executor_enabled_pct / task_executor_cpu",
+    1
+   ],
+   [
+    "instances_per_az",
+    1
+   ],
+   [
+    "service_port",
+    1
+   ],
+   [
+    "path_to_red5pro_build",
+    1
+   ],
+   [
+    "node_group_transcoders",
+    1
+   ],
+   [
+    "node_group_relays",
+    1
+   ],
+   [
+    "bionic_1_15_node_userdata",
+    1
+   ],
+   [
+    "pre_userdata",
+    1
+   ],
+   [
+    "ecs_autoscale_max_instances",
+    1
+   ],
+   [
+    "num_instances / haz_algo",
+    1
+   ],
+   [
+    "num_instances",
+    1
+   ],
+   [
+    "num_instances / special_port",
+    1
+   ],
+   [
+    "response_code / error_caching_min_ttl",
+    1
+   ],
+   [
+    "error_caching_min_ttl / response_code",
+    1
+   ],
+   [
+    "error_code / error_caching_min_ttl",
+    1
+   ],
+   [
+    "health_check_interval",
+    1
+   ],
+   [
+    "name_prefix",
+    1
+   ],
+   [
+    "backend_port",
+    1
+   ],
+   [
+    "ansible_05_run_seqerakit",
+    1
+   ],
+   [
+    "swell_container_version",
+    1
+   ],
+   [
+    "app_count",
+    1
+   ],
+   [
+    "string_1",
+    1
+   ],
+   [
+    "default_assets_endpoint",
+    1
+   ],
+   [
+    "python",
+    1
+   ],
+   [
+    "registry_retention_count / logs_retention_days",
+    1
+   ],
+   [
+    "logs_retention_days / registry_retention_count",
+    1
+   ],
+   [
+    "service_ipv4_cidr",
+    1
+   ],
+   [
+    "eks_subnet_ids",
+    1
+   ],
+   [
+    "deploymenttimeout",
+    1
+   ],
+   [
+    "response_code",
+    1
+   ],
+   [
+    "az_count",
+    1
+   ],
+   [
+    "f5_name_filter",
+    1
+   ],
+   [
+    "f5_image_name",
+    1
+   ],
+   [
+    "vmware_f5_network_name",
+    1
+   ],
+   [
+    "vmware_ubuntu_network_name",
+    1
+   ],
+   [
+    "aws_route53_record_ttl",
+    1
+   ],
+   [
+    "db_engine_version",
+    1
+   ],
+   [
+    "ti_interval",
+    1
+   ],
+   [
+    "capversion",
+    1
+   ],
+   [
+    "start_delay / minion_count",
+    1
+   ],
+   [
+    "minion_count / start_delay",
+    1
+   ],
+   [
+    "run",
+    1
+   ],
+   [
+    "vpc_zone_identifier",
+    1
+   ],
+   [
+    "public1",
+    1
+   ],
+   [
+    "public2",
+    1
+   ],
+   [
+    "private2",
+    1
+   ],
+   [
+    "private1",
+    1
+   ],
+   [
+    "compute / drive",
+    1
+   ],
+   [
+    "compute",
+    1
+   ],
+   [
+    "drive",
+    1
+   ],
+   [
+    "drive / compute",
+    1
+   ],
+   [
+    "renew_increment",
+    1
+   ],
+   [
+    "renew_min_lease",
+    1
+   ],
+   [
+    "renew_min_lease / renew_increment",
+    1
+   ],
+   [
+    "renew_increment / renew_min_lease",
+    1
+   ],
+   [
+    "health_check_timeout",
+    1
+   ]
+  ],
+  "W": [
+   [
+    "default",
+    196
+   ],
+   [
+    "description",
+    155
+   ],
+   [
+    "version",
+    112
+   ],
+   [
+    "to_port / from_port",
+    61
+   ],
+   [
+    "from_port / to_port",
+    60
+   ],
+   [
+    "to_port",
+    54
+   ],
+   [
+    "from_port",
+    51
+   ],
+   [
+    "memory / cpu",
+    41
+   ],
+   [
+    "cpu / memory",
+    41
+   ],
+   [
+    "?",
+    37
+   ],
+   [
+    "max_size / min_size",
+    27
+   ],
+   [
+    "min_size / max_size",
+    27
+   ],
+   [
+    "required_version",
+    20
+   ],
+   [
+    "name",
+    20
+   ],
+   [
+    "cidr_block",
+    20
+   ],
+   [
+    "period / evaluation_periods",
+    19
+   ],
+   [
+    "evaluation_periods / period",
+    19
+   ],
+   [
+    "timeout / interval",
+    17
+   ],
+   [
+    "interval / timeout",
+    16
+   ],
+   [
+    "source",
+    13
+   ],
+   [
+    "max_size / desired_capacity",
+    13
+   ],
+   [
+    "port",
+    12
+   ],
+   [
+    "threshold / period",
+    12
+   ],
+   [
+    "target_capacity",
+    12
+   ],
+   [
+    "period / threshold",
+    11
+   ],
+   [
+    "count",
+    11
+   ],
+   [
+    "corporate_storage_coalescer",
+    11
+   ],
+   [
+    "desired_capacity / max_size",
+    10
+   ],
+   [
+    "threshold / evaluation_periods",
+    10
+   ],
+   [
+    "evaluation_periods / threshold",
+    10
+   ],
+   [
+    "healthy_threshold / interval",
+    10
+   ],
+   [
+    "ignore_changes",
+    10
+   ],
+   [
+    "allocated_storage / backup_retention_period",
+    9
+   ],
+   [
+    "period",
+    9
+   ],
+   [
+    "value",
+    9
+   ],
+   [
+    "instance_count",
+    9
+   ],
+   [
+    "condition",
+    9
+   ],
+   [
+    "replicas",
+    8
+   ],
+   [
+    "evaluation_periods",
+    8
+   ],
+   [
+    "threshold",
+    8
+   ],
+   [
+    "vm_size",
+    8
+   ],
+   [
+    "timeout / healthy_threshold",
+    8
+   ],
+   [
+    "interval / healthy_threshold",
+    8
+   ],
+   [
+    "timeout",
+    8
+   ],
+   [
+    "values",
+    7
+   ],
+   [
+    "healthy_threshold / timeout",
+    7
+   ],
+   [
+    "timeout / unhealthy_threshold",
+    7
+   ],
+   [
+    "unhealthy_threshold / interval",
+    7
+   ],
+   [
+    "unhealthy_threshold / timeout",
+    7
+   ],
+   [
+    "matcher / interval",
+    7
+   ],
+   [
+    "containerport",
+    7
+   ],
+   [
+    "containerport / hostport",
+    7
+   ],
+   [
+    "cooldown / scaling_adjustment",
+    6
+   ],
+   [
+    "scaling_adjustment / cooldown",
+    6
+   ],
+   [
+    "allocated_storage / max_allocated_storage",
+    6
+   ],
+   [
+    "allocated_storage / port",
+    6
+   ],
+   [
+    "cluster_version",
+    6
+   ],
+   [
+    "image",
+    6
+   ],
+   [
+    "healthy_threshold / port",
+    6
+   ],
+   [
+    "interval / port",
+    6
+   ],
+   [
+    "port / timeout",
+    6
+   ],
+   [
+    "port / healthy_threshold",
+    6
+   ],
+   [
+    "timeout / port",
+    6
+   ],
+   [
+    "port / interval",
+    6
+   ],
+   [
+    "min_size / desired_capacity",
+    6
+   ],
+   [
+    "interval / unhealthy_threshold",
+    6
+   ],
+   [
+    "disk_size",
+    6
+   ],
+   [
+    "matcher / timeout",
+    6
+   ],
+   [
+    "interval / matcher",
+    6
+   ],
+   [
+    "min_capacity / max_capacity",
+    6
+   ],
+   [
+    "max_capacity / min_capacity",
+    6
+   ],
+   [
+    "hostport / containerport",
+    6
+   ],
+   [
+    "default_ttl / max_ttl",
+    6
+   ],
+   [
+    "metric_server_helm_chart_version",
+    6
+   ],
+   [
+    "volume_size_boot_std",
+    6
+   ],
+   [
+    "size",
+    5
+   ],
+   [
+    "port / allocated_storage",
+    5
+   ],
+   [
+    "1",
+    5
+   ],
+   [
+    "delay_seconds / max_message_size",
+    5
+   ],
+   [
+    "message_retention_seconds / max_message_size",
+    5
+   ],
+   [
+    "port / to_port",
+    5
+   ],
+   [
+    "port / from_port",
+    5
+   ],
+   [
+    "unhealthy_threshold / healthy_threshold",
+    5
+   ],
+   [
+    "timeout / matcher",
+    5
+   ],
+   [
+    "min_ttl / max_ttl",
+    5
+   ],
+   [
+    "max_ttl / min_ttl",
+    5
+   ],
+   [
+    "hostport",
+    5
+   ],
+   [
+    "container_port",
+    5
+   ],
+   [
+    "shared_storage_size / project_size",
+    5
+   ],
+   [
+    "shared_storage_size / scratch_size",
+    5
+   ],
+   [
+    "alb_port / cpu",
+    5
+   ],
+   [
+    "alb_port / memory",
+    5
+   ],
+   [
+    "cpu / alb_port",
+    5
+   ],
+   [
+    "memory / alb_port",
+    5
+   ],
+   [
+    "max_ttl / default_ttl",
+    5
+   ],
+   [
+    "priority",
+    4
+   ],
+   [
+    "storage_encrypted",
+    4
+   ],
+   [
+    "max_allocated_storage / allocated_storage",
+    4
+   ],
+   [
+    "backup_retention_period / allocated_storage",
+    4
+   ],
+   [
+    "port / backup_retention_period",
+    4
+   ],
+   [
+    "backup_retention_period / port",
+    4
+   ],
+   [
+    "capacity_type",
+    4
+   ],
+   [
+    "kubernetes_version",
+    4
+   ],
+   [
+    "max_size / health_check_grace_period",
+    4
+   ],
+   [
+    "min_size / health_check_grace_period",
+    4
+   ],
+   [
+    "worker_group_count",
+    4
+   ],
+   [
+    "desired_capacity / min_size",
+    4
+   ],
+   [
+    "interval",
+    4
+   ],
+   [
+    "receive_wait_time_seconds / max_message_size",
+    4
+   ],
+   [
+    "max_message_size",
+    4
+   ],
+   [
+    "from_port / rule_number",
+    4
+   ],
+   [
+    "to_port / rule_number",
+    4
+   ],
+   [
+    "repository",
+    4
+   ],
+   [
+    "message_retention_seconds / receive_wait_time_seconds",
+    4
+   ],
+   [
+    "receive_wait_time_seconds / message_retention_seconds",
+    4
+   ],
+   [
+    "max_message_size / delay_seconds",
+    4
+   ],
+   [
+    "max_message_size / message_retention_seconds",
+    4
+   ],
+   [
+    "unhealthy_threshold / port",
+    4
+   ],
+   [
+    "healthy_threshold / unhealthy_threshold",
+    4
+   ],
+   [
+    "unhealthy_threshold / matcher",
+    4
+   ],
+   [
+    "port / unhealthy_threshold",
+    4
+   ],
+   [
+    "min_ttl / default_ttl",
+    4
+   ],
+   [
+    "default_ttl / min_ttl",
+    4
+   ],
+   [
+    "memory / vcpu",
+    4
+   ],
+   [
+    "cidr_blocks",
+    4
+   ],
+   [
+    "on_demand_base_capacity",
+    4
+   ],
+   [
+    "production",
+    4
+   ],
+   [
+    "weight",
+    4
+   ],
+   [
+    "timeout / cpu",
+    4
+   ],
+   [
+    "timeout / memory",
+    4
+   ],
+   [
+    "timeout / alb_port",
+    4
+   ],
+   [
+    "container_cpu / container_memory",
+    3
+   ],
+   [
+    "retention_in_days",
+    3
+   ],
+   [
+    "health_check_grace_period",
+    3
+   ],
+   [
+    "allocated_storage / monitoring_interval",
+    3
+   ],
+   [
+    "memory / cores",
+    3
+   ],
+   [
+    "cores / memory",
+    3
+   ],
+   [
+    "memory / port",
+    3
+   ],
+   [
+    "health_check_grace_period / max_size",
+    3
+   ],
+   [
+    "desired_capacity / health_check_grace_period",
+    3
+   ],
+   [
+    "health_check_grace_period / desired_capacity",
+    3
+   ],
+   [
+    "health_check_grace_period / min_size",
+    3
+   ],
+   [
+    "lb_port / instance_port",
+    3
+   ],
+   [
+    "lb_port",
+    3
+   ],
+   [
+    "instance_port / lb_port",
+    3
+   ],
+   [
+    "vpc_cidr",
+    3
+   ],
+   [
+    "allocated_storage / performance_insights_retention_period",
+    3
+   ],
+   [
+    "asg_max_size / root_volume_size",
+    3
+   ],
+   [
+    "asg_min_size / root_volume_size",
+    3
+   ],
+   [
+    "asg_desired_capacity / root_volume_size",
+    3
+   ],
+   [
+    "asg_desired_capacity / asg_max_size",
+    3
+   ],
+   [
+    "asg_max_size / asg_min_size",
+    3
+   ],
+   [
+    "root_volume_size / asg_max_size",
+    3
+   ],
+   [
+    "root_volume_size / asg_min_size",
+    3
+   ],
+   [
+    "asg_max_size / asg_desired_capacity",
+    3
+   ],
+   [
+    "asg_min_size / asg_max_size",
+    3
+   ],
+   [
+    "root_volume_size / asg_desired_capacity",
+    3
+   ],
+   [
+    "region",
+    3
+   ],
+   [
+    "external_volume_sizes",
+    3
+   ],
+   [
+    "port / matcher",
+    3
+   ],
+   [
+    "matcher / port",
+    3
+   ],
+   [
+    "scaling_adjustment / metric_interval_lower_bound",
+    3
+   ],
+   [
+    "memory_size",
+    3
+   ],
+   [
+    "memory_size / timeout",
+    3
+   ],
+   [
+    "timeout / memory_size",
+    3
+   ],
+   [
+    "file_permission",
+    3
+   ],
+   [
+    "receive_wait_time_seconds / visibility_timeout_seconds",
+    3
+   ],
+   [
+    "delay_seconds / message_retention_seconds",
+    3
+   ],
+   [
+    "delay_seconds / visibility_timeout_seconds",
+    3
+   ],
+   [
+    "max_message_size / receive_wait_time_seconds",
+    3
+   ],
+   [
+    "message_retention_seconds / delay_seconds",
+    3
+   ],
+   [
+    "max_message_size / visibility_timeout_seconds",
+    3
+   ],
+   [
+    "message_retention_seconds / visibility_timeout_seconds",
+    3
+   ],
+   [
+    "y",
+    3
+   ],
+   [
+    "matcher / unhealthy_threshold",
+    3
+   ],
+   [
+    "matcher / healthy_threshold",
+    3
+   ],
+   [
+    "healthy_threshold / matcher",
+    3
+   ],
+   [
+    "desired_count / health_check_grace_period_seconds",
+    3
+   ],
+   [
+    "desired_count / memory",
+    3
+   ],
+   [
+    "desired_count / cpu",
+    3
+   ],
+   [
+    "autoscaling",
+    3
+   ],
+   [
+    "memory / cpu_units",
+    3
+   ],
+   [
+    "cpu_units / memory",
+    3
+   ],
+   [
+    "bucket",
+    3
+   ],
+   [
+    "tectonic_azure_worker_vm_size",
+    3
+   ],
+   [
+    "tectonic_azure_etcd_vm_size",
+    3
+   ],
+   [
+    "tectonic_azure_master_vm_size",
+    3
+   ],
+   [
+    "masternode_count",
+    3
+   ],
+   [
+    "idle_timeout",
+    3
+   ],
+   [
+    "matcher",
+    3
+   ],
+   [
+    "integration",
+    3
+   ],
+   [
+    "preprod",
+    3
+   ],
+   [
+    "preprod / integration",
+    3
+   ],
+   [
+    "integration / preprod",
+    3
+   ],
+   [
+    "startperiod / interval",
+    3
+   ],
+   [
+    "interval / startperiod",
+    3
+   ],
+   [
+    "target_group_index / port",
+    3
+   ],
+   [
+    "port / target_group_index",
+    3
+   ],
+   [
+    "cache_redis_version",
+    3
+   ],
+   [
+    "projections_image",
+    3
+   ],
+   [
+    "vcpu / count",
+    3
+   ],
+   [
+    "count / vcpu",
+    3
+   ],
+   [
+    "count / memory",
+    3
+   ],
+   [
+    "memory / count",
+    3
+   ],
+   [
+    "vcpu / memory",
+    3
+   ],
+   [
+    "maximum_scaling_step_size",
+    3
+   ],
+   [
+    "cluster_autoscaler_helm_version",
+    3
+   ],
+   [
+    "cluster_autoscaler_image_tag",
+    3
+   ],
+   [
+    "aws_lb_helm_chart_version",
+    3
+   ],
+   [
+    "aws_lb_image_tag",
+    3
+   ],
+   [
+    "aline_az_count / aline_cidr_bits",
+    3
+   ],
+   [
+    "aline_cidr_bits / aline_az_count",
+    3
+   ],
+   [
+    "rule_number / to_port",
+    3
+   ],
+   [
+    "rule_number / from_port",
+    3
+   ],
+   [
+    "priority / destination_port_range",
+    3
+   ],
+   [
+    "destination_port_range / priority",
+    3
+   ],
+   [
+    "memory / timeout",
+    3
+   ],
+   [
+    "cpu / timeout",
+    3
+   ],
+   [
+    "alb_port / timeout",
+    3
+   ],
+   [
+    "allocated_storage / count",
+    2
+   ],
+   [
+    "storage_type",
+    2
+   ],
+   [
+    "backup_retention_period",
+    2
+   ],
+   [
+    "container_memory / container_cpu",
+    2
+   ],
+   [
+    "volume_type",
+    2
+   ],
+   [
+    "desired_num_of_nodes",
+    2
+   ],
+   [
+    "0",
+    2
+   ],
+   [
+    "min_size_asg / desired_capacity_asg",
+    2
+   ],
+   [
+    "desired_capacity_asg / min_size_asg",
+    2
+   ],
+   [
+    "min_size_asg",
+    2
+   ],
+   [
+    "desired_capacity_asg",
+    2
+   ],
+   [
+    "engine_version",
+    2
+   ],
+   [
+    "monitoring_interval / allocated_storage",
+    2
+   ],
+   [
+    "min_size / disk_size",
+    2
+   ],
+   [
+    "disk_size / max_size",
+    2
+   ],
+   [
+    "disk_size / desired_size",
+    2
+   ],
+   [
+    "max_size / disk_size",
+    2
+   ],
+   [
+    "disk_size / min_size",
+    2
+   ],
+   [
+    "desired_size / disk_size",
+    2
+   ],
+   [
+    "max_size / desired_size",
+    2
+   ],
+   [
+    "desired_size / max_size",
+    2
+   ],
+   [
+    "retention_hours",
+    2
+   ],
+   [
+    "traefik_node_port",
+    2
+   ],
+   [
+    "n / max",
+    2
+   ],
+   [
+    "max / n",
+    2
+   ],
+   [
+    "cores / network_speed",
+    2
+   ],
+   [
+    "memory / network_speed",
+    2
+   ],
+   [
+    "sangrenel",
+    2
+   ],
+   [
+    "public",
+    2
+   ],
+   [
+    "asg_desired_capacity / root_iops",
+    2
+   ],
+   [
+    "asg_min_size / root_iops",
+    2
+   ],
+   [
+    "asg_max_size / root_iops",
+    2
+   ],
+   [
+    "root_iops / asg_desired_capacity",
+    2
+   ],
+   [
+    "root_iops / asg_max_size",
+    2
+   ],
+   [
+    "root_iops / root_volume_size",
+    2
+   ],
+   [
+    "root_volume_size / root_iops",
+    2
+   ],
+   [
+    "root_iops / asg_min_size",
+    2
+   ],
+   [
+    "to_port / owners",
+    2
+   ],
+   [
+    "to_port / min_size",
+    2
+   ],
+   [
+    "to_port / max_size",
+    2
+   ],
+   [
+    "from_port / owners",
+    2
+   ],
+   [
+    "from_port / min_size",
+    2
+   ],
+   [
+    "from_port / max_size",
+    2
+   ],
+   [
+    "disk_size / swap_size",
+    2
+   ],
+   [
+    "external_volume_count",
+    2
+   ],
+   [
+    "matcher / from_port",
+    2
+   ],
+   [
+    "matcher / to_port",
+    2
+   ],
+   [
+    "metric_interval_lower_bound / scaling_adjustment",
+    2
+   ],
+   [
+    "field",
+    2
+   ],
+   [
+    "visibility_timeout_seconds / receive_wait_time_seconds",
+    2
+   ],
+   [
+    "visibility_timeout_seconds / delay_seconds",
+    2
+   ],
+   [
+    "visibility_timeout_seconds / max_message_size",
+    2
+   ],
+   [
+    "visibility_timeout_seconds / message_retention_seconds",
+    2
+   ],
+   [
+    "scaling_adjustment",
+    2
+   ],
+   [
+    "port / cookie_duration",
+    2
+   ],
+   [
+    "port / deregistration_delay",
+    2
+   ],
+   [
+    "public_subnets",
+    2
+   ],
+   [
+    "response_code / error_code",
+    2
+   ],
+   [
+    "error_code / response_code",
+    2
+   ],
+   [
+    "delay_seconds / receive_wait_time_seconds",
+    2
+   ],
+   [
+    "receive_wait_time_seconds / delay_seconds",
+    2
+   ],
+   [
+    "port / memory",
+    2
+   ],
+   [
+    "cpu / port",
+    2
+   ],
+   [
+    "port / cpu",
+    2
+   ],
+   [
+    "ignoreduid / hostport",
+    2
+   ],
+   [
+    "proxyegressport / hostport",
+    2
+   ],
+   [
+    "ignoreduid / containerport",
+    2
+   ],
+   [
+    "proxyingressport / hostport",
+    2
+   ],
+   [
+    "proxyingressport / containerport",
+    2
+   ],
+   [
+    "proxyegressport / containerport",
+    2
+   ],
+   [
+    "cpu / containerport",
+    2
+   ],
+   [
+    "memory / containerport",
+    2
+   ],
+   [
+    "cpu / task_count",
+    2
+   ],
+   [
+    "task_count / cpu",
+    2
+   ],
+   [
+    "task_count / memory",
+    2
+   ],
+   [
+    "memory / task_count",
+    2
+   ],
+   [
+    "storage",
+    2
+   ],
+   [
+    "memoryreservation",
+    2
+   ],
+   [
+    "health_check_grace_period_seconds / desired_count",
+    2
+   ],
+   [
+    "memory / desired_count",
+    2
+   ],
+   [
+    "cpu / desired_count",
+    2
+   ],
+   [
+    "on_demand_percentage_above_base_capacity",
+    2
+   ],
+   [
+    "addon_version",
+    2
+   ],
+   [
+    "count / port",
+    2
+   ],
+   [
+    "rule_number",
+    2
+   ],
+   [
+    "prod",
+    2
+   ],
+   [
+    "performance_insights_retention_period / allocated_storage",
+    2
+   ],
+   [
+    "max_allocated_storage / performance_insights_retention_period",
+    2
+   ],
+   [
+    "performance_insights_retention_period / max_allocated_storage",
+    2
+   ],
+   [
+    "port / max_allocated_storage",
+    2
+   ],
+   [
+    "default / production",
+    2
+   ],
+   [
+    "default / preprod",
+    2
+   ],
+   [
+    "preprod / production",
+    2
+   ],
+   [
+    "production / integration",
+    2
+   ],
+   [
+    "preprod / qa",
+    2
+   ],
+   [
+    "production / preprod",
+    2
+   ],
+   [
+    "preprod / development",
+    2
+   ],
+   [
+    "development / preprod",
+    2
+   ],
+   [
+    "qa / preprod",
+    2
+   ],
+   [
+    "integration / production",
+    2
+   ],
+   [
+    "development / qa",
+    2
+   ],
+   [
+    "qa",
+    2
+   ],
+   [
+    "qa / development",
+    2
+   ],
+   [
+    "development",
+    2
+   ],
+   [
+    "log_retention_days / vpn_dhcp_start",
+    2
+   ],
+   [
+    "log_retention_days / vpn_dhcp_end",
+    2
+   ],
+   [
+    "vpn_admin_port / log_retention_days",
+    2
+   ],
+   [
+    "vpn_admin_port / vpn_dhcp_start",
+    2
+   ],
+   [
+    "vpn_admin_port / vpn_dhcp_end",
+    2
+   ],
+   [
+    "log_retention_days / vpn_admin_port",
+    2
+   ],
+   [
+    "min_size / default_cooldown",
+    2
+   ],
+   [
+    "max_size / default_cooldown",
+    2
+   ],
+   [
+    "desired_capacity / default_cooldown",
+    2
+   ],
+   [
+    "type",
+    2
+   ],
+   [
+    "max / min",
+    2
+   ],
+   [
+    "desired",
+    2
+   ],
+   [
+    "min / max",
+    2
+   ],
+   [
+    "tcp",
+    2
+   ],
+   [
+    "volume_size / tcp",
+    2
+   ],
+   [
+    "volume_size / udp",
+    2
+   ],
+   [
+    "required_udp_ports / tcp",
+    2
+   ],
+   [
+    "required_udp_ports / volume_size",
+    2
+   ],
+   [
+    "disk_size / throughput",
+    2
+   ],
+   [
+    "ebs_state_iops / disk_size_app",
+    2
+   ],
+   [
+    "ebs_state_throughput / ebs_state_iops",
+    2
+   ],
+   [
+    "disk_size_app / ebs_state_throughput",
+    2
+   ],
+   [
+    "ebs_state_iops / ebs_state_throughput",
+    2
+   ],
+   [
+    "disk_size_app / ebs_state_iops",
+    2
+   ],
+   [
+    "ebs_state_throughput / disk_size_app",
+    2
+   ],
+   [
+    "wms_db_max_size / wms_ssh_port_forward",
+    2
+   ],
+   [
+    "sql_backup_retention_period / sql_storage",
+    2
+   ],
+   [
+    "sql_storage / sql_backup_retention_period",
+    2
+   ],
+   [
+    "syndication_image",
+    2
+   ],
+   [
+    "import_api_image",
+    2
+   ],
+   [
+    "orafin_cpu / orafin_memory",
+    2
+   ],
+   [
+    "extract_api_image",
+    2
+   ],
+   [
+    "legacy_api_image",
+    2
+   ],
+   [
+    "orafin_memory / orafin_cpu",
+    2
+   ],
+   [
+    "sql_storage",
+    2
+   ],
+   [
+    "memory / replicas",
+    2
+   ],
+   [
+    "cpu / replicas",
+    2
+   ],
+   [
+    "num_cache_nodes / port",
+    2
+   ],
+   [
+    "ip_cidr_range",
+    2
+   ],
+   [
+    "aline_cidr_bits",
+    2
+   ],
+   [
+    "interval / retries",
+    2
+   ],
+   [
+    "startperiod / timeout",
+    2
+   ],
+   [
+    "timeout / startperiod",
+    2
+   ],
+   [
+    "startperiod / retries",
+    2
+   ],
+   [
+    "retries / interval",
+    2
+   ],
+   [
+    "retries / startperiod",
+    2
+   ],
+   [
+    "max_node_count",
+    2
+   ],
+   [
+    "minimum / maximum",
+    2
+   ],
+   [
+    "maximum / minimum",
+    2
+   ],
+   [
+    "volume_size / instance_count",
+    2
+   ],
+   [
+    "instance_count / volume_size",
+    2
+   ],
+   [
+    "default_pods_max / default_nodes_min",
+    2
+   ],
+   [
+    "default_nodes_max / default_nodes_count",
+    2
+   ],
+   [
+    "default_nodes_max / default_disk_size_gb",
+    2
+   ],
+   [
+    "default_nodes_count / default_nodes_max",
+    2
+   ],
+   [
+    "default_disk_size_gb / default_nodes_count",
+    2
+   ],
+   [
+    "default_nodes_min / default_nodes_max",
+    2
+   ],
+   [
+    "default_nodes_max / default_pods_max",
+    2
+   ],
+   [
+    "default_pods_max / default_nodes_max",
+    2
+   ],
+   [
+    "default_pods_max / default_disk_size_gb",
+    2
+   ],
+   [
+    "default_disk_size_gb / default_nodes_min",
+    2
+   ],
+   [
+    "default_disk_size_gb / default_nodes_max",
+    2
+   ],
+   [
+    "default_nodes_max / default_nodes_min",
+    2
+   ],
+   [
+    "default_pods_max / default_nodes_count",
+    2
+   ],
+   [
+    "default_nodes_count / default_pods_max",
+    2
+   ],
+   [
+    "default_nodes_min / default_pods_max",
+    2
+   ],
+   [
+    "default_nodes_count / default_disk_size_gb",
+    2
+   ],
+   [
+    "default_nodes_min / default_disk_size_gb",
+    2
+   ],
+   [
+    "model_output_description",
+    2
+   ],
+   [
+    "cpu / ea_port",
+    2
+   ],
+   [
+    "alb_port / ea_port",
+    2
+   ],
+   [
+    "memory / ea_port",
+    2
+   ],
+   [
+    "lb_port / memory",
+    2
+   ],
+   [
+    "lb_port / cpu",
+    2
+   ],
+   [
+    "instances",
+    2
+   ],
+   [
+    "origin_image_red5pro_round_trip_auth_port / origin_image_volume_size",
+    2
+   ],
+   [
+    "origin_image_volume_size / origin_image_red5pro_round_trip_auth_port",
+    2
+   ],
+   [
+    "alarm_name",
+    2
+   ],
+   [
+    "backend_port / port",
+    2
+   ],
+   [
+    "docker_volume_size / load_balancer_count",
+    2
+   ],
+   [
+    "task_definition_cpu / desired_count",
+    2
+   ],
+   [
+    "subnet_id",
+    2
+   ],
+   [
+    "desired_capacity / max_capacity",
+    2
+   ],
+   [
+    "max_capacity / desired_capacity",
+    2
+   ],
+   [
+    "max_allocated_storage / count",
+    1
+   ],
+   [
+    "address_prefix",
+    1
+   ],
+   [
+    "frontend_port / backend_port",
+    1
+   ],
+   [
+    "backend_port",
+    1
+   ],
+   [
+    "frontend_port",
+    1
+   ],
+   [
+    "backend_port / frontend_port",
+    1
+   ],
+   [
+    "max_session_duration / to_port",
+    1
+   ],
+   [
+    "max_session_duration / from_port",
+    1
+   ],
+   [
+    "ec2_min_size / ec2_max_size",
+    1
+   ],
+   [
+    "server_port / container_cpu",
+    1
+   ],
+   [
+    "ec2_max_size / ec2_min_size",
+    1
+   ],
+   [
+    "container_cpu / server_port",
+    1
+   ],
+   [
+    "ec2_max_size / app_count",
+    1
+   ],
+   [
+    "container_memory / server_port",
+    1
+   ],
+   [
+    "app_count / ec2_max_size",
+    1
+   ],
+   [
+    "app_count / ec2_min_size",
+    1
+   ],
+   [
+    "ec2_min_size / app_count",
+    1
+   ],
+   [
+    "ec2_max_size / ec2_desired_capacity",
+    1
+   ],
+   [
+    "app_count / ec2_desired_capacity",
+    1
+   ],
+   [
+    "ec2_desired_capacity / app_count",
+    1
+   ],
+   [
+    "server_port / container_memory",
+    1
+   ],
+   [
+    "ec2_desired_capacity / ec2_max_size",
+    1
+   ],
+   [
+    "server_port",
+    1
+   ],
+   [
+    "min_num_of_nodes",
+    1
+   ],
+   [
+    "desired_num_of_nodes / min_num_of_nodes",
+    1
+   ],
+   [
+    "min_num_of_nodes / desired_num_of_nodes",
+    1
+   ],
+   [
+    "max_num_of_nodes",
+    1
+   ],
+   [
+    "max_allocated_storage / backup_retention_period",
+    1
+   ],
+   [
+    "wait_for_capacity_timeout",
+    1
+   ],
+   [
+    "datapoints_to_alarm / period",
+    1
+   ],
+   [
+    "period / datapoints_to_alarm",
+    1
+   ],
+   [
+    "heartbeat_timeout",
+    1
+   ],
+   [
+    "s3_backup_region",
+    1
+   ],
+   [
+    "git_clone_depth",
+    1
+   ],
+   [
+    "1 / 0",
+    1
+   ],
+   [
+    "0 / 1",
+    1
+   ],
+   [
+    "database_size",
+    1
+   ],
+   [
+    "ec2_widgets_y / logs_widgets_y",
+    1
+   ],
+   [
+    "min / height",
+    1
+   ],
+   [
+    "logs_widgets_y / ec2_widgets_y",
+    1
+   ],
+   [
+    "width / x",
+    1
+   ],
+   [
+    "x / width",
+    1
+   ],
+   [
+    "alb_widgets_y / ec2_widgets_y",
+    1
+   ],
+   [
+    "min / x",
+    1
+   ],
+   [
+    "min / width",
+    1
+   ],
+   [
+    "alb_widgets_y / logs_widgets_y",
+    1
+   ],
+   [
+    "x",
+    1
+   ],
+   [
+    "logs_widgets_y / alb_widgets_y",
+    1
+   ],
+   [
+    "min / period",
+    1
+   ],
+   [
+    "ec2_widgets_y / alb_widgets_y",
+    1
+   ],
+   [
+    "ad_mapper_jvm_memory_limit / instances",
+    1
+   ],
+   [
+    "ad_mapper_memory_limit / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_mapper_jvm_memory_limit / memory_limit",
+    1
+   ],
+   [
+    "ad_manager_memory_request / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_mapper_jvm_memory_limit / memory_request",
+    1
+   ],
+   [
+    "ad_manager_memory_limit / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_manager_jvm_memory_limit / memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_limit / instances",
+    1
+   ],
+   [
+    "ad_manager_instances / memory_request",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / instances",
+    1
+   ],
+   [
+    "anomaly_validator_instances / jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_limit / jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_request / instances",
+    1
+   ],
+   [
+    "ad_mapper_memory_request / jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_limit / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_manager_memory_request / instances",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / instances",
+    1
+   ],
+   [
+    "ad_mapper_instances / memory_request",
+    1
+   ],
+   [
+    "anomaly_validator_instances / memory_request",
+    1
+   ],
+   [
+    "ad_mapper_instances / memory_limit",
+    1
+   ],
+   [
+    "ad_manager_jvm_memory_limit / instances",
+    1
+   ],
+   [
+    "ad_mapper_memory_request / instances",
+    1
+   ],
+   [
+    "anomaly_validator_memory_request / jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_instances / memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_request / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_manager_instances / memory_limit",
+    1
+   ],
+   [
+    "ad_mapper_memory_limit / instances",
+    1
+   ],
+   [
+    "ad_manager_jvm_memory_limit / memory_request",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / memory_request",
+    1
+   ],
+   [
+    "ad_manager_memory_limit / instances",
+    1
+   ],
+   [
+    "modelservice_instances / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_mapper_instances / jvm_memory_limit",
+    1
+   ],
+   [
+    "ad_manager_instances / jvm_memory_limit",
+    1
+   ],
+   [
+    "modelservice_memory_request / instances",
+    1
+   ],
+   [
+    "anomaly_validator_jvm_memory_limit / memory_limit",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / memory_request",
+    1
+   ],
+   [
+    "modelservice_instances / memory_request",
+    1
+   ],
+   [
+    "modelservice_jvm_memory_limit / memory_limit",
+    1
+   ],
+   [
+    "modelservice_instances / memory_limit",
+    1
+   ],
+   [
+    "anomaly_validator_memory_limit / instances",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_memory_limit / ad_mapper_instances",
+    1
+   ],
+   [
+    "anomaly_detector_manager_memory_request / ad_manager_instances",
+    1
+   ],
+   [
+    "anomaly_detector_manager_memory_limit / ad_manager_instances",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_instances / ad_mapper_memory_request",
+    1
+   ],
+   [
+    "anomaly_detector_manager_memory_limit / ad_manager_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_instances / ad_mapper_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_manager_instances / ad_manager_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_jvm_memory_limit / ad_mapper_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_jvm_memory_limit / ad_mapper_instances",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_memory_request / ad_mapper_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_instances / ad_mapper_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_memory_limit / ad_mapper_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_memory_request / ad_mapper_instances",
+    1
+   ],
+   [
+    "anomaly_detector_manager_jvm_memory_limit / ad_manager_memory_request",
+    1
+   ],
+   [
+    "anomaly_detector_manager_jvm_memory_limit / ad_manager_instances",
+    1
+   ],
+   [
+    "anomaly_detector_manager_jvm_memory_limit / ad_manager_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_manager_memory_request / ad_manager_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_mapper_jvm_memory_limit / ad_mapper_memory_request",
+    1
+   ],
+   [
+    "anomaly_detector_manager_instances / ad_manager_jvm_memory_limit",
+    1
+   ],
+   [
+    "anomaly_detector_manager_instances / ad_manager_memory_request",
+    1
+   ],
+   [
+    "span_timeseries_transformer_instances / span_timeseries_transformer_memory_limit",
+    1
+   ],
+   [
+    "traces_indexer_instances / reader_jvm_memory_limit",
+    1
+   ],
+   [
+    "traces_indexer_instances / indexer_memory_limit",
+    1
+   ],
+   [
+    "traces_reader_instances / indexer_jvm_memory_limit",
+    1
+   ],
+   [
+    "external_kafka_broker_port / memory_limit",
+    1
+   ],
+   [
+    "traces_indexer_instances / indexer_jvm_memory_limit",
+    1
+   ],
+   [
+    "traces_indexer_instances / reader_memory_limit",
+    1
+   ],
+   [
+    "traces_reader_instances / reader_memory_limit",
+    1
+   ],
+   [
+    "traces_reader_instances / reader_jvm_memory_limit",
+    1
+   ],
+   [
+    "graph_builder_instances / node_finder_memory_limit",
+    1
+   ],
+   [
+    "span_timeseries_transformer_instances / span_timeseries_transformer_jvm_memory_limit",
+    1
+   ],
+   [
+    "graph_builder_instances / node_finder_jvm_memory_limit",
+    1
+   ],
+   [
+    "pipes_secret_detector_kafka_threadcount / secret_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "traces_reader_instances / indexer_memory_limit",
+    1
+   ],
+   [
+    "timeseries_aggregator_instances / span_timeseries_transformer_memory_limit",
+    1
+   ],
+   [
+    "pipes_secret_detector_instances / secret_detector_jvm_memory_limit",
+    1
+   ],
+   [
+    "pipes_secret_detector_instances / secret_detector_memory_limit",
+    1
+   ],
+   [
+    "external_port / memory_limit",
+    1
+   ],
+   [
+    "pipes_secret_detector_kafka_threadcount / secret_detector_memory_limit",
+    1
+   ],
+   [
+    "timeseries_aggregator_instances / span_timeseries_transformer_jvm_memory_limit",
+    1
+   ],
+   [
+    "retention_hours / retention_bytes",
+    1
+   ],
+   [
+    "influxdb_storage_volume",
+    1
+   ],
+   [
+    "retention_bytes",
+    1
+   ],
+   [
+    "byte_length",
+    1
+   ],
+   [
+    "owners",
+    1
+   ],
+   [
+    "network_speed / cores",
+    1
+   ],
+   [
+    "network_speed / memory",
+    1
+   ],
+   [
+    "disk1 / restartsec",
+    1
+   ],
+   [
+    "cores / restartsec",
+    1
+   ],
+   [
+    "disk1 / network_speed",
+    1
+   ],
+   [
+    "cores / gpgcheck",
+    1
+   ],
+   [
+    "cores / port",
+    1
+   ],
+   [
+    "cores / disks",
+    1
+   ],
+   [
+    "memory / enabled",
+    1
+   ],
+   [
+    "cores / enabled",
+    1
+   ],
+   [
+    "cores / statuscheckmaxcount",
+    1
+   ],
+   [
+    "memory / statuscheckcount",
+    1
+   ],
+   [
+    "disk1 / allocated_storage",
+    1
+   ],
+   [
+    "memory / gpgcheck",
+    1
+   ],
+   [
+    "disk1 / gpgcheck",
+    1
+   ],
+   [
+    "disk1 / cores",
+    1
+   ],
+   [
+    "memory / disks",
+    1
+   ],
+   [
+    "disk1 / enabled",
+    1
+   ],
+   [
+    "disk1 / memory",
+    1
+   ],
+   [
+    "memory / restartsec",
+    1
+   ],
+   [
+    "disk1 / statuscheckcount",
+    1
+   ],
+   [
+    "disk1 / port",
+    1
+   ],
+   [
+    "memory / statuscheckmaxcount",
+    1
+   ],
+   [
+    "disk1 / statuscheckmaxcount",
+    1
+   ],
+   [
+    "cores / statuscheckcount",
+    1
+   ],
+   [
+    "fsx_storage_type",
+    1
+   ],
+   [
+    "vpc_endpoint_id",
+    1
+   ],
+   [
+    "rule_no",
+    1
+   ],
+   [
+    "schedule_expression",
+    1
+   ],
+   [
+    "ec2_on",
+    1
+   ],
+   [
+    "max_size / max_step_size",
+    1
+   ],
+   [
+    "max_step_size / max_size",
+    1
+   ],
+   [
+    "min_step_size / max_step_size",
+    1
+   ],
+   [
+    "max_step_size / min_step_size",
+    1
+   ],
+   [
+    "instance_port",
+    1
+   ],
+   [
+    "allocated_storage / iops",
+    1
+   ],
+   [
+    "gce_size / sql_transaction_log_retention_days",
+    1
+   ],
+   [
+    "gce_size / sql_maintenance_start_hour",
+    1
+   ],
+   [
+    "gce_size / sql_retained_backups",
+    1
+   ],
+   [
+    "gce_size / sql_maintenance_day",
+    1
+   ],
+   [
+    "kafka / sangrenel",
+    1
+   ],
+   [
+    "network",
+    1
+   ],
+   [
+    "status_code / healthy_threshold",
+    1
+   ],
+   [
+    "status_code / interval",
+    1
+   ],
+   [
+    "status_code / matcher",
+    1
+   ],
+   [
+    "status_code / unhealthy_threshold",
+    1
+   ],
+   [
+    "status_code / timeout",
+    1
+   ],
+   [
+    "desired_capacity / min_healthy_percentage",
+    1
+   ],
+   [
+    "desired_capacity / wait_for_capacity_timeout",
+    1
+   ],
+   [
+    "on_demand_percentage_above_base_capacity / asg_desired_capacity",
+    1
+   ],
+   [
+    "spot_instance_pools / asg_desired_capacity",
+    1
+   ],
+   [
+    "worker_group_count / worker_group_launch_template_count",
+    1
+   ],
+   [
+    "private_subnet_2 / private_subnet_1",
+    1
+   ],
+   [
+    "private_subnet_2",
+    1
+   ],
+   [
+    "private_subnet_1 / private_subnet_3",
+    1
+   ],
+   [
+    "public_subnet_2 / public_subnet_3",
+    1
+   ],
+   [
+    "public_subnet_3 / private_subnet_1",
+    1
+   ],
+   [
+    "owners / to_port",
+    1
+   ],
+   [
+    "desired_capacity / from_port",
+    1
+   ],
+   [
+    "private_subnet_2 / public_subnet_1",
+    1
+   ],
+   [
+    "public_subnet_3 / private_subnet_2",
+    1
+   ],
+   [
+    "desired_capacity / to_port",
+    1
+   ],
+   [
+    "owners / from_port",
+    1
+   ],
+   [
+    "public_subnet_1 / public_subnet_2",
+    1
+   ],
+   [
+    "instance_type",
+    1
+   ],
+   [
+    "public_subnet_3 / public_subnet_2",
+    1
+   ],
+   [
+    "private_subnet_3 / public_subnet_2",
+    1
+   ],
+   [
+    "private_subnet_1",
+    1
+   ],
+   [
+    "private_subnet_3 / public_subnet_1",
+    1
+   ],
+   [
+    "private_subnet_3 / private_subnet_1",
+    1
+   ],
+   [
+    "from_port / desired_capacity",
+    1
+   ],
+   [
+    "public_subnet_2 / private_subnet_1",
+    1
+   ],
+   [
+    "min_size / to_port",
+    1
+   ],
+   [
+    "public_subnet_2 / private_subnet_3",
+    1
+   ],
+   [
+    "private_subnet_1 / public_subnet_3",
+    1
+   ],
+   [
+    "private_subnet_2 / public_subnet_3",
+    1
+   ],
+   [
+    "private_subnet_2 / private_subnet_3",
+    1
+   ],
+   [
+    "public_subnet_3 / public_subnet_1",
+    1
+   ],
+   [
+    "private_subnet_3 / private_subnet_2",
+    1
+   ],
+   [
+    "public_subnet_1 / private_subnet_2",
+    1
+   ],
+   [
+    "max_size / to_port",
+    1
+   ],
+   [
+    "min_size / from_port",
+    1
+   ],
+   [
+    "public_subnet_1 / private_subnet_3",
+    1
+   ],
+   [
+    "public_subnet_2 / public_subnet_1",
+    1
+   ],
+   [
+    "public_subnet_2",
+    1
+   ],
+   [
+    "public_subnet_1 / public_subnet_3",
+    1
+   ],
+   [
+    "private_subnet_1 / private_subnet_2",
+    1
+   ],
+   [
+    "to_port / desired_capacity",
+    1
+   ],
+   [
+    "max_size / from_port",
+    1
+   ],
+   [
+    "private_subnet_1 / public_subnet_2",
+    1
+   ],
+   [
+    "public_subnet_1",
+    1
+   ],
+   [
+    "haproxy_node_count",
+    1
+   ],
+   [
+    "haproxy_node_count / nodejs_node_count",
+    1
+   ],
+   [
+    "nodejs_node_count / nodejs_green_node_count",
+    1
+   ],
+   [
+    "allowed_inbound_cidr_blocks",
+    1
+   ],
+   [
+    "short_dc_name",
+    1
+   ],
+   [
+    "swap_size",
+    1
+   ],
+   [
+    "swap_size / memory",
+    1
+   ],
+   [
+    "swap_size / disk_size",
+    1
+   ],
+   [
+    "disk_size / memory",
+    1
+   ],
+   [
+    "external_volume_count / external_volume_sizes",
+    1
+   ],
+   [
+    "autoscaling_group_wait_for_capacity_timeout",
+    1
+   ],
+   [
+    "external_volume_sizes / external_volume_count",
+    1
+   ],
+   [
+    "num_suffix_digits",
+    1
+   ],
+   [
+    "subnet_ids_count",
+    1
+   ],
+   [
+    "rds_instance_count",
+    1
+   ],
+   [
+    "url",
+    1
+   ],
+   [
+    "max_nodes / min_size",
+    1
+   ],
+   [
+    "min_nodes / max_size",
+    1
+   ],
+   [
+    "min_nodes / max_nodes",
+    1
+   ],
+   [
+    "max_nodes / min_nodes",
+    1
+   ],
+   [
+    "to_port / matcher",
+    1
+   ],
+   [
+    "from_port / port",
+    1
+   ],
+   [
+    "from_port / matcher",
+    1
+   ],
+   [
+    "to_port / port",
+    1
+   ],
+   [
+    "protocol / rule_number",
+    1
+   ],
+   [
+    "rule_no / to_port",
+    1
+   ],
+   [
+    "protocol / to_port",
+    1
+   ],
+   [
+    "protocol / from_port",
+    1
+   ],
+   [
+    "from_port / protocol",
+    1
+   ],
+   [
+    "to_port / protocol",
+    1
+   ],
+   [
+    "rule_no / protocol",
+    1
+   ],
+   [
+    "rule_no / rule_number",
+    1
+   ],
+   [
+    "rule_no / from_port",
+    1
+   ],
+   [
+    "account",
+    1
+   ],
+   [
+    "spot_max_price",
+    1
+   ],
+   [
+    "xnat_cserv / default",
+    1
+   ],
+   [
+    "container / default",
+    1
+   ],
+   [
+    "xnat_web / default",
+    1
+   ],
+   [
+    "xnat_db / default",
+    1
+   ],
+   [
+    "app_mem / app_cpu",
+    1
+   ],
+   [
+    "app_mem / app_port_num",
+    1
+   ],
+   [
+    "app_alb_priority / app_instances_num",
+    1
+   ],
+   [
+    "app_cpu / app_instances_num",
+    1
+   ],
+   [
+    "app_port_num / app_cpu",
+    1
+   ],
+   [
+    "app_alb_priority / app_port_num",
+    1
+   ],
+   [
+    "app_cpu / app_alb_priority",
+    1
+   ],
+   [
+    "max_password_age / password_reuse_prevention",
+    1
+   ],
+   [
+    "app_instances_num / app_mem",
+    1
+   ],
+   [
+    "app_instances_num / app_cpu",
+    1
+   ],
+   [
+    "app_port_num / app_alb_priority",
+    1
+   ],
+   [
+    "app_mem / app_alb_priority",
+    1
+   ],
+   [
+    "app_mem / app_instances_num",
+    1
+   ],
+   [
+    "app_alb_priority / app_cpu",
+    1
+   ],
+   [
+    "app_alb_priority / app_mem",
+    1
+   ],
+   [
+    "app_cpu / app_mem",
+    1
+   ],
+   [
+    "app_port_num / app_instances_num",
+    1
+   ],
+   [
+    "password_reuse_prevention / max_password_age",
+    1
+   ],
+   [
+    "app_instances_num / app_alb_priority",
+    1
+   ],
+   [
+    "app_instances_num / app_port_num",
+    1
+   ],
+   [
+    "app_port_num / app_mem",
+    1
+   ],
+   [
+    "app_cpu / app_port_num",
+    1
+   ],
+   [
+    "task_cpu / container_port",
+    1
+   ],
+   [
+    "task_memory / container_port",
+    1
+   ],
+   [
+    "task_cpu / task_memory",
+    1
+   ],
+   [
+    "task_memory / task_cpu",
+    1
+   ],
+   [
+    "delay_seconds",
+    1
+   ],
+   [
+    "cooldown",
+    1
+   ],
+   [
+    "x / y",
+    1
+   ],
+   [
+    "height",
+    1
+   ],
+   [
+    "height / y",
+    1
+   ],
+   [
+    "min / y",
+    1
+   ],
+   [
+    "max / y",
+    1
+   ],
+   [
+    "task_count / autoscaling_max_count",
+    1
+   ],
+   [
+    "task_count",
+    1
+   ],
+   [
+    "public_subnet_id_1",
+    1
+   ],
+   [
+    "healthy_threshold / cookie_duration",
+    1
+   ],
+   [
+    "services_subnet_id_1",
+    1
+   ],
+   [
+    "subnet_id_1",
+    1
+   ],
+   [
+    "cookie_duration / port",
+    1
+   ],
+   [
+    "rds_subnet_id_1",
+    1
+   ],
+   [
+    "cookie_duration / timeout",
+    1
+   ],
+   [
+    "cookie_duration / matcher",
+    1
+   ],
+   [
+    "cookie_duration / healthy_threshold",
+    1
+   ],
+   [
+    "unhealthy_threshold / cookie_duration",
+    1
+   ],
+   [
+    "cookie_duration / unhealthy_threshold",
+    1
+   ],
+   [
+    "matcher / cookie_duration",
+    1
+   ],
+   [
+    "timeout / cookie_duration",
+    1
+   ],
+   [
+    "private_subnets",
+    1
+   ],
+   [
+    "default / min_size",
+    1
+   ],
+   [
+    "kube_node_vol_size / mysql_node_size",
+    1
+   ],
+   [
+    "default / desired_size",
+    1
+   ],
+   [
+    "default / disk_size",
+    1
+   ],
+   [
+    "kube_node_size / desired_size",
+    1
+   ],
+   [
+    "kube_node_vol_size / min_size",
+    1
+   ],
+   [
+    "kube_node_size / max_size",
+    1
+   ],
+   [
+    "kube_node_vol_size / desired_size",
+    1
+   ],
+   [
+    "kube_node_vol_size / max_size",
+    1
+   ],
+   [
+    "default / max_size",
+    1
+   ],
+   [
+    "mysql_node_size / desired_size",
+    1
+   ],
+   [
+    "mysql_node_size / max_size",
+    1
+   ],
+   [
+    "deregistration_delay / port",
+    1
+   ],
+   [
+    "cooldown / metric_interval_upper_bound",
+    1
+   ],
+   [
+    "metric_interval_lower_bound / cooldown",
+    1
+   ],
+   [
+    "metric_interval_upper_bound / cooldown",
+    1
+   ],
+   [
+    "cooldown / metric_interval_lower_bound",
+    1
+   ],
+   [
+    "vcpu / default",
+    1
+   ],
+   [
+    "cpu / memory_mb",
+    1
+   ],
+   [
+    "default / memory",
+    1
+   ],
+   [
+    "default / cpu",
+    1
+   ],
+   [
+    "cooldown_scale_up / min_cpu_threshold",
+    1
+   ],
+   [
+    "min_capacity / cooldown_scale_up",
+    1
+   ],
+   [
+    "cooldown_scale_down / min_capacity",
+    1
+   ],
+   [
+    "cooldown_scale_down / min_cpu_threshold",
+    1
+   ],
+   [
+    "max_capacity / min_cpu_period",
+    1
+   ],
+   [
+    "min_capacity / max_cpu_period",
+    1
+   ],
+   [
+    "cooldown_scale_up / min_capacity",
+    1
+   ],
+   [
+    "cooldown_scale_down / max_capacity",
+    1
+   ],
+   [
+    "max_capacity / min_cpu_evaluation_period",
+    1
+   ],
+   [
+    "min_capacity / cooldown_scale_down",
+    1
+   ],
+   [
+    "max_capacity / cooldown_scale_down",
+    1
+   ],
+   [
+    "max_capacity / max_cpu_evaluation_period",
+    1
+   ],
+   [
+    "max_capacity / min_cpu_threshold",
+    1
+   ],
+   [
+    "cooldown_scale_down / max_cpu_evaluation_period",
+    1
+   ],
+   [
+    "cooldown_scale_down / max_cpu_period",
+    1
+   ],
+   [
+    "min_capacity / max_cpu_threshold",
+    1
+   ],
+   [
+    "max_capacity / cooldown_scale_up",
+    1
+   ],
+   [
+    "cooldown_scale_down / min_cpu_evaluation_period",
+    1
+   ],
+   [
+    "min_capacity / min_cpu_period",
+    1
+   ],
+   [
+    "cooldown_scale_up / max_capacity",
+    1
+   ],
+   [
+    "cooldown_scale_up / cooldown_scale_down",
+    1
+   ],
+   [
+    "cooldown_scale_up / max_cpu_evaluation_period",
+    1
+   ],
+   [
+    "cooldown_scale_down / cooldown_scale_up",
+    1
+   ],
+   [
+    "cooldown_scale_down / max_cpu_threshold",
+    1
+   ],
+   [
+    "min_capacity / max_cpu_evaluation_period",
+    1
+   ],
+   [
+    "cooldown_scale_up / min_cpu_evaluation_period",
+    1
+   ],
+   [
+    "cooldown_scale_down / min_cpu_period",
+    1
+   ],
+   [
+    "cooldown_scale_up / max_cpu_threshold",
+    1
+   ],
+   [
+    "min_capacity / min_cpu_threshold",
+    1
+   ],
+   [
+    "max_capacity / max_cpu_period",
+    1
+   ],
+   [
+    "max_capacity / max_cpu_threshold",
+    1
+   ],
+   [
+    "min_capacity / min_cpu_evaluation_period",
+    1
+   ],
+   [
+    "min_task_count / max_capacity",
+    1
+   ],
+   [
+    "max_task_count / cooldown_scale_up",
+    1
+   ],
+   [
+    "min_task_count / min_capacity",
+    1
+   ],
+   [
+    "max_task_count / cooldown_scale_down",
+    1
+   ],
+   [
+    "min_task_count / cooldown_scale_down",
+    1
+   ],
+   [
+    "min_task_count / cooldown_scale_up",
+    1
+   ],
+   [
+    "max_task_count / max_capacity",
+    1
+   ],
+   [
+    "capacity_providers",
+    1
+   ],
+   [
+    "container_ingress_ports",
+    1
+   ],
+   [
+    "cpu / container_ingress_ports",
+    1
+   ],
+   [
+    "memory / container_ingress_ports",
+    1
+   ],
+   [
+    "proxyingressport / cpu",
+    1
+   ],
+   [
+    "proxyegressport / memory",
+    1
+   ],
+   [
+    "proxyegressport / cpu",
+    1
+   ],
+   [
+    "appports / containerport",
+    1
+   ],
+   [
+    "memory / hostport",
+    1
+   ],
+   [
+    "cpu / hostport",
+    1
+   ],
+   [
+    "ignoreduid / cpu",
+    1
+   ],
+   [
+    "ignoreduid / memory",
+    1
+   ],
+   [
+    "proxyingressport / memory",
+    1
+   ],
+   [
+    "appports / hostport",
+    1
+   ],
+   [
+    "appports / cpu",
+    1
+   ],
+   [
+    "appports / memory",
+    1
+   ],
+   [
+    "desired_count / to_port",
+    1
+   ],
+   [
+    "desired_count / from_port",
+    1
+   ],
+   [
+    "container_ingress_port / cpu",
+    1
+   ],
+   [
+    "container_ingress_port / to_port",
+    1
+   ],
+   [
+    "container_ingress_port / timeout",
+    1
+   ],
+   [
+    "container_ingress_port / port",
+    1
+   ],
+   [
+    "container_ingress_port / from_port",
+    1
+   ],
+   [
+    "desired_count / interval",
+    1
+   ],
+   [
+    "container_ingress_port / interval",
+    1
+   ],
+   [
+    "desired_count / port",
+    1
+   ],
+   [
+    "container_ingress_port / memory",
+    1
+   ],
+   [
+    "desired_count / timeout",
+    1
+   ],
+   [
+    "desired_count / container_ingress_port",
+    1
+   ],
+   [
+    "sockets / memory",
+    1
+   ],
+   [
+    "memory / sockets",
+    1
+   ],
+   [
+    "cores / sockets",
+    1
+   ],
+   [
+    "sockets / cores",
+    1
+   ],
+   [
+    "bridge",
+    1
+   ],
+   [
+    "cores",
+    1
+   ],
+   [
+    "deregistration_delay",
+    1
+   ],
+   [
+    "proxy_port",
+    1
+   ],
+   [
+    "nlb_port / proxy_port",
+    1
+   ],
+   [
+    "nlb_port",
+    1
+   ],
+   [
+    "proxy_port / nlb_port",
+    1
+   ],
+   [
+    "chart",
+    1
+   ],
+   [
+    "desired_capacity / max_cluster_capacity",
+    1
+   ],
+   [
+    "error_message",
+    1
+   ],
+   [
+    "bamboo_db_allocated_storage / jira_db_major_engine_version",
+    1
+   ],
+   [
+    "bamboo_db_allocated_storage / jira_db_iops",
+    1
+   ],
+   [
+    "bamboo_db_allocated_storage / bamboo_db_iops",
+    1
+   ],
+   [
+    "bamboo_db_allocated_storage / bamboo_db_major_engine_version",
+    1
+   ],
+   [
+    "bamboo_db_iops / bamboo_db_major_engine_version",
+    1
+   ],
+   [
+    "bamboo_db_iops / bamboo_db_allocated_storage",
+    1
+   ],
+   [
+    "bamboo_db_iops / jira_db_allocated_storage",
+    1
+   ],
+   [
+    "bamboo_db_iops / jira_db_major_engine_version",
+    1
+   ],
+   [
+    "bamboo_db_allocated_storage / jira_cpu",
+    1
+   ],
+   [
+    "bamboo_db_iops / jira_cpu",
+    1
+   ],
+   [
+    "create_duration",
+    1
+   ],
+   [
+    "container_port / termination_grace_period_seconds",
+    1
+   ],
+   [
+    "termination_grace_period_seconds / container_port",
+    1
+   ],
+   [
+    "host_port / termination_grace_period_seconds",
+    1
+   ],
+   [
+    "container_port / host_port",
+    1
+   ],
+   [
+    "host_port / container_port",
+    1
+   ],
+   [
+    "termination_grace_period_seconds / host_port",
+    1
+   ],
+   [
+    "port / generation",
+    1
+   ],
+   [
+    "port / termination_grace_period_seconds",
+    1
+   ],
+   [
+    "port / host_port",
+    1
+   ],
+   [
+    "task_cpu / desired_count",
+    1
+   ],
+   [
+    "key_name",
+    1
+   ],
+   [
+    "ec2_disk_size / ec2_asg_min",
+    1
+   ],
+   [
+    "ec2_disk_size / ec2_asg_max",
+    1
+   ],
+   [
+    "ec2_asg_min / ec2_disk_size",
+    1
+   ],
+   [
+    "ec2_asg_max / ec2_disk_size",
+    1
+   ],
+   [
+    "max_count / max_pods",
+    1
+   ],
+   [
+    "max_pods / max_count",
+    1
+   ],
+   [
+    "max_pods",
+    1
+   ],
+   [
+    "max_count",
+    1
+   ],
+   [
+    "timeout / length",
+    1
+   ],
+   [
+    "memory_size / length",
+    1
+   ],
+   [
+    "target_group_port / vol_size",
+    1
+   ],
+   [
+    "target_group_port",
+    1
+   ],
+   [
+    "db_engine_version",
+    1
+   ],
+   [
+    "db_storage",
+    1
+   ],
+   [
+    "image_type",
+    1
+   ],
+   [
+    "requirement_list",
+    1
+   ],
+   [
+    "l5_map",
+    1
+   ],
+   [
+    "cpu",
+    1
+   ],
+   [
+    "l3_map",
+    1
+   ],
+   [
+    "health_check_grace_period_seconds / memory",
+    1
+   ],
+   [
+    "container_port / memory",
+    1
+   ],
+   [
+    "max_capacity / desired_count",
+    1
+   ],
+   [
+    "container_port / desired_count",
+    1
+   ],
+   [
+    "cpu_utilization_target_value / cpu",
+    1
+   ],
+   [
+    "container_port / cpu",
+    1
+   ],
+   [
+    "cpu_utilization_target_value / memory",
+    1
+   ],
+   [
+    "min_capacity / cpu",
+    1
+   ],
+   [
+    "cpu_utilization_target_value / desired_count",
+    1
+   ],
+   [
+    "max_capacity / cpu",
+    1
+   ],
+   [
+    "health_check_grace_period_seconds / cpu",
+    1
+   ],
+   [
+    "min_capacity / memory",
+    1
+   ],
+   [
+    "max_capacity / memory",
+    1
+   ],
+   [
+    "metric_name",
+    1
+   ],
+   [
+    "minimum_protocol_version",
+    1
+   ],
+   [
+    "node_number / azure_az",
+    1
+   ],
+   [
+    "update_domain / disk_size",
+    1
+   ],
+   [
+    "fault_domain / disk_size",
+    1
+   ],
+   [
+    "update_domain / azure_az",
+    1
+   ],
+   [
+    "node_number / disk_size",
+    1
+   ],
+   [
+    "fault_domain / azure_az",
+    1
+   ],
+   [
+    "disk_size / fault_domain",
+    1
+   ],
+   [
+    "azure_az / node_number",
+    1
+   ],
+   [
+    "azure_az / fault_domain",
+    1
+   ],
+   [
+    "disk_size / update_domain",
+    1
+   ],
+   [
+    "disk_size / node_number",
+    1
+   ],
+   [
+    "azure_az / update_domain",
+    1
+   ],
+   [
+    "ui_cpu / ui_memory",
+    1
+   ],
+   [
+    "api_cpu / api_memory",
+    1
+   ],
+   [
+    "ui_memory / ui_cpu",
+    1
+   ],
+   [
+    "lambda_memory / lambda_timeout",
+    1
+   ],
+   [
+    "lambda_timeout / lambda_memory",
+    1
+   ],
+   [
+    "api_memory / api_cpu",
+    1
+   ],
+   [
+    "tasks_timeout / lambda_memory",
+    1
+   ],
+   [
+    "tasks_memory / lambda_timeout",
+    1
+   ],
+   [
+    "realm",
+    1
+   ],
+   [
+    "domain",
+    1
+   ],
+   [
+    "hostname",
+    1
+   ],
+   [
+    "scope",
+    1
+   ],
+   [
+    "runners_off_peak_idle_count / runners_machine_off_peak_idle_time",
+    1
+   ],
+   [
+    "runners_off_peak_idle_time / runners_machine_off_peak_idle_count",
+    1
+   ],
+   [
+    "on_demand_base_capacity / on_demand_percentage_above_base_capacity",
+    1
+   ],
+   [
+    "capacity_rebalance",
+    1
+   ],
+   [
+    "rest_proxy / kafka_connect",
+    1
+   ],
+   [
+    "rest_proxy / bastion_server",
+    1
+   ],
+   [
+    "kafka_connect / control_center",
+    1
+   ],
+   [
+    "kafka_connect",
+    1
+   ],
+   [
+    "kafka_connect / rest_proxy",
+    1
+   ],
+   [
+    "kafka_connect / bastion_server",
+    1
+   ],
+   [
+    "rest_proxy / control_center",
+    1
+   ],
+   [
+    "kafka_connect / ksql_server",
+    1
+   ],
+   [
+    "rest_proxy",
+    1
+   ],
+   [
+    "rest_proxy / ksql_server",
+    1
+   ],
+   [
+    "bastion_server",
+    1
+   ],
+   [
+    "size / port",
+    1
+   ],
+   [
+    "horizontalautoscalingmaxreplicas",
+    1
+   ],
+   [
+    "rsa_bits / max",
+    1
+   ],
+   [
+    "rsa_bits / min",
+    1
+   ],
+   [
+    "ttlsecondsafterempty",
+    1
+   ],
+   [
+    "ttlsecondsuntilexpired",
+    1
+   ],
+   [
+    "mode",
+    1
+   ],
+   [
+    "tectonic_master_count / tectonic_etcd_count",
+    1
+   ],
+   [
+    "tectonic_etcd_count / tectonic_worker_count",
+    1
+   ],
+   [
+    "tectonic_etcd_count / tectonic_master_count",
+    1
+   ],
+   [
+    "tectonic_worker_count / tectonic_etcd_count",
+    1
+   ],
+   [
+    "tectonic_etcd_count",
+    1
+   ],
+   [
+    "tectonic_azure_worker_storage_account_type",
+    1
+   ],
+   [
+    "tectonic_azure_etcd_storage_account_type",
+    1
+   ],
+   [
+    "tectonic_worker_count",
+    1
+   ],
+   [
+    "tectonic_azure_master_storage_account_type",
+    1
+   ],
+   [
+    "ttl / healthy_threshold",
+    1
+   ],
+   [
+    "ttl / timeout",
+    1
+   ],
+   [
+    "ttl / unhealthy_threshold",
+    1
+   ],
+   [
+    "ttl / to_port",
+    1
+   ],
+   [
+    "ttl / from_port",
+    1
+   ],
+   [
+    "ttl / interval",
+    1
+   ],
+   [
+    "ttl / port",
+    1
+   ],
+   [
+    "initial_delay_seconds / period_seconds",
+    1
+   ],
+   [
+    "initial_delay_seconds / success_threshold",
+    1
+   ],
+   [
+    "period_seconds / initial_delay_seconds",
+    1
+   ],
+   [
+    "failure_threshold / initial_delay_seconds",
+    1
+   ],
+   [
+    "success_threshold / period_seconds",
+    1
+   ],
+   [
+    "period_seconds / replicas",
+    1
+   ],
+   [
+    "success_threshold / failure_threshold",
+    1
+   ],
+   [
+    "failure_threshold / replicas",
+    1
+   ],
+   [
+    "success_threshold / initial_delay_seconds",
+    1
+   ],
+   [
+    "failure_threshold / success_threshold",
+    1
+   ],
+   [
+    "period_seconds / success_threshold",
+    1
+   ],
+   [
+    "initial_delay_seconds / failure_threshold",
+    1
+   ],
+   [
+    "initial_delay_seconds / replicas",
+    1
+   ],
+   [
+    "value / validity_period_hours",
+    1
+   ],
+   [
+    "availability_zone_count",
+    1
+   ],
+   [
+    "default_ttl",
+    1
+   ],
+   [
+    "ttl",
+    1
+   ],
+   [
+    "max_ttl",
+    1
+   ],
+   [
+    "maxreceivecount",
+    1
+   ],
+   [
+    "visibility_timeout_seconds",
+    1
+   ],
+   [
+    "message_retention_seconds",
+    1
+   ],
+   [
+    "receive_wait_time_seconds",
+    1
+   ],
+   [
+    "miner_count / masternode_count",
+    1
+   ],
+   [
+    "masternode_count / miner_count",
+    1
+   ],
+   [
+    "masternode_count / node_count",
+    1
+   ],
+   [
+    "miner_count",
+    1
+   ],
+   [
+    "node_count / masternode_count",
+    1
+   ],
+   [
+    "miner_count / node_count",
+    1
+   ],
+   [
+    "interval / container_port",
+    1
+   ],
+   [
+    "timeout / container_port",
+    1
+   ],
+   [
+    "unhealthy_threshold / container_port",
+    1
+   ],
+   [
+    "healthy_threshold / desired_count",
+    1
+   ],
+   [
+    "interval / desired_count",
+    1
+   ],
+   [
+    "timeout / desired_count",
+    1
+   ],
+   [
+    "unhealthy_threshold / desired_count",
+    1
+   ],
+   [
+    "healthy_threshold / container_port",
+    1
+   ],
+   [
+    "datapoints_to_alarm / evaluation_periods",
+    1
+   ],
+   [
+    "datapoints_to_alarm",
+    1
+   ],
+   [
+    "evaluation_periods / datapoints_to_alarm",
+    1
+   ],
+   [
+    "expression",
+    1
+   ],
+   [
+    "count / allocated_storage",
+    1
+   ],
+   [
+    "cpu / default",
+    1
+   ],
+   [
+    "hostport / default",
+    1
+   ],
+   [
+    "containerport / default",
+    1
+   ],
+   [
+    "memory / default",
+    1
+   ],
+   [
+    "allocated_storage / max_capacity",
+    1
+   ],
+   [
+    "allocated_storage / seconds_until_auto_pause",
+    1
+   ],
+   [
+    "allocated_storage / min_capacity",
+    1
+   ],
+   [
+    "lab",
+    1
+   ],
+   [
+    "staging",
+    1
+   ],
+   [
+    "allocated_storage / cloudwatch_log_group_retention_in_days",
+    1
+   ],
+   [
+    "max_allocated_storage / cloudwatch_log_group_retention_in_days",
+    1
+   ],
+   [
+    "port / performance_insights_retention_period",
+    1
+   ],
+   [
+    "performance_insights_retention_period / port",
+    1
+   ],
+   [
+    "max_allocated_storage",
+    1
+   ],
+   [
+    "max_allocated_storage / port",
+    1
+   ],
+   [
+    "enhanced_monitoring_interval",
+    1
+   ],
+   [
+    "max_connections_percent / max_idle_connections_percent",
+    1
+   ],
+   [
+    "max_idle_connections_percent / max_connections_percent",
+    1
+   ],
+   [
+    "cluster_auto_scaling_max_node_count",
+    1
+   ],
+   [
+    "cluster_auto_scaling_min_node_count / cluster_auto_scaling_max_node_count",
+    1
+   ],
+   [
+    "cluster_auto_scaling_min_node_count",
+    1
+   ],
+   [
+    "cluster_auto_scaling_max_node_count / cluster_auto_scaling_min_node_count",
+    1
+   ],
+   [
+    "node_subnet_cidr",
+    1
+   ],
+   [
+    "vnet_cidr",
+    1
+   ],
+   [
+    "mgmt_subnet_cidr",
+    1
+   ],
+   [
+    "pod_subnet_cidr",
+    1
+   ],
+   [
+    "max_unready_nodes / max_unready_percentage",
+    1
+   ],
+   [
+    "node_count",
+    1
+   ],
+   [
+    "max_unready_nodes / empty_bulk_delete_max",
+    1
+   ],
+   [
+    "max_unready_nodes / max_graceful_termination_sec",
+    1
+   ],
+   [
+    "production / development",
+    1
+   ],
+   [
+    "production / qa",
+    1
+   ],
+   [
+    "cron_20_00_saturdays",
+    1
+   ],
+   [
+    "recurrence",
+    1
+   ],
+   [
+    "cron_03_00_saturdays",
+    1
+   ],
+   [
+    "vcpus / memory",
+    1
+   ],
+   [
+    "vcpus / hardlimit",
+    1
+   ],
+   [
+    "vcpus / softlimit",
+    1
+   ],
+   [
+    "vcpus",
+    1
+   ],
+   [
+    "integration / qa",
+    1
+   ],
+   [
+    "qa / integration",
+    1
+   ],
+   [
+    "integration / development",
+    1
+   ],
+   [
+    "development / production",
+    1
+   ],
+   [
+    "qa / production",
+    1
+   ],
+   [
+    "development / integration",
+    1
+   ],
+   [
+    "https",
+    1
+   ],
+   [
+    "memory / retries",
+    1
+   ],
+   [
+    "retries / memory",
+    1
+   ],
+   [
+    "subnet_2_cidr",
+    1
+   ],
+   [
+    "vpc_cidr_block",
+    1
+   ],
+   [
+    "subnet_1_cidr",
+    1
+   ],
+   [
+    "file_mode / directory_mode",
+    1
+   ],
+   [
+    "directory_mode / file_mode",
+    1
+   ],
+   [
+    "vpn_dhcp_end / vpn_dhcp_start",
+    1
+   ],
+   [
+    "vpn_dhcp_start / vpn_admin_port",
+    1
+   ],
+   [
+    "vpn_dhcp_end / log_retention_days",
+    1
+   ],
+   [
+    "vpn_dhcp_end / vpn_admin_port",
+    1
+   ],
+   [
+    "vpn_dhcp_start / log_retention_days",
+    1
+   ],
+   [
+    "vpn_dhcp_start / vpn_dhcp_end",
+    1
+   ],
+   [
+    "log_retention_days",
+    1
+   ],
+   [
+    "vpc_azs_max / terraform_managed",
+    1
+   ],
+   [
+    "api_node_count",
+    1
+   ],
+   [
+    "hour_of_day",
+    1
+   ],
+   [
+    "label",
+    1
+   ],
+   [
+    "engine_id",
+    1
+   ],
+   [
+    "min_healthy_percentage",
+    1
+   ],
+   [
+    "min_healthy_percentage / instance_warmup",
+    1
+   ],
+   [
+    "ami_owner / eks_account_id",
+    1
+   ],
+   [
+    "owners / byte_length",
+    1
+   ],
+   [
+    "allocated_storage / min_healthy_percentage",
+    1
+   ],
+   [
+    "private_ip",
+    1
+   ],
+   [
+    "targeted_client_count / client_count",
+    1
+   ],
+   [
+    "server_count / targeted_client_count",
+    1
+   ],
+   [
+    "targeted_client_count / server_count",
+    1
+   ],
+   [
+    "client_count / targeted_client_count",
+    1
+   ],
+   [
+    "client_count",
+    1
+   ],
+   [
+    "db_subnet_c_cidr",
+    1
+   ],
+   [
+    "public_subnet_c_cidr",
+    1
+   ],
+   [
+    "public_subnet_b_cidr",
+    1
+   ],
+   [
+    "private_subnet_b_cidr",
+    1
+   ],
+   [
+    "db_subnet_b_cidr",
+    1
+   ],
+   [
+    "private_subnet_c_cidr",
+    1
+   ],
+   [
+    "desired / max",
+    1
+   ],
+   [
+    "desired / min",
+    1
+   ],
+   [
+    "min",
+    1
+   ],
+   [
+    "max / desired",
+    1
+   ],
+   [
+    "max",
+    1
+   ],
+   [
+    "min / desired",
+    1
+   ],
+   [
+    "memory_pct / container_max_count",
+    1
+   ],
+   [
+    "request_count / memory_pct",
+    1
+   ],
+   [
+    "memory_pct / request_count",
+    1
+   ],
+   [
+    "cpu_pct / container_max_count",
+    1
+   ],
+   [
+    "cpu_pct / request_count",
+    1
+   ],
+   [
+    "request_count / cpu_pct",
+    1
+   ],
+   [
+    "cpu_pct / container_min_count",
+    1
+   ],
+   [
+    "request_count / container_max_count",
+    1
+   ],
+   [
+    "request_count / container_min_count",
+    1
+   ],
+   [
+    "memory_pct / container_min_count",
+    1
+   ],
+   [
+    "role_definition_name",
+    1
+   ],
+   [
+    "provisioned_iops / disk_size",
+    1
+   ],
+   [
+    "throughput / provisioned_iops",
+    1
+   ],
+   [
+    "throughput / disk_size",
+    1
+   ],
+   [
+    "provisioned_iops / throughput",
+    1
+   ],
+   [
+    "disk_size / provisioned_iops",
+    1
+   ],
+   [
+    "cpu / user",
+    1
+   ],
+   [
+    "memory / user",
+    1
+   ],
+   [
+    "cidr_subnet_c2",
+    1
+   ],
+   [
+    "default_cooldown / desired_capacity",
+    1
+   ],
+   [
+    "default_cooldown / max_size",
+    1
+   ],
+   [
+    "default_cooldown / min_size",
+    1
+   ],
+   [
+    "building_registry_version",
+    1
+   ],
+   [
+    "api_anonymous_rate_limit_per_5min",
+    1
+   ],
+   [
+    "organisation_registry_version",
+    1
+   ],
+   [
+    "address_registry_version",
+    1
+   ],
+   [
+    "elasticsearch_version",
+    1
+   ],
+   [
+    "site_image",
+    1
+   ],
+   [
+    "sql_performance_insights_retention_period",
+    1
+   ],
+   [
+    "api_image",
+    1
+   ],
+   [
+    "api_version",
+    1
+   ],
+   [
+    "sql_backup_retention_period",
+    1
+   ],
+   [
+    "orafin_image",
+    1
+   ],
+   [
+    "ui_image",
+    1
+   ],
+   [
+    "replicas / max_instances",
+    1
+   ],
+   [
+    "api_replicas / api_max_instances",
+    1
+   ],
+   [
+    "elasticsearch_data_cluster_size / elasticsearch_master_cluster_size",
+    1
+   ],
+   [
+    "elasticsearch_master_cluster_size / elasticsearch_data_cluster_size",
+    1
+   ],
+   [
+    "port_range",
+    1
+   ],
+   [
+    "replicas / cpu",
+    1
+   ],
+   [
+    "replicas / memory",
+    1
+   ],
+   [
+    "filename",
+    1
+   ],
+   [
+    "sap_hana_backup_size",
+    1
+   ],
+   [
+    "hana_disk_size / vcpu",
+    1
+   ],
+   [
+    "vcpu / hana_disk_size",
+    1
+   ],
+   [
+    "memory / hana_disk_size",
+    1
+   ],
+   [
+    "hana_disk_size / memory",
+    1
+   ],
+   [
+    "count / hana_disk_size",
+    1
+   ],
+   [
+    "hana_disk_size / count",
+    1
+   ],
+   [
+    "host_ips",
+    1
+   ],
+   [
+    "volume_size",
+    1
+   ],
+   [
+    "spot",
+    1
+   ],
+   [
+    "name_regex",
+    1
+   ],
+   [
+    "max_history / timeout",
+    1
+   ],
+   [
+    "disk_size / volume_size",
+    1
+   ],
+   [
+    "disk_size / iops",
+    1
+   ],
+   [
+    "disk_size / max_unavailable",
+    1
+   ],
+   [
+    "max_unavailable / max_size",
+    1
+   ],
+   [
+    "max_size / max_unavailable",
+    1
+   ],
+   [
+    "max_unavailable / disk_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_max_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / desired_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "spot_min_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "spot_min_size / disk_size",
+    1
+   ],
+   [
+    "on_demand_desired_size / min_size",
+    1
+   ],
+   [
+    "on_demand_max_size / disk_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / desired_size",
+    1
+   ],
+   [
+    "spot_min_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "spot_max_size / max_size",
+    1
+   ],
+   [
+    "spot_max_size / min_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / disk_size",
+    1
+   ],
+   [
+    "on_demand_max_size / desired_size",
+    1
+   ],
+   [
+    "on_demand_disk_size / desired_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / disk_size",
+    1
+   ],
+   [
+    "on_demand_min_size / min_size",
+    1
+   ],
+   [
+    "spot_min_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "spot_max_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / max_unavailable",
+    1
+   ],
+   [
+    "on_demand_max_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / max_size",
+    1
+   ],
+   [
+    "on_demand_min_size / disk_size",
+    1
+   ],
+   [
+    "spot_max_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "on_demand_min_size / desired_size",
+    1
+   ],
+   [
+    "spot_min_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / min_size",
+    1
+   ],
+   [
+    "spot_min_size / min_size",
+    1
+   ],
+   [
+    "spot_desired_size / disk_size",
+    1
+   ],
+   [
+    "spot_desired_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / min_size",
+    1
+   ],
+   [
+    "spot_min_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "on_demand_max_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / min_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "spot_max_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "on_demand_desired_size / disk_size",
+    1
+   ],
+   [
+    "on_demand_max_size / min_size",
+    1
+   ],
+   [
+    "spot_max_size / disk_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "spot_desired_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "on_demand_desired_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / self_managed_node_volume_size",
+    1
+   ],
+   [
+    "spot_desired_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_max_size / max_size",
+    1
+   ],
+   [
+    "spot_min_size / desired_size",
+    1
+   ],
+   [
+    "bottlerocket_max_size / desired_size",
+    1
+   ],
+   [
+    "spot_max_size / desired_size",
+    1
+   ],
+   [
+    "on_demand_disk_size / max_size",
+    1
+   ],
+   [
+    "on_demand_desired_size / max_unavailable",
+    1
+   ],
+   [
+    "spot_desired_size / min_size",
+    1
+   ],
+   [
+    "on_demand_min_size / max_size",
+    1
+   ],
+   [
+    "spot_max_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_max_size / min_size",
+    1
+   ],
+   [
+    "on_demand_disk_size / disk_size",
+    1
+   ],
+   [
+    "spot_desired_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "spot_desired_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "on_demand_disk_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / disk_size",
+    1
+   ],
+   [
+    "on_demand_desired_size / desired_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / self_managed_node_desired_size",
+    1
+   ],
+   [
+    "spot_max_size / self_managed_node_min_size",
+    1
+   ],
+   [
+    "spot_desired_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "spot_min_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_min_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / desired_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / disk_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / self_managed_node_max_size",
+    1
+   ],
+   [
+    "on_demand_min_size / max_unavailable",
+    1
+   ],
+   [
+    "bottlerocket_desired_size / max_size",
+    1
+   ],
+   [
+    "bottlerocket_min_size / max_unavailable",
+    1
+   ],
+   [
+    "on_demand_disk_size / min_size",
+    1
+   ],
+   [
+    "bottlerocket_disk_size / max_unavailable",
+    1
+   ],
+   [
+    "spot_desired_size / desired_size",
+    1
+   ],
+   [
+    "prometheus_helm_chart_version",
+    1
+   ],
+   [
+    "extra_disk_size",
+    1
+   ],
+   [
+    "port / number_cache_clusters",
+    1
+   ],
+   [
+    "num_cache_nodes / number_cache_clusters",
+    1
+   ],
+   [
+    "subnet_ip",
+    1
+   ],
+   [
+    "asg_desired_capacity / min_size",
+    1
+   ],
+   [
+    "asg_desired_capacity / max_size",
+    1
+   ],
+   [
+    "asg_desired_capacity / desired_size",
+    1
+   ],
+   [
+    "aline_cidr",
+    1
+   ],
+   [
+    "us_east_1a / default",
+    1
+   ],
+   [
+    "subnet_cidr_bits / aline_cidr_bits",
+    1
+   ],
+   [
+    "us_east_1b / default",
+    1
+   ],
+   [
+    "subnet_cidr_bits / aline_az_count",
+    1
+   ],
+   [
+    "azs",
+    1
+   ],
+   [
+    "replica_count / allocated_storage",
+    1
+   ],
+   [
+    "allocated_storage / to_port",
+    1
+   ],
+   [
+    "allocated_storage / from_port",
+    1
+   ],
+   [
+    "scale_in_cooldown / target_value",
+    1
+   ],
+   [
+    "target_value / scale_in_cooldown",
+    1
+   ],
+   [
+    "desired_task_count / max_capacity",
+    1
+   ],
+   [
+    "desired_min_capacity / max_capacity",
+    1
+   ],
+   [
+    "desired_max_capacity / min_capacity",
+    1
+   ],
+   [
+    "desired_max_capacity / desired_task_count",
+    1
+   ],
+   [
+    "container_port / cooldown",
+    1
+   ],
+   [
+    "desired_task_count / deployment_minimum_healthy_percent",
+    1
+   ],
+   [
+    "desired_task_count / observation_period",
+    1
+   ],
+   [
+    "desired_task_count / threshold",
+    1
+   ],
+   [
+    "container_port / evaluation_periods",
+    1
+   ],
+   [
+    "container_port / desired_max_capacity",
+    1
+   ],
+   [
+    "container_port / scaling_adjustment",
+    1
+   ],
+   [
+    "container_port / desired_task_count",
+    1
+   ],
+   [
+    "container_port / deployment_minimum_healthy_percent",
+    1
+   ],
+   [
+    "desired_task_count / container_port",
+    1
+   ],
+   [
+    "desired_task_count / cooldown",
+    1
+   ],
+   [
+    "container_port / threshold",
+    1
+   ],
+   [
+    "desired_task_count / evaluation_periods",
+    1
+   ],
+   [
+    "container_port / desired_min_capacity",
+    1
+   ],
+   [
+    "desired_task_count / deployment_maximum_percent",
+    1
+   ],
+   [
+    "container_port / deployment_maximum_percent",
+    1
+   ],
+   [
+    "desired_task_count / desired_max_capacity",
+    1
+   ],
+   [
+    "desired_task_count / scaling_adjustment",
+    1
+   ],
+   [
+    "container_port / observation_period",
+    1
+   ],
+   [
+    "desired_task_count",
+    1
+   ],
+   [
+    "desired_count / container_port",
+    1
+   ],
+   [
+    "interval / from_port",
+    1
+   ],
+   [
+    "timeout / from_port",
+    1
+   ],
+   [
+    "unhealthy_threshold / to_port",
+    1
+   ],
+   [
+    "healthy_threshold / from_port",
+    1
+   ],
+   [
+    "status_code / from_port",
+    1
+   ],
+   [
+    "interval / to_port",
+    1
+   ],
+   [
+    "unhealthy_threshold / from_port",
+    1
+   ],
+   [
+    "status_code / to_port",
+    1
+   ],
+   [
+    "healthy_threshold / to_port",
+    1
+   ],
+   [
+    "timeout / to_port",
+    1
+   ],
+   [
+    "desiredcapacity",
+    1
+   ],
+   [
+    "desiredcapacity / statuscode",
+    1
+   ],
+   [
+    "minsize / statuscode",
+    1
+   ],
+   [
+    "statuscode / desiredcapacity",
+    1
+   ],
+   [
+    "maxsize / statuscode",
+    1
+   ],
+   [
+    "statuscode / maxsize",
+    1
+   ],
+   [
+    "statuscode / minsize",
+    1
+   ],
+   [
+    "disk_size_gb",
+    1
+   ],
+   [
+    "minimum",
+    1
+   ],
+   [
+    "maximum",
+    1
+   ],
+   [
+    "f_size",
+    1
+   ],
+   [
+    "alarm_description",
+    1
+   ],
+   [
+    "admin_root_size",
+    1
+   ],
+   [
+    "automatic_backup_retention_days / storage_capacity",
+    1
+   ],
+   [
+    "throughput_capacity / storage_capacity",
+    1
+   ],
+   [
+    "automatic_backup_retention_days / throughput_capacity",
+    1
+   ],
+   [
+    "storage_capacity / throughput_capacity",
+    1
+   ],
+   [
+    "storage_capacity / automatic_backup_retention_days",
+    1
+   ],
+   [
+    "throughput_capacity / automatic_backup_retention_days",
+    1
+   ],
+   [
+    "memory",
+    1
+   ],
+   [
+    "healthy_threshold / cooldown",
+    1
+   ],
+   [
+    "timeout / health_check_grace_period",
+    1
+   ],
+   [
+    "unhealthy_threshold / cooldown",
+    1
+   ],
+   [
+    "scaling_adjustment / max_size",
+    1
+   ],
+   [
+    "healthy_threshold / period",
+    1
+   ],
+   [
+    "port / threshold",
+    1
+   ],
+   [
+    "healthy_threshold / min_size",
+    1
+   ],
+   [
+    "unhealthy_threshold / scaling_adjustment",
+    1
+   ],
+   [
+    "max_size / healthy_threshold",
+    1
+   ],
+   [
+    "min_size / interval",
+    1
+   ],
+   [
+    "scaling_adjustment / interval",
+    1
+   ],
+   [
+    "threshold / timeout",
+    1
+   ],
+   [
+    "threshold / cooldown",
+    1
+   ],
+   [
+    "health_check_grace_period / period",
+    1
+   ],
+   [
+    "evaluation_periods / healthy_threshold",
+    1
+   ],
+   [
+    "port / evaluation_periods",
+    1
+   ],
+   [
+    "evaluation_periods / health_check_grace_period",
+    1
+   ],
+   [
+    "scaling_adjustment / threshold",
+    1
+   ],
+   [
+    "threshold / max_size",
+    1
+   ],
+   [
+    "threshold / health_check_grace_period",
+    1
+   ],
+   [
+    "timeout / max_size",
+    1
+   ],
+   [
+    "threshold / interval",
+    1
+   ],
+   [
+    "healthy_threshold / max_size",
+    1
+   ],
+   [
+    "health_check_grace_period / port",
+    1
+   ],
+   [
+    "min_size / port",
+    1
+   ],
+   [
+    "health_check_grace_period / interval",
+    1
+   ],
+   [
+    "min_size / cooldown",
+    1
+   ],
+   [
+    "period / healthy_threshold",
+    1
+   ],
+   [
+    "threshold / scaling_adjustment",
+    1
+   ],
+   [
+    "min_size / threshold",
+    1
+   ],
+   [
+    "max_size / cooldown",
+    1
+   ],
+   [
+    "scaling_adjustment / healthy_threshold",
+    1
+   ],
+   [
+    "interval / threshold",
+    1
+   ],
+   [
+    "health_check_grace_period / unhealthy_threshold",
+    1
+   ],
+   [
+    "period / unhealthy_threshold",
+    1
+   ],
+   [
+    "unhealthy_threshold / threshold",
+    1
+   ],
+   [
+    "cooldown / period",
+    1
+   ],
+   [
+    "cooldown / port",
+    1
+   ],
+   [
+    "port / health_check_grace_period",
+    1
+   ],
+   [
+    "scaling_adjustment / health_check_grace_period",
+    1
+   ],
+   [
+    "period / port",
+    1
+   ],
+   [
+    "healthy_threshold / threshold",
+    1
+   ],
+   [
+    "threshold / port",
+    1
+   ],
+   [
+    "max_size / period",
+    1
+   ],
+   [
+    "volume_size / owners",
+    1
+   ],
+   [
+    "period / health_check_grace_period",
+    1
+   ],
+   [
+    "scaling_adjustment / unhealthy_threshold",
+    1
+   ],
+   [
+    "evaluation_periods / cooldown",
+    1
+   ],
+   [
+    "interval / evaluation_periods",
+    1
+   ],
+   [
+    "min_size / timeout",
+    1
+   ],
+   [
+    "cooldown / timeout",
+    1
+   ],
+   [
+    "cooldown / interval",
+    1
+   ],
+   [
+    "unhealthy_threshold / health_check_grace_period",
+    1
+   ],
+   [
+    "period / interval",
+    1
+   ],
+   [
+    "cooldown / unhealthy_threshold",
+    1
+   ],
+   [
+    "healthy_threshold / evaluation_periods",
+    1
+   ],
+   [
+    "timeout / evaluation_periods",
+    1
+   ],
+   [
+    "port / scaling_adjustment",
+    1
+   ],
+   [
+    "port / cooldown",
+    1
+   ],
+   [
+    "period / scaling_adjustment",
+    1
+   ],
+   [
+    "timeout / cooldown",
+    1
+   ],
+   [
+    "timeout / period",
+    1
+   ],
+   [
+    "scaling_adjustment / evaluation_periods",
+    1
+   ],
+   [
+    "interval / cooldown",
+    1
+   ],
+   [
+    "interval / scaling_adjustment",
+    1
+   ],
+   [
+    "timeout / min_size",
+    1
+   ],
+   [
+    "timeout / threshold",
+    1
+   ],
+   [
+    "threshold / min_size",
+    1
+   ],
+   [
+    "scaling_adjustment / period",
+    1
+   ],
+   [
+    "health_check_grace_period / timeout",
+    1
+   ],
+   [
+    "cooldown / healthy_threshold",
+    1
+   ],
+   [
+    "max_size / interval",
+    1
+   ],
+   [
+    "evaluation_periods / port",
+    1
+   ],
+   [
+    "port / min_size",
+    1
+   ],
+   [
+    "interval / health_check_grace_period",
+    1
+   ],
+   [
+    "port / period",
+    1
+   ],
+   [
+    "period / max_size",
+    1
+   ],
+   [
+    "interval / max_size",
+    1
+   ],
+   [
+    "scaling_adjustment / port",
+    1
+   ],
+   [
+    "cooldown / max_size",
+    1
+   ],
+   [
+    "interval / min_size",
+    1
+   ],
+   [
+    "health_check_grace_period / scaling_adjustment",
+    1
+   ],
+   [
+    "threshold / healthy_threshold",
+    1
+   ],
+   [
+    "timeout / scaling_adjustment",
+    1
+   ],
+   [
+    "min_size / period",
+    1
+   ],
+   [
+    "health_check_grace_period / evaluation_periods",
+    1
+   ],
+   [
+    "healthy_threshold / health_check_grace_period",
+    1
+   ],
+   [
+    "cooldown / evaluation_periods",
+    1
+   ],
+   [
+    "unhealthy_threshold / period",
+    1
+   ],
+   [
+    "cooldown / min_size",
+    1
+   ],
+   [
+    "owners / volume_size",
+    1
+   ],
+   [
+    "port / max_size",
+    1
+   ],
+   [
+    "evaluation_periods / scaling_adjustment",
+    1
+   ],
+   [
+    "min_size / scaling_adjustment",
+    1
+   ],
+   [
+    "health_check_grace_period / threshold",
+    1
+   ],
+   [
+    "period / min_size",
+    1
+   ],
+   [
+    "scaling_adjustment / timeout",
+    1
+   ],
+   [
+    "min_size / healthy_threshold",
+    1
+   ],
+   [
+    "max_size / scaling_adjustment",
+    1
+   ],
+   [
+    "threshold / unhealthy_threshold",
+    1
+   ],
+   [
+    "scaling_adjustment / min_size",
+    1
+   ],
+   [
+    "evaluation_periods / timeout",
+    1
+   ],
+   [
+    "max_size / threshold",
+    1
+   ],
+   [
+    "cooldown / threshold",
+    1
+   ],
+   [
+    "max_size / port",
+    1
+   ],
+   [
+    "max_size / timeout",
+    1
+   ],
+   [
+    "period / timeout",
+    1
+   ],
+   [
+    "healthy_threshold / scaling_adjustment",
+    1
+   ],
+   [
+    "evaluation_periods / interval",
+    1
+   ],
+   [
+    "period / cooldown",
+    1
+   ],
+   [
+    "interval / period",
+    1
+   ],
+   [
+    "health_check_grace_period / healthy_threshold",
+    1
+   ],
+   [
+    "container_port / value",
+    1
+   ],
+   [
+    "replicas / container_port",
+    1
+   ],
+   [
+    "port / target_port",
+    1
+   ],
+   [
+    "target_port",
+    1
+   ],
+   [
+    "target_port / port",
+    1
+   ],
+   [
+    "replicas / value",
+    1
+   ],
+   [
+    "retention_in_days / threshold",
+    1
+   ],
+   [
+    "transition_glacier_days / threshold",
+    1
+   ],
+   [
+    "transition_glacier_days / period",
+    1
+   ],
+   [
+    "retention_in_days / period",
+    1
+   ],
+   [
+    "disk_size / node_desired_size",
+    1
+   ],
+   [
+    "ec2_root_block_volume_size / owner_uid",
+    1
+   ],
+   [
+    "min_size / node_disk_size",
+    1
+   ],
+   [
+    "desired_size / node_disk_size",
+    1
+   ],
+   [
+    "ec2_root_block_volume_size / permissions",
+    1
+   ],
+   [
+    "disk_size / node_max_size",
+    1
+   ],
+   [
+    "disk_size / node_min_size",
+    1
+   ],
+   [
+    "ec2_root_block_volume_size / owner_gid",
+    1
+   ],
+   [
+    "max_size / node_disk_size",
+    1
+   ],
+   [
+    "automated_snapshot_start_hour / volume_size",
+    1
+   ],
+   [
+    "automated_snapshot_start_hour / instance_count",
+    1
+   ],
+   [
+    "volume_size / automated_snapshot_start_hour",
+    1
+   ],
+   [
+    "instance_count / automated_snapshot_start_hour",
+    1
+   ],
+   [
+    "port / num_cache_nodes",
+    1
+   ],
+   [
+    "cpu_to_scale_up",
+    1
+   ],
+   [
+    "min_tasks / cpu_to_scale_down",
+    1
+   ],
+   [
+    "container_port / cpu_to_scale_up",
+    1
+   ],
+   [
+    "desired_task_mem / cpu_verification_period",
+    1
+   ],
+   [
+    "desired_tasks / cpu_to_scale_down",
+    1
+   ],
+   [
+    "min_tasks / cpu_to_scale_up",
+    1
+   ],
+   [
+    "cpu_to_scale_down / cpu_to_scale_up",
+    1
+   ],
+   [
+    "cpu_to_scale_up / desired_task_cpu",
+    1
+   ],
+   [
+    "service_priority / cpu_to_scale_down",
+    1
+   ],
+   [
+    "desired_task_mem / cpu_to_scale_down",
+    1
+   ],
+   [
+    "container_port / cpu_verification_period",
+    1
+   ],
+   [
+    "desired_task_mem / cpu_to_scale_up",
+    1
+   ],
+   [
+    "desired_task_cpu / cpu_verification_period",
+    1
+   ],
+   [
+    "desired_task_cpu / cpu_to_scale_down",
+    1
+   ],
+   [
+    "desired_task_mem / desired_task_cpu",
+    1
+   ],
+   [
+    "cpu_to_scale_up / desired_task_mem",
+    1
+   ],
+   [
+    "min_tasks / cpu_verification_period",
+    1
+   ],
+   [
+    "cpu_to_scale_down / desired_task_mem",
+    1
+   ],
+   [
+    "cpu_to_scale_up / cpu_to_scale_down",
+    1
+   ],
+   [
+    "max_tasks / cpu_to_scale_up",
+    1
+   ],
+   [
+    "desired_tasks / cpu_verification_period",
+    1
+   ],
+   [
+    "cpu_to_scale_down / desired_task_cpu",
+    1
+   ],
+   [
+    "desired_task_cpu / desired_task_mem",
+    1
+   ],
+   [
+    "service_priority / cpu_to_scale_up",
+    1
+   ],
+   [
+    "max_tasks / cpu_verification_period",
+    1
+   ],
+   [
+    "desired_task_cpu / cpu_to_scale_up",
+    1
+   ],
+   [
+    "max_tasks / cpu_to_scale_down",
+    1
+   ],
+   [
+    "container_port / cpu_to_scale_down",
+    1
+   ],
+   [
+    "cpu_to_scale_down / cpu_verification_period",
+    1
+   ],
+   [
+    "desired_tasks / cpu_to_scale_up",
+    1
+   ],
+   [
+    "service_priority / cpu_verification_period",
+    1
+   ],
+   [
+    "cpu_to_scale_up / cpu_verification_period",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / linux_ephemeral_port_end",
+    1
+   ],
+   [
+    "number_of_computed_ingress_with_cidr_blocks",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / unpriviledged_port_end",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / linux_ephemeral_port_start",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / iana_ephemeral_port_end",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / iana_ephemeral_port_start",
+    1
+   ],
+   [
+    "vpc_public_subnet_dev_ipv6_prefixes / unpriviledged_port_start",
+    1
+   ],
+   [
+    "number_of_computed_ingress_with_ipv6_cidr_blocks",
+    1
+   ],
+   [
+    "default / log_analytics_workspace_retention_in_days",
+    1
+   ],
+   [
+    "family",
+    1
+   ],
+   [
+    "dqlite / size",
+    1
+   ],
+   [
+    "ssl / size",
+    1
+   ],
+   [
+    "secrets / size",
+    1
+   ],
+   [
+    "streaming / size",
+    1
+   ],
+   [
+    "oracle / mysql",
+    1
+   ],
+   [
+    "mysql / oracle",
+    1
+   ],
+   [
+    "ecs_service_lb_contaiener_port",
+    1
+   ],
+   [
+    "lb_listener_port",
+    1
+   ],
+   [
+    "ingress_to_port / ingress_from_port",
+    1
+   ],
+   [
+    "egress_from_port / ingress_from_port",
+    1
+   ],
+   [
+    "egress_to_port / ingress_to_port",
+    1
+   ],
+   [
+    "ingress_to_port / egress_from_port",
+    1
+   ],
+   [
+    "ingress_from_port",
+    1
+   ],
+   [
+    "egress_from_port / ingress_to_port",
+    1
+   ],
+   [
+    "ingress_from_port / egress_to_port",
+    1
+   ],
+   [
+    "ingress_from_port / egress_from_port",
+    1
+   ],
+   [
+    "egress_to_port / ingress_from_port",
+    1
+   ],
+   [
+    "ingress_to_port",
+    1
+   ],
+   [
+    "ingress_to_port / egress_to_port",
+    1
+   ],
+   [
+    "ingress_from_port / ingress_to_port",
+    1
+   ],
+   [
+    "data_bucket",
+    1
+   ],
+   [
+    "default_pods_max",
+    1
+   ],
+   [
+    "airflow_helm_version",
+    1
+   ],
+   [
+    "default_disk_size_gb / default_pods_max",
+    1
+   ],
+   [
+    "max_node_count / min_node_count",
+    1
+   ],
+   [
+    "disk_size_gb / max_node_count",
+    1
+   ],
+   [
+    "max_node_count / init_node_count",
+    1
+   ],
+   [
+    "initial_node_count / min_node_count",
+    1
+   ],
+   [
+    "max_pods / init_node_count",
+    1
+   ],
+   [
+    "max_pods / max_node_count",
+    1
+   ],
+   [
+    "initial_node_count / max_node_count",
+    1
+   ],
+   [
+    "initial_node_count / init_node_count",
+    1
+   ],
+   [
+    "min_node_count / max_node_count",
+    1
+   ],
+   [
+    "min_node_count / init_node_count",
+    1
+   ],
+   [
+    "max_pods / min_node_count",
+    1
+   ],
+   [
+    "disk_size_gb / min_node_count",
+    1
+   ],
+   [
+    "disk_size_gb / init_node_count",
+    1
+   ],
+   [
+    "ea_port / memory",
+    1
+   ],
+   [
+    "ea_port / cpu",
+    1
+   ],
+   [
+    "ea_port / alb_port",
+    1
+   ],
+   [
+    "timeout / ea_port",
+    1
+   ],
+   [
+    "items",
+    1
+   ],
+   [
+    "start_time",
+    1
+   ],
+   [
+    "end_time",
+    1
+   ],
+   [
+    "memory / lb_port",
+    1
+   ],
+   [
+    "cpu / lb_port",
+    1
+   ],
+   [
+    "health_check_grace_period_seconds",
+    1
+   ],
+   [
+    "length",
+    1
+   ],
+   [
+    "from_port / desired_size",
+    1
+   ],
+   [
+    "to_port / desired_size",
+    1
+   ],
+   [
+    "rds_size",
+    1
+   ],
+   [
+    "pushaas_mongo_count / pushaas_redis_fargate_cpu",
+    1
+   ],
+   [
+    "pushaas_mongo_port / pushaas_redis_port",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_cpu / pushaas_redis_port",
+    1
+   ],
+   [
+    "pushaas_mongo_port / pushaas_redis_fargate_cpu",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_memory / pushaas_redis_count",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_memory / pushaas_redis_port",
+    1
+   ],
+   [
+    "pushaas_mongo_count / pushaas_redis_port",
+    1
+   ],
+   [
+    "pushaas_mongo_port / pushaas_redis_count",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_cpu / pushaas_redis_count",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_memory / pushaas_redis_fargate_cpu",
+    1
+   ],
+   [
+    "pushaas_mongo_fargate_cpu / pushaas_redis_fargate_memory",
+    1
+   ],
+   [
+    "pushaas_mongo_count / pushaas_redis_fargate_memory",
+    1
+   ],
+   [
+    "pushaas_mongo_port / pushaas_redis_fargate_memory",
+    1
+   ],
+   [
+    "pushaas_app_port",
+    1
+   ],
+   [
+    "healthy_threshold / default",
+    1
+   ],
+   [
+    "port / default",
+    1
+   ],
+   [
+    "matcher / default",
+    1
+   ],
+   [
+    "timeout / default",
+    1
+   ],
+   [
+    "interval / default",
+    1
+   ],
+   [
+    "default / port",
+    1
+   ],
+   [
+    "port / rsa_bits",
+    1
+   ],
+   [
+    "rsa_bits / cookie_duration",
+    1
+   ],
+   [
+    "rsa_bits / port",
+    1
+   ],
+   [
+    "from_port / service_port",
+    1
+   ],
+   [
+    "to_port / service_port",
+    1
+   ],
+   [
+    "node_group_transcoders_capacity / node_group_transcoders_min",
+    1
+   ],
+   [
+    "stream_manager_autoscaling_maximum_capacity / stream_manager_volume_size",
+    1
+   ],
+   [
+    "stream_manager_volume_size / stream_manager_autoscaling_maximum_capacity",
+    1
+   ],
+   [
+    "node_group_relays_capacity / node_group_relays_min",
+    1
+   ],
+   [
+    "stream_manager_volume_size / stream_manager_autoscaling_minimum_capacity",
+    1
+   ],
+   [
+    "node_group_transcoders_min / node_group_transcoders_max",
+    1
+   ],
+   [
+    "stream_manager_autoscaling_desired_capacity / stream_manager_volume_size",
+    1
+   ],
+   [
+    "node_group_origins_capacity / node_group_origins_min",
+    1
+   ],
+   [
+    "node_group_relays_max / node_group_relays_min",
+    1
+   ],
+   [
+    "node_group_origins_min / node_group_origins_max",
+    1
+   ],
+   [
+    "stream_manager_volume_size / stream_manager_autoscaling_desired_capacity",
+    1
+   ],
+   [
+    "node_group_edges_capacity / node_group_edges_max",
+    1
+   ],
+   [
+    "node_group_edges_min / node_group_edges_max",
+    1
+   ],
+   [
+    "node_group_transcoders_min / node_group_transcoders_capacity",
+    1
+   ],
+   [
+    "node_group_transcoders_max / node_group_transcoders_min",
+    1
+   ],
+   [
+    "stream_manager_autoscaling_minimum_capacity / stream_manager_volume_size",
+    1
+   ],
+   [
+    "node_group_relays_min / node_group_relays_max",
+    1
+   ],
+   [
+    "node_group_edges_max / node_group_edges_capacity",
+    1
+   ],
+   [
+    "node_group_relays_min / node_group_relays_capacity",
+    1
+   ],
+   [
+    "node_group_origins_min / node_group_origins_capacity",
+    1
+   ],
+   [
+    "node_group_origins_max / node_group_origins_min",
+    1
+   ],
+   [
+    "node_group_edges_max / node_group_edges_min",
+    1
+   ],
+   [
+    "node_group_edges_capacity / node_group_edges_min",
+    1
+   ],
+   [
+    "node_group_edges_min / node_group_edges_capacity",
+    1
+   ],
+   [
+    "node_group_edges / node_group_edges_max",
+    1
+   ],
+   [
+    "node_group_transcoders / node_group_transcoders_max",
+    1
+   ],
+   [
+    "node_group_relays / node_group_relays_max",
+    1
+   ],
+   [
+    "node_group_origins / node_group_origins_max",
+    1
+   ],
+   [
+    "node_group_edges_capacity",
+    1
+   ],
+   [
+    "origin_image_red5pro_cloudstorage_postprocessor_enable",
+    1
+   ],
+   [
+    "node_group_origins_capacity",
+    1
+   ],
+   [
+    "node_group_relays_capacity",
+    1
+   ],
+   [
+    "node_group_transcoders_capacity",
+    1
+   ],
+   [
+    "red5pro_cloudstorage_postprocessor_enable",
+    1
+   ],
+   [
+    "us_east_1c",
+    1
+   ],
+   [
+    "us_east_1b",
+    1
+   ],
+   [
+    "us_east_1a",
+    1
+   ],
+   [
+    "allowed_security_groups_count",
+    1
+   ],
+   [
+    "max_instances",
+    1
+   ],
+   [
+    "desired_instances / max_instances",
+    1
+   ],
+   [
+    "min_instances / max_instances",
+    1
+   ],
+   [
+    "max_instances / min_instances",
+    1
+   ],
+   [
+    "min_instances / desired_instances",
+    1
+   ],
+   [
+    "max_instances / desired_instances",
+    1
+   ],
+   [
+    "min_instances",
+    1
+   ],
+   [
+    "desired_instances / min_instances",
+    1
+   ],
+   [
+    "desired_instances",
+    1
+   ],
+   [
+    "allocated_storage / retention_in_days",
+    1
+   ],
+   [
+    "maximum_scaling_step_size / owners",
+    1
+   ],
+   [
+    "base / owners",
+    1
+   ],
+   [
+    "target_capacity / owners",
+    1
+   ],
+   [
+    "minimum_scaling_step_size / owners",
+    1
+   ],
+   [
+    "weight / owners",
+    1
+   ],
+   [
+    "to_port / retention_in_days",
+    1
+   ],
+   [
+    "from_port / retention_in_days",
+    1
+   ],
+   [
+    "backup_retention_period / max_size",
+    1
+   ],
+   [
+    "backup_retention_period / desired_capacity",
+    1
+   ],
+   [
+    "owners / allocated_storage",
+    1
+   ],
+   [
+    "owners / backup_retention_period",
+    1
+   ],
+   [
+    "owners / port",
+    1
+   ],
+   [
+    "write_capacity",
+    1
+   ],
+   [
+    "read_capacity / write_capacity",
+    1
+   ],
+   [
+    "write_capacity / read_capacity",
+    1
+   ],
+   [
+    "read_capacity",
+    1
+   ],
+   [
+    "app_port / asg_threshold",
+    1
+   ],
+   [
+    "asg_threshold / app_port",
+    1
+   ],
+   [
+    "desired_capacity / app_port",
+    1
+   ],
+   [
+    "desired_capacity / asg_threshold",
+    1
+   ],
+   [
+    "app_port / desired_capacity",
+    1
+   ],
+   [
+    "asg_threshold / desired_capacity",
+    1
+   ],
+   [
+    "cpu / log_retention_days",
+    1
+   ],
+   [
+    "memory / log_retention_days",
+    1
+   ],
+   [
+    "log_retention_days / cpu",
+    1
+   ],
+   [
+    "log_retention_days / memory",
+    1
+   ],
+   [
+    "scale_out_cooldown / evaluation_periods",
+    1
+   ],
+   [
+    "scale_in_cooldown / datapoints_to_alarm",
+    1
+   ],
+   [
+    "scale_in_cooldown / period",
+    1
+   ],
+   [
+    "scale_out_cooldown / threshold",
+    1
+   ],
+   [
+    "scale_in_cooldown / threshold",
+    1
+   ],
+   [
+    "scale_out_cooldown / datapoints_to_alarm",
+    1
+   ],
+   [
+    "scale_in_cooldown / evaluation_periods",
+    1
+   ],
+   [
+    "scale_out_cooldown / period",
+    1
+   ],
+   [
+    "backend_port / request_timeout",
+    1
+   ],
+   [
+    "idle_timeout_in_minutes / port",
+    1
+   ],
+   [
+    "idle_timeout_in_minutes / capacity",
+    1
+   ],
+   [
+    "frontend_port / capacity",
+    1
+   ],
+   [
+    "backend_port / capacity",
+    1
+   ],
+   [
+    "frontend_port / request_timeout",
+    1
+   ],
+   [
+    "idle_timeout_in_minutes / request_timeout",
+    1
+   ],
+   [
+    "frontend_port / port",
+    1
+   ],
+   [
+    "account_kind",
+    1
+   ],
+   [
+    "alb_port / min_size",
+    1
+   ],
+   [
+    "alb_port / server_port",
+    1
+   ],
+   [
+    "alb_port / max_size",
+    1
+   ],
+   [
+    "number_cache_clusters",
+    1
+   ],
+   [
+    "port / autoscaling_min_capacity",
+    1
+   ],
+   [
+    "rds_autoscaling_max_capacity / autoscaling_min_capacity",
+    1
+   ],
+   [
+    "port / autoscaling_max_capacity",
+    1
+   ],
+   [
+    "autoscaling_min_capacity / port",
+    1
+   ],
+   [
+    "autoscaling_min_capacity / autoscaling_max_capacity",
+    1
+   ],
+   [
+    "rds_autoscaling_max_capacity / port",
+    1
+   ],
+   [
+    "container_cpu / container_port",
+    1
+   ],
+   [
+    "container_port / container_memory",
+    1
+   ],
+   [
+    "container_memory / service_desired_count",
+    1
+   ],
+   [
+    "container_port / container_cpu",
+    1
+   ],
+   [
+    "container_cpu / service_desired_count",
+    1
+   ],
+   [
+    "service_desired_count / container_cpu",
+    1
+   ],
+   [
+    "container_memory / container_port",
+    1
+   ],
+   [
+    "service_desired_count / container_port",
+    1
+   ],
+   [
+    "service_desired_count / container_memory",
+    1
+   ],
+   [
+    "container_port / service_desired_count",
+    1
+   ],
+   [
+    "minreplicas / targetcpuutilizationpercentage",
+    1
+   ],
+   [
+    "targetcpuutilizationpercentage / minreplicas",
+    1
+   ],
+   [
+    "minreplicas / maxreplicas",
+    1
+   ],
+   [
+    "maxreplicas / targetcpuutilizationpercentage",
+    1
+   ],
+   [
+    "targetcpuutilizationpercentage / maxreplicas",
+    1
+   ],
+   [
+    "maxreplicas / minreplicas",
+    1
+   ],
+   [
+    "default / targetcpuutilizationpercentage",
+    1
+   ],
+   [
+    "default / maxreplicas",
+    1
+   ],
+   [
+    "default / minreplicas",
+    1
+   ],
+   [
+    "max_message_size / num_cache_nodes",
+    1
+   ],
+   [
+    "load_balancer_count / volume_size",
+    1
+   ],
+   [
+    "desired_count / task_container_memory_reservation",
+    1
+   ],
+   [
+    "task_definition_memory_reservation / desired_count",
+    1
+   ],
+   [
+    "desired_count / task_container_cpu",
+    1
+   ],
+   [
+    "task_definition_cpu / task_container_memory_reservation",
+    1
+   ],
+   [
+    "task_definition_memory_reservation / task_container_cpu",
+    1
+   ],
+   [
+    "instance_volume_size / load_balancer_count",
+    1
+   ],
+   [
+    "desired_count / task_definition_memory_reservation",
+    1
+   ],
+   [
+    "task_container_count / task_definition_memory_reservation",
+    1
+   ],
+   [
+    "task_container_count / task_definition_cpu",
+    1
+   ],
+   [
+    "task_definition_ram / desired_count",
+    1
+   ],
+   [
+    "task_definition_ram / task_definition_cpu",
+    1
+   ],
+   [
+    "desired_count / task_definition_cpu",
+    1
+   ],
+   [
+    "task_definition_cpu / task_definition_memory_reservation",
+    1
+   ],
+   [
+    "http_port / https_port",
+    1
+   ],
+   [
+    "https_port / http_port",
+    1
+   ],
+   [
+    "3",
+    1
+   ],
+   [
+    "2",
+    1
+   ],
+   [
+    "4",
+    1
+   ],
+   [
+    "5",
+    1
+   ],
+   [
+    "zones",
+    1
+   ],
+   [
+    "destination_port_range",
+    1
+   ],
+   [
+    "azure_az1 / azure_az2",
+    1
+   ],
+   [
+    "computer_name",
+    1
+   ],
+   [
+    "azure_az2 / azure_az1",
+    1
+   ],
+   [
+    "azure_az1",
+    1
+   ],
+   [
+    "network_interface_ids",
+    1
+   ],
+   [
+    "availability_zone",
+    1
+   ],
+   [
+    "ubuntu_subnet_id_az1",
+    1
+   ],
+   [
+    "private_subnet1_cidr",
+    1
+   ],
+   [
+    "aws_az1",
+    1
+   ],
+   [
+    "public_subnet1_cidr",
+    1
+   ],
+   [
+    "public_ip_address_id",
+    1
+   ],
+   [
+    "weight / base",
+    1
+   ],
+   [
+    "base / weight",
+    1
+   ],
+   [
+    "unhealthy_threshold",
+    1
+   ],
+   [
+    "healthy_threshold",
+    1
+   ],
+   [
+    "db_storage / public_sn_count",
+    1
+   ],
+   [
+    "from_port / max",
+    1
+   ],
+   [
+    "listener_port / public_sn_count",
+    1
+   ],
+   [
+    "azs / tg_port",
+    1
+   ],
+   [
+    "min / to_port",
+    1
+   ],
+   [
+    "to_port / min",
+    1
+   ],
+   [
+    "db_storage / bastion_instance_count",
+    1
+   ],
+   [
+    "desired_capacity",
+    1
+   ],
+   [
+    "db_storage / listener_port",
+    1
+   ],
+   [
+    "tg_port / db_storage",
+    1
+   ],
+   [
+    "tg_port / azs",
+    1
+   ],
+   [
+    "tg_port / private_sn_count",
+    1
+   ],
+   [
+    "tg_port / public_sn_count",
+    1
+   ],
+   [
+    "db_storage / tg_port",
+    1
+   ],
+   [
+    "private_sn_count / listener_port",
+    1
+   ],
+   [
+    "public_sn_count / listener_port",
+    1
+   ],
+   [
+    "public_sn_count / bastion_instance_count",
+    1
+   ],
+   [
+    "min / from_port",
+    1
+   ],
+   [
+    "db_storage / azs",
+    1
+   ],
+   [
+    "to_port / max",
+    1
+   ],
+   [
+    "max_size",
+    1
+   ],
+   [
+    "private_sn_count / db_storage",
+    1
+   ],
+   [
+    "private_sn_count / bastion_instance_count",
+    1
+   ],
+   [
+    "azs / bastion_instance_count",
+    1
+   ],
+   [
+    "tg_port / bastion_instance_count",
+    1
+   ],
+   [
+    "min_size",
+    1
+   ],
+   [
+    "bastion_instance_count / db_storage",
+    1
+   ],
+   [
+    "public_sn_count / tg_port",
+    1
+   ],
+   [
+    "from_port / min",
+    1
+   ],
+   [
+    "listener_port / db_storage",
+    1
+   ],
+   [
+    "azs / listener_port",
+    1
+   ],
+   [
+    "bastion_instance_count / private_sn_count",
+    1
+   ],
+   [
+    "azs / db_storage",
+    1
+   ],
+   [
+    "max / to_port",
+    1
+   ],
+   [
+    "bastion_instance_count / azs",
+    1
+   ],
+   [
+    "listener_port / private_sn_count",
+    1
+   ],
+   [
+    "bastion_instance_count / listener_port",
+    1
+   ],
+   [
+    "public_sn_count / db_storage",
+    1
+   ],
+   [
+    "bastion_instance_count / tg_port",
+    1
+   ],
+   [
+    "listener_port / azs",
+    1
+   ],
+   [
+    "private_sn_count / tg_port",
+    1
+   ],
+   [
+    "max / from_port",
+    1
+   ],
+   [
+    "db_storage / private_sn_count",
+    1
+   ],
+   [
+    "bastion_instance_count / public_sn_count",
+    1
+   ],
+   [
+    "listener_port / bastion_instance_count",
+    1
+   ],
+   [
+    "transit_encryption_port / cpu",
+    1
+   ],
+   [
+    "transit_encryption_port / memory",
+    1
+   ],
+   [
+    "from_port / volume_size",
+    1
+   ],
+   [
+    "to_port / volume_size",
+    1
+   ],
+   [
+    "ecs_task_cpu / set_ecs_task_mem",
+    1
+   ],
+   [
+    "ecs_task_container_port / set_ecs_task_mem",
+    1
+   ],
+   [
+    "ecs_task_mem / set_ecs_task_cpu",
+    1
+   ],
+   [
+    "ecs_task_container_port / set_ecs_task_cpu",
+    1
+   ],
+   [
+    "ecs_task_mem / set_ecs_task_container_port",
+    1
+   ],
+   [
+    "ecs_task_cpu / set_ecs_task_container_port",
+    1
+   ],
+   [
+    "min_upper / length",
+    1
+   ],
+   [
+    "min_lower / length",
+    1
+   ],
+   [
+    "length / min_lower",
+    1
+   ],
+   [
+    "length / min_upper",
+    1
+   ],
+   [
+    "memory_reservation / cpu",
+    1
+   ],
+   [
+    "memory_reservation / memory",
+    1
+   ],
+   [
+    "memory / memory_reservation",
+    1
+   ],
+   [
+    "listener_priority",
+    1
+   ],
+   [
+    "aws_volume_size / aws_subnet_index",
+    1
+   ],
+   [
+    "aws_subnet_index / aws_volume_size",
+    1
+   ],
+   [
+    "adjustment_type",
+    1
+   ],
+   [
+    "scaling_adjustment / metric_interval_upper_bound",
+    1
+   ],
+   [
+    "disk_size / min_capacity",
+    1
+   ],
+   [
+    "max_capacity / disk_size",
+    1
+   ],
+   [
+    "disk_size / desired_capacity",
+    1
+   ],
+   [
+    "desired_capacity / disk_size",
+    1
+   ],
+   [
+    "min_capacity / max_unavailable_percentage",
+    1
+   ],
+   [
+    "max_capacity / max_unavailable_percentage",
+    1
+   ],
+   [
+    "min_capacity / disk_size",
+    1
+   ],
+   [
+    "desired_capacity / max_unavailable_percentage",
+    1
+   ],
+   [
+    "disk_size / max_capacity",
+    1
+   ],
+   [
+    "disk_size / max_unavailable_percentage",
+    1
+   ],
+   [
+    "keyword",
+    1
+   ],
+   [
+    "desired_count / container_cpu",
+    1
+   ],
+   [
+    "containerport / memory",
+    1
+   ]
+  ]
+ }
+}

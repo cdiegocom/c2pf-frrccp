@@ -1,0 +1,118 @@
+[
+ {
+  "sent_at": "2026-12-24T18:12:15Z",
+  "http": 429,
+  "request": {
+   "model": "deepseek/deepseek-v3.2",
+   "reasoning": {
+    "enabled": true
+   },
+   "provider": {
+    "quantizations": [
+     "fp8"
+    ]
+   },
+   "max_tokens": 32000,
+   "seed": 20261224,
+   "usage": {
+    "include": true
+   }
+  },
+  "prompt_sha256": "d93c4c21ac2167ec8dd841f598f39e6473853a41d556c6ab650bdb37c6749dc3",
+  "turn": 1,
+  "response": {
+   "error": {
+    "message": "Provider returned error",
+    "code": 429,
+    "metadata": {
+     "raw": "deepseek/deepseek-v3.2 is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+     "provider_name": "Featherless",
+     "is_byok": false,
+     "provider_error_code": "capacity_exhausted",
+     "limit_source": "upstream_provider_shared_pool",
+     "remedy_hint": "Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.",
+     "retry_after_seconds": 2,
+     "retry_after_seconds_raw": 2,
+     "headers": {
+      "Retry-After": "2"
+     }
+    }
+   }
+  }
+ },
+ {
+  "sent_at": "2026-12-24T18:12:31Z",
+  "http": 200,
+  "request": {
+   "model": "deepseek/deepseek-v3.2",
+   "reasoning": {
+    "enabled": true
+   },
+   "provider": {
+    "quantizations": [
+     "fp8"
+    ]
+   },
+   "max_tokens": 32000,
+   "seed": 20261224,
+   "usage": {
+    "include": true
+   }
+  },
+  "prompt_sha256": "d93c4c21ac2167ec8dd841f598f39e6473853a41d556c6ab650bdb37c6749dc3",
+  "turn": 1,
+  "response": {
+   "object": "chat.completion",
+   "created": 1798135952,
+   "model": "deepseek/deepseek-v3.2",
+   "provider": "Featherless",
+   "system_fingerprint": "fp1-nst-nes",
+   "service_tier": null,
+   "choices": [
+    {
+     "index": 0,
+     "logprobs": null,
+     "finish_reason": "stop",
+     "native_finish_reason": "stop",
+     "message": {
+      "role": "assistant",
+      "content": "gpt-4o-mini-2024-07-18\nQ241 | negative | 512 | CPU limit change, not size\nQ562 | positive | 1 | reduced instance count\nQ050 | positive | 50Gi | increased storage volume\nQ021 | positive | 22 | increased volume size\nQ063 | positive | 3 | increased master count\nQ082 | negative | 1.12 | cluster version upgrade\nQ418 | negative | 4 | CIDR bits change, not size\nQ326 | positive | 11 | increased count of manifests\nQ333 | positive | 20 | increased root volume size\nQ318 | positive | 16 | increased max tasks\nQ283 | positive | 20 | changed ASG desired capacity\nQ268 | negative | 0.0.46 | image version update\nQ201 | negative | 563873274798 | changed AMI owner account\nQ261 | positive | 5 | increased target capacity\nQ122 | negative | 0 | changed Windows flag\nQ394 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | CNI plugin URL unchanged\nQ511 | positive | 1 | reduced instance count\nQ463 | negative | 30 | CPU threshold for scaling\nQ396 | negative | c5n.xlarge,c5n.2xlarge,c5n.4xlarge,c5n.9xlarge | instance type list format\nQ135 | negative | 2 | generation version change\nQ553 | negative | 10000 | rate limit change\nQ492 | negative | https://storage.googleapis.com/istio-release/releases/1.4.4/ | Helm repo URL change\nQ392 | positive | 2 | reduced cluster size\nQ340 | negative | 4.13 | DRA version update\nQ365 | positive | 500 | increased disk size\nQ085 | positive | 2 | increased worker group count\nQ404 | negative | desired_capacity | ignore changes attribute\nQ064 | negative | 8008 | changed cleanup port\nQ109 | positive | 3 | increased ASG desired count\nQ284 | positive | 0 | reduced ASG desired to zero\nQ129 | positive | 3 | increased scaling adjustment\nQ355 | positive | m6i.large | changed instance type\nQ051 | positive | 8 | increased instance count\nQ331 | negative | 0002 | cost center tag change\nQ386 | positive | 8 | increased node count\nQ228 | positive | 1 | reduced service desired count\nQ203 | negative | 60 | TTL change\nQ381 | positive | 3 | increased node count\nQ487 | positive | 3 | increased random string count\nQ537 | negative | 3 | spot instance percentage change\nQ077 | negative | 1.00 | budget limit change\nQ507 | positive | 55 | increased RDS size\nQ544 | positive | 1 | reduced app count\nQ568 | positive | 50 | increased volume size\nQ550 | negative | 3.8 | Python version change\nQ348 | negative | 4.15 | DRA version update\nQ183 | positive | 3 | increased replicas\nQ512 | positive | 100 | increased volume size\nQ272 | negative | 0.0.35 | image version update\nQ072 | positive | 2 | increased min and max servers\nQ406 | positive | 0 | reduced on-demand base capacity\nQ509 | positive | 25 | increased volume size\nQ217 | positive | 1 | increased instance count\nQ473 | positive | 5 | increased EIP count\nQ024 | positive | 3 | increased ASG min and desired\nQ520 | positive | 20 | reduced node group capacity\nQ278 | negative | 0.0.19 | image version update\nQ112 | positive | 1024 | increased CPU and memory\nQ310 | positive | 10 | increased EBS volume size\nQ294 | positive | 3 | increased task count\nQ379 | positive | 3 | reduced node count\nQ265 | positive | 8192 | increased memory\nQ266 | positive | 1000 | reduced EBS volume size\nQ168 | negative | 8080 | changed container and host ports\nQ215 | positive | 0 | reduced instance count for services\nQ136 | positive | 100 | increased RDS storage\nQ313 | positive | 15 | reduced EBS volume size\nQ301 | positive | 1 | reduced instance count\nQ561 | positive | 2 | reduced primary node count\nQ577 | negative | 8443 | changed container port\nQ566 | negative | 22 | changed server port\nQ454 | positive | 2 | reduced worker min size\nQ575 | negative | 13.3 | PostgreSQL engine version\nQ255 | positive | 100 | increased DB storage\nQ573 | negative | 80 | changed server port\nQ056 | positive | 2 | increased ES nodes\nQ170 | positive | 0 | reduced agent counts to zero\nQ060 | positive | 1 | reduced ES nodes\nQ572 | negative | 200 | deployment percent change\nQ505 | negative | 50000 | buffer size change\nQ535 | negative | desired_count,task_definition | ignore changes attribute\nQ099 | positive | 3 | increased RDS instance count\nQ200 | positive | 6 | increased worker count\nQ458 | negative | 11 | subnet count change\nQ065 | positive | 1 | reduced replicas\nQ357 | positive | 4 | increased max instances\nQ370 | negative | 14.9 | PostgreSQL version update\nQ514 | positive | 100 | increased volume size\nQ274 | negative | 0.0.32 | image version update\nQ015 | positive | 3 | reduced instance count\nQ359 | negative | 9002 | security rule port change\nQ048 | positive | 250Mi | increased memory limit\nQ189 | negative | 14 | retention days change\nQ521 | negative | 20.04 | Ubuntu version change\nQ157 | positive | 5 | reduced agent count\nQ560 | positive | 1 | reduced primary node count\nQ198 | negative | 10.45 | VPC CIDR change\nQ387 | positive | 4 | increased node count\n98",
+      "refusal": null,
+      "reasoning": "We are given 98 commits and need to classify each as positive, negative, or unclear for whether it changes a size.\n Positive: changes instance type, processor, memory, storage, or number of instances/nodes/tasks/replicas of a compute or database resource. Scaling limits count.\n Negative: changes something else like subnets, addresses, rules, alarms, days, retries, versions, settings, or turning a resource on/off (0 to 1 or 1 to 0 of count).\n Unclear: block and attribute don't tell.\n\n We must output one line per commit in order, with:\n code | positive/negative/unclear | the new value that decided | reason in up to 8 words\n\n Let's go through each commit one by one.\n\n Note: The commits are labeled Q241, Q562, etc. We must use the code (like Q241) in the output.\n\n We are to read every commit ourselves and not use scripts or regex.\n\n Let's start.",
+      "reasoning_details": [
+       {
+        "type": "reasoning.text",
+        "text": "We are given 98 commits and need to classify each as positive, negative, or unclear for whether it changes a size.\n Positive: changes instance type, processor, memory, storage, or number of instances/nodes/tasks/replicas of a compute or database resource. Scaling limits count.\n Negative: changes something else like subnets, addresses, rules, alarms, days, retries, versions, settings, or turning a resource on/off (0 to 1 or 1 to 0 of count).\n Unclear: block and attribute don't tell.\n\n We must output one line per commit in order, with:\n code | positive/negative/unclear | the new value that decided | reason in up to 8 words\n\n Let's go through each commit one by one.\n\n Note: The commits are labeled Q241, Q562, etc. We must use the code (like Q241) in the output.\n\n We are to read every commit ourselves and not use scripts or regex.\n\n Let's start.",
+        "format": "unknown",
+        "index": 0
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 5110,
+    "completion_tokens": 1566,
+    "total_tokens": 6676,
+    "cost": 0.00211162,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 5110,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00211162,
+     "upstream_inference_prompt_cost": 0.0003577,
+     "upstream_inference_completions_cost": 0.00175392
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 205,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+]

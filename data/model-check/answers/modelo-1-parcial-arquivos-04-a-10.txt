@@ -1,0 +1,71 @@
+P067 | no | | |
+P070 | no | | |
+P071 | no | | |
+P013 | yes | down | 5120 | 4096
+P064 | no | | |
+P011 | no | | |
+P036 | no | | |
+P003 | yes | unclear | c5.2xlarge | m5.2xlarge
+P074 | no | | |
+P083 | no | | |
+P020 | no | | |
+P099 | no | | |
+P065 | no | | |
+P010 | no | | |
+P100 | no | | |
+P085 | no | | |
+P018 | no | | |
+P040 | no | | |
+P068 | no | | |
+P049 | yes | down | t3a.large | t3a.medium
+P023 | no | | |
+P088 | no | | |
+P006 | yes | down | 4 | 2
+P092 | no | | |
+P047 | no | | |
+P078 | yes | up | t3.micro | t3.small
+P002 | no | | |
+P055 | no | | |
+P027 | no | | |
+P044 | no | | |
+P091 | no | | |
+P038 | no | | |
+P007 | yes | down | 100 | 50
+P066 | no | | |
+P019 | no | | |
+P084 | no | | |
+P012 | no | | |
+P050 | yes | up | t2.micro | t2.small
+P075 | no | | |
+P028 | no | | |
+P093 | no | | |
+P004 | no | | |
+P061 | yes | down | 8 | 4
+P026 | no | | |
+P089 | no | | |
+P043 | no | | |
+P069 | no | | |
+P022 | no | | |
+P057 | no | | |
+P034 | yes | unclear | t3.medium | t3a.medium
+P096 | no | | |
+P009 | no | | |
+P048 | no | | |
+P081 | no | | |
+P037 | yes | up | 1 | 2
+P024 | no | | |
+P058 | no | | |
+P001 | no | | |
+P090 | no | | |
+P032 | no | | |
+P077 | no | | |
+P046 | yes | down | t3.large | t3.medium
+P098 | no | | |
+P053 | no | | |
+P087 | no | | |
+P039 | no | | |
+P063 | yes | up | 2 | 3
+P045 | no | | |
+P094 | no | | |
+P082 | no | | |
+70 commits classified in this reply, none skipped or not read in full.

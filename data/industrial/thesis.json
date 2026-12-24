@@ -1,0 +1,4 @@
+{"_source":"Thesis Ch. 5 (Tables 5-12) and Ch. 6 (Tables 13-18). Case B executed CPU: Table 10 (422). The comparison table and the per-machine average of the defended edition imply 442; see cpu_alt. Architectural changes: Table 16 (object storage = 1, total 11), defended edition and revised edition of December 2026.",
+"A":{"cpu":[68,96],"ram":[272,368],"sto":[4950,5240],"comp":[4265.64,8063.10],"db":[19668.44,19606.34],"vm":34,"priced_vcpu":4},
+"B":{"cpu":[336,422],"cpu_alt":442,"ram":[1344,2144],"sto":[16800,12120],"comp":[20046.60,38374.76],"db":[58915.68,58197.28],"vm":84,"priced_vcpu":8},
+"C":[["Virtual server",98,26,1,3,3,true],["Database instance",80,7,1,2,2,true],["Three-tier container application",7,11,0,2,2,true],["Object storage bucket",43,19,0,1,1,false],["Delivery pipeline",105,12,0,2,2,false],["Access role",1,7,0,1,1,false]]}

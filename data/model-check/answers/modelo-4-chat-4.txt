@@ -1,0 +1,17 @@
+File 4 | deepseek-v4-pro
+
+P060 | no | | | | terraform/modules/asg/main.tf
+P042 | no | | | | kcp_http_proxy.tf
+P029 | no | | | | security-groups.tf
+P012 | no | | | | variables.tf
+P034 | no | | | | variables.tf
+P077 | yes | unclear | t2.micro | t3a.micro | terraform/variables.tf
+P043 | yes | both | total_memory = 1024 | total_memory = 512 | examples/mastodon/variables.tf
+P024 | yes | both | asg_desired_capacity  = "0" | asg_desired_capacity  = "6" | terraform/prod/us-west-2/kubernetes/main.tf
+P072 | yes | down | default = 8 | default = 3 | deployment/terraform/modules/k8s-cluster/aws/outputs.tf
+P070 | no | | | | outputs.tf
+P025 | no | | | | terraform/vars/dev.tfvars
+P039 | no | | | | modules/account/variables.tf
+P057 | yes | up | default     = "t2.micro" | default     = "t3.micro" | modules/aws/network/variables.tf
+
+13 commits read in full; NOT READ: none

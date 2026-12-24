@@ -1,0 +1,100 @@
+ChatGPT (exact version not available)
+Q305 | negative | 1.0 | Scaling metric target, not a capacity limit
+Q209 | positive | 0 | Changes minimum on-demand instance capacity
+Q545 | negative | 300 | Changes health check grace period
+Q122 | unclear | 0 | Windows local does not identify its purpose
+Q096 | negative | 02 | Changes suffix digit formatting
+Q055 | positive | 512 | Increases broker and database node volume sizes
+Q224 | positive | Standard_D2 | Changes Azure master VM type
+Q066 | negative | 123456789012 | Changes account identifier
+Q510 | positive | 20 | Increases boot volume size
+Q174 | negative | 1 | Enables public SSH access
+Q072 | positive | 2 | Increases server scaling limits
+Q186 | negative | 14 | Changes retention and expiration periods
+Q025 | unclear | 120000 | Database parameter name is not shown
+Q184 | positive | null | Removes explicit job and task memory defaults
+Q519 | positive | 512 | Reduces Fargate task memory
+Q385 | positive | 2 | Reduces web node count
+Q577 | negative | 8443 | Changes container port
+Q245 | positive | 1024 | Increases ECS CPU allocation
+Q360 | positive | 4096 | Increases configured memory
+Q430 | negative | 300 | Changes health check grace period
+Q560 | positive | 1 | Reduces primary node count
+Q285 | positive | 21 | Increases autoscaling group capacity settings
+Q493 | negative | 0 | Turns off the demo instance
+Q389 | negative | 2222 | Changes load balancer health check port
+Q307 | positive | 1 | Reduces autoscaling group minimum capacity
+Q309 | positive | 60 | Reduces Linode volume capacity
+Q133 | positive | 2 | Increases task count
+Q027 | positive | 100 | Increases configured database size
+Q247 | negative | -1 | Changes CloudWatch log retention
+Q552 | positive | 30 | Increases instance volume size
+Q390 | negative | 1 | Changes zone count, not node count
+Q193 | positive | 20 | Reduces shared storage capacity
+Q297 | negative | 1.29 | Changes EKS cluster version
+Q384 | positive | 4 | Increases web node count
+Q469 | positive | 128 | Increases volume capacity
+Q503 | negative | 1.30 | Changes EKS cluster version
+Q128 | positive | 40 | Increases default database storage
+Q474 | negative | 5 | Changes certificate validity duration
+Q058 | positive | 2 | Increases logging Elasticsearch node count
+Q400 | negative | 1.20 | Changes Kubernetes version
+Q083 | negative | 1 | Counts worker groups, not individual worker nodes
+Q233 | positive | 2 | Reduces OpenSearch instance count
+Q093 | negative | 5 | Changes debug level
+Q095 | negative | 2 | Changes suffix digit formatting
+Q457 | negative | 9 | Reduces subnet counts
+Q005 | negative | 0644 | Sets file permission mode
+Q030 | positive | 10 | Increases Heroku dyno count
+Q097 | positive | 20,10,15 | Reduces an external EC2 volume size
+Q156 | positive | 100 | Reduces allocated database storage
+Q322 | positive | 4 | Increases instance count
+Q566 | negative | 22 | Changes server port
+Q327 | negative | 5 | Changes Vault Raft timing multiplier
+Q251 | positive | Standard_DS3_v2 | Changes AKS node pool VM type
+Q195 | negative | 10 | Changes image retention rule count
+Q204 | negative | azurerm_storage_container.cdp_backup_storage.id | Changes role assignment scope reference
+Q239 | positive | 256 | Reduces container CPU allocation
+Q354 | negative | 1433 | Changes ingress and egress rule ports
+Q164 | unclear | 8 | Unnamed default does not identify its purpose
+Q082 | negative | 1.12 | Changes cluster version
+Q323 | negative | 34 | Counts application manifests, not replicas
+Q240 | positive | 1024 | Increases container CPU allocation
+Q434 | negative | https://storage.googleapis.com/kubernetes-release/network-pl | Plugin URL is not a size setting
+Q169 | positive | 10 | Reduces configured storage capacity
+Q439 | positive | 6 | Raises node pool autoscaling maximum
+Q084 | negative | 1.11 | Changes cluster version
+Q458 | negative | 11 | Reduces subnet counts
+Q153 | negative | 13.7 | Changes engine version lookup
+Q194 | negative | 2 | Reduces route table and association counts
+Q213 | unclear | 38100 | Service entry does not identify the setting
+Q127 | positive | 20 | Increases instance count
+Q112 | positive | 1024 | Increases ECS container memory and CPU
+Q087 | positive | 45 | Increases Enshrouded disk size
+Q522 | negative | 0 | Switches off node groups
+Q109 | positive | 3 | Increases desired autoscaling group capacity
+Q352 | negative | 15.00 | Changes database engine version
+Q228 | positive | 1 | Reduces desired service task count
+Q145 | negative | 80 | Changes container ingress port
+Q180 | unclear | 2 | Unnamed defaults do not identify their purpose
+Q258 | positive | 1 | Reduces Spot Fleet target capacity
+Q521 | negative | 20.04 | Changes Ubuntu version
+Q111 | positive | 4 | Increases autoscaling group maximum capacity
+Q344 | positive | 2 | Increases agent gateway instance count
+Q506 | positive | 4096 | Increases resource sync CPU allocation
+Q356 | negative | 5 | Reduces API request burst limit
+Q249 | positive | 100 | Increases allocated storage capacity
+Q350 | negative | 4.13 | Changes DRA version
+Q270 | negative | 0.0.40 | Changes application image version
+Q079 | positive | 3 | Increases Sangrenel instance count
+Q556 | negative | 3 | Changes VPC availability zone count
+Q553 | negative | 10000 | Increases rate limit
+Q561 | positive | 2 | Reduces primary node count
+Q481 | negative | 3.20 | Changes Swarm version
+Q540 | positive | 2 | Increases cache cluster count
+Q534 | negative | 30 | Changes CPU threshold, not CPU allocation
+Q538 | negative | 2 | Changes Spot pricing percentage
+Q198 | negative | 10.44 | Changes VPC address range
+Q131 | negative | 30 | Changes timeout duration
+Q302 | negative | 30.0 | Scaling metric target, not a capacity limit
+98

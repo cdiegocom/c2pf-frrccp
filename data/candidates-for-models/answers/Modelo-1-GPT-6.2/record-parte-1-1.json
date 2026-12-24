@@ -1,0 +1,77 @@
+[
+ {
+  "sent_at": "2026-12-24T18:11:15Z",
+  "http": 200,
+  "request": {
+   "model": "openai/gpt-6.2-sol",
+   "reasoning": {
+    "effort": "medium"
+   },
+   "max_tokens": 32000,
+   "seed": 20261224,
+   "usage": {
+    "include": true
+   }
+  },
+  "prompt_sha256": "4e8519ce9b1f57b0b18ac135e376ff88d303bbf21ac3b1fa8e059f6ce1761040",
+  "turn": 1,
+  "response": {
+   "object": "chat.completion",
+   "created": 1798135875,
+   "model": "openai/gpt-6.2-sol",
+   "provider": "OpenAI",
+   "system_fingerprint": null,
+   "service_tier": "default",
+   "choices": [
+    {
+     "index": 0,
+     "logprobs": null,
+     "finish_reason": "stop",
+     "native_finish_reason": "completed",
+     "message": {
+      "role": "assistant",
+      "content": "ChatGPT (exact model version unavailable)\nQ528 | positive | 5 | EC2 instance count increases.\nQ094 | positive | 500,15 | External EC2 volume sizes change.\nQ196 | positive | 1 | Maximum scaling capacity decreases.\nQ043 | negative | 0 | Firehose batch interval changes.\nQ589 | positive | 32 | Bastion volume size increases.\nQ235 | negative | 2 | Queue redrive receive limit changes.\nQ248 | negative | 14.9 | Engine version changes.\nQ171 | negative | 1 | VPC quarter tag changes.\nQ067 | positive | 6 | Maximum scaling size increases.\nQ588 | negative | 5 | Health check timeout changes.\nQ326 | negative | 11 | Counts application manifests, not compute replicas.\nQ144 | negative | 80 | Container ingress port changes.\nQ529 | positive | 4 | EC2 instance count increases.\nQ299 | negative | 1.27 | EKS cluster version changes.\nQ421 | negative | 2 | Availability zone count changes.\nQ331 | negative | 0002 | Cost center tag changes.\nQ408 | positive | 50 | On-demand instance base capacity increases.\nQ314 | positive | 17 | EBS volume size increases.\nQ557 | positive | 2 | Desired capacity and scaling bounds increase.\nQ110 | positive | 5 | Auto Scaling group maximum increases.\nQ137 | positive | 1024 | CPU allocation increases.\nQ571 | positive | 50 | Maximum allocated storage increases.\nQ485 | negative | 0.04 | Spot bid price changes.\nQ292 | positive | 10 | Main cluster scaling maximum increases.\nQ317 | positive | 15 | EBS volume size increases.\nQ348 | negative | 4.15 | DRA version changes.\nQ479 | negative | 1.21 | EKS cluster version changes.\nQ136 | positive | 100 | RDS allocated storage increases.\nQ090 | positive | 15 | Palworld disk size increases.\nQ001 | positive | 1 | Replica count decreases.\nQ168 | negative | 8080 | Container and host ports change.\nQ358 | negative | 3000 | Port range changes.\nQ428 | negative | 15m | Capacity wait timeout changes.\nQ165 | negative | 1.21 | EKS version changes.\nQ498 | negative | 180 | Scale-up Lambda timeout changes.\nQ086 | positive | 1 | HAProxy node count decreases.\nQ237 | positive | 3 | Masternode count increases.\nQ166 | positive | 2 | Kubernetes deployment replica count decreases.\nQ460 | positive | 1 | Elasticsearch cluster instance count decreases.\nQ328 | negative | 5 | Vault Raft performance setting changes.\nQ062 | positive | 2 | Cassandra node instance count increases.\nQ254 | positive | Standard_A2_v2 | AKS node pool VM type changes.\nQ105 | positive | 2 | Cluster instance counts increase.\nQ511 | positive | 10 | Standard boot volume shrinks.\nQ432 | negative | desired_count,task_definition,revision | Lifecycle ignore list changes, not task count.\nQ031 | negative | 11.4 | ArcGIS version changes.\nQ523 | negative | 8080 | Instance port changes.\nQ343 | positive | 150 | Gateway EBS disk size increases.\nQ312 | positive | 10 | EBS volume size increases.\nQ364 | positive | 200 | SAP HANA backup storage size decreases.\nQ163 | negative | 1.23 | Kubernetes version changes.\nQ022 | negative | 2012 | Windows version changes.\nQ227 | negative | 80 | Container port changes.\nQ294 | positive | 3 | Task count increases from zero to three.\nQ517 | unclear | 1 | Variable does not identify what is counted.\nQ349 | negative | 4.14 | DRA version changes.\nQ179 | positive | 5 | RDS storage increases.\nQ004 | positive | 2 | Tectonic worker count decreases.\nQ544 | unclear | 1 | App count does not explicitly identify tasks.\nQ512 | positive | 100 | Standard boot volume size increases.\nQ126 | positive | 50 | Instance count increases.\nQ311 | positive | 1 | EBS volume size decreases.\nQ077 | negative | 1.00 | Budget limit changes.\nQ206 | negative | centos8 | Ansible branch changes.\nQ386 | positive | 8 | Web node count increases.\nQ501 | negative | 1 | Zero to one switches replicas on.\nQ459 | positive | 4 | Virtual machine CPU count increases.\nQ287 | positive | 1 | Audit group scaling maximum decreases.\nQ020 | positive | 3 | EC2 instance count increases.\nQ487 | negative | 3 | Counts generated strings, not compute instances.\nQ359 | negative | 9002 | Security rule destination port changes.\nQ291 | positive | 21 | Main cluster scaling maximum increases.\nQ142 | positive | 1 | Server count decreases.\nQ261 | positive | 5 | Spot worker fleet target capacity increases.\nQ182 | negative | 500m | Same CPU allocation expressed in millicores.\nQ115 | negative | 0.07 | Maximum spot price changes.\nQ057 | positive | 2 | Logging Elasticsearch node count increases.\nQ024 | positive | 3 | Auto Scaling group minimum increases.\nQ461 | negative | 2 | Counts worker groups, not worker nodes.\nQ141 | positive | 20 | Allocated storage increases.\nQ379 | positive | 3 | Web node count decreases.\nQ367 | negative | 16.1 | PostgreSQL version changes.\nQ151 | positive | 128 | Web memory allocation decreases.\nQ071 | positive | 1 | Server scaling limits decrease.\nQ215 | negative | 1 | Instance counts only toggle components on or off.\nQ113 | negative | 1.19 | Kubernetes version changes.\nQ234 | positive | 3 | OpenSearch cluster instance count increases.\nQ452 | positive | 1 | Worker minimum and desired capacity decrease.\nQ435 | negative | 8080 | API port changes.\nQ509 | positive | 25 | Standard boot volume size increases.\nQ563 | positive | 2 | Ubuntu instance count increases.\nQ295 | positive | 0 | Task count drops from three to zero.\nQ154 | positive | 2Gi | Memory limit increases.\nQ426 | negative | 12345678910 | AWS account identifier changes.\nQ409 | positive | Standard_D2_v5 | Kubernetes node pool VM type changes.\nQ570 | positive | 20 | Maximum allocated storage decreases.\nQ477 | positive | 3 | EKS node group desired size decreases.\nQ053 | positive | m4.large.elasticsearch | Elasticsearch master instance type changes.\nQ584 | unclear | 4 | Compute setting does not identify its units.\n99",
+      "refusal": null,
+      "reasoning": null,
+      "reasoning_details": [
+       {
+        "type": "reasoning.encrypted",
+        "data": "gAAAAABrLWBKuVkih9nMN7NdwNWJ1DQ4HDIlflF_9S7mkscxjg8xLjgnH0M2T7K56Ju0bj5D18_pzqDgjlCgFni8ximqnoWVZTYZedQ-po_vzcc71o7wkyaEiAoOOH0AXGL4AtIEeNsycseA4DxL66rxI8uVAs6vXzXhMUeSTiWTzwECqR59DmMtl3xgsuWJOSNkZzT9_-ZEOtptpsUm-hmh7SDiCnFFiG474hDAyueKWlXVYFKuw2XaNO_GnUicaXSstrC2wTpEZkzumTqyrgtIbt4z1xPpIA55MLqGvK7XLwBTTQI8t4sW3bwtZEcXib9uvxEi_xN3nUSeYNR_Ke6BExdq8HWlwCfUcTXQUtk8SahkgGHcxrRwFnrBBTCOobxCWWoLO4gDsTTUfEX_KWBrWLsEfyMEZ1ieAkOaVELHDRNRqqnrCrOjAezR4WPd_q6-eQh0hNiR9PDjq6QAEbu3ENgSvSJKV6cfGRhVLy4-OWKglieHUCY1kTh7sCF6rwLaecAa1mLekVFtI5IeQ-jjuwDQF1_0Z56V0Mp99PRQLhV7Qn-HuCSnB2Pvdh7O7o_h5fR3yq3OWASL0QzRvgs3BLlLIMwIPPfUdWBHAp8OIF5MHnAIbYulDhWsnLz0BxlSMhjNnr2OjWNpDrChilmAWDqBLKeumf8HdSAIx3RnC-OFGjfe5BQR116nBhD4GWGTQbsUb8A95IGCYApgm8QpDBm9HqC5lsw7zSpOkmh8y65Y0yF6vC8wCdMaY_yhC-bthmhofk-dEEKp3ydqZl1REJncr_vW6Y9COrAV1bbIb4F0VijF5m3JkXZz6URkbm-pXfA3AEE7c17bRrECvi7n6Xn8OO_p3rhHG3fHmbjSLwSUv4DtvXxmys2jEoZqNVtWyPKzLMZb1xgAA-7vUubqUbXt8LC9cm0jorrvNxJvHiafYplvxIWYzgd4NQV52U4tuR3o7ySWtbYZE1xZOgX6j8izcJ5cFlU16bF0KgX0Q-DXlnuzIF2y57jyEdALTq3qVEAMnaoOdMCqr6FxDDZPHrMu68qdJppY83ju_nqJoiYNesSv8dcA-eO5wQ-Ii1JAPATzaNNTvS5zscB4cjaCOP23PxeErdPl8FhrvBMNdgIicCJRIGIdHC4LpuqChRWbdf5nhdwgftJh9iI37yH6k1gFCHi0mr7hLPg_OTYG0cQ2TMBuTGv1unDaogSxCF7ykHyZ0GP5eVYrXkia4Qjt997WqWpzCWvOwreMiG2b0Codci-JwaJ8ocrsyodQXTQKAjdMTHmysuHMo8Igf054hURzkQsiOnpML_P0uGXHQv6BaoZDZW1AYwD0jpZGwFD30kPwuJSETinYRIb15TexSiPLkLwJzg5oaabFvAjdL_I9XtWUCYOOL4xo8By4Fj8JbbanNyeOnJro1TZi_w8eW6m0JNLuximMSCWi1e0jtsyWCQ64z73heD1gNlqm59UYL7xMdI52i1PcKI6Ez-ld9Nul9FFDna3u5mdoSUQnE5Eh3glJ1mhFhVxpgR7uNROkHH6r4G1jQA8fBCLTbIxfUDtp3PSPAp8_5g09xdWOEZQlbsFBi-35df-dOMJC1-EvfC-0S4ZWfBAWqUNuZ-vXlg2IR6C__Zl16uXa_SetDJzNM06QFMiM0fPpDmreZ1xE-94PfSIF_bV9SQNo4BkBX5nfxzZ9_VEgU87pd2FGvJnSNFelFkasn2ce7TMoY1zq9N8btX77Ku1hI733oZyt3dRuA0TBasPhDe9sfsu8DPDYc_64FMW4QikU-s1AKb-kHItW3pPXxCTY7o9DSsJr1xUEUtGpOBv1SCN2peolUOrY0MwSECa_rwFoZcFpBFFk9n-OiyroQjWTbK8Qjs4mQv2Y7XDakbVWYZnY4tu2VPL5FulVZtEYJOM_2ZYLWHSz6jqAHmQxz14mPY_j8DGiO04Oxzz5jfFFF9FPLHCtMkdBAotD1HdeLREQmINAgBMvW0vAUfYTbaR5PJ5shjKwzT6rIjePy0NjB4QYRdEhLIHeVkw0TMlPZF1KzWskhikvtiDivRwxM7WAFLf69N-CY3klWR7ZaFvSCnPQn2lmISxgutJbicDLPUukMdY4NdpOSHf3Lt4-TDqq_vVuZ5l9eWYf4ia4UtnqVXvYr2kYuR78DjVTOIoqG-QEfLrEqc5_4uvEEm3lVw-BU-SCOnqJdbIK1mwNFEd1X7gu87TuI9Y8XJcaiOPXhUFh0FWoStMxGBm7FW63V_GzZ5k8wR2qFvQUE8lziY8u2VPKzDWDBWR9oJnAD7D9mjxp9mwko2YAdXEh0_nPB8D3gl2zb7zFlryYA6SmqCKltui2prPJLPNE2S5Betmsg582N90ZfHwtcmo21k8C015x-GLTLWIOI6T322z-thjGvoOc56wSnZOZukEqofiMXbii2rXcvELGrgyU4lpPz27QveH95r487LLrFcuXN3mKHVS3d0OBM3xAYKC93RGw-SwWSwM87ZvlKYkPftQZrk6i1OrULUhAzZlEzvNJbuWMTU9z6HUXKgIVUGvEj4rVP7L15AuFABHOHfOXiCPzuhf6L0k2R_3Z1eCJQlmd0ppYVZ4kGmPEyMNl7n3iDj3SFKYKY51GIyUhMmhLQA7TSXdV53qW_qIHNxoW8sq1lPclnaaOgyEDLRk1_MOvUlhpJqI3VA41IYjuZnUmJej91kf5vQ2WcdmsPpcNdj0FXVb1quYIqS8oLcF7WUmqPnXQrC1QtQdMb4HVAJdQYepN5I-KQpj5sGNFiFAv8YB6CXGy3BccXxaSO7qeDxiTjnT88bKifWfWMdOEeRN0uAiOMDvoLdKkP8AidmgKS_8b7JAeQC9W6Kvmu2teVRl3W4UQFlTDqTImXjLSB6LKzQcsGe9jfj2e7DE7TQMT999wSUXsIy5ccFAerJN1FewG3KlhNVFIqxwFi9L9LbQEKpzn2MSH-35hn11Z9Lm_B_u9Zh_osKBWYWGU3cBTxaNR33VCEJ1KYyCj7v-fFdoMZ-U3eGxeo385DK9g32V1lEshHPSroyleIMZ4LdZVo3nRRzrIUpaJXENT5XAkj0hm--4l2PsG3_WzLnGep_BUaTwTz4IQi1esCakbo-UCL5p1gZoLstQo0ixLFX9gUkIDtj8WNd48KVRLtxvHTJCm2Y2WACqnFLhavlRvYMMMxTsOgP1dDyCxozE06QE3pOYrFdAFHi26YgM3rOOfFjMdX0KwHyc27goaOIxER6nzEX-ipN40PYABEbDugzp3wdLQzBImCPSo7lO_FfTmQuYbh6meLMIIkE6Ud0wLU1NmlWbcZivRtQuBht4FDCZP9semqmoMlz5rDf2QfcLb9PBwGR37mFbQGUQWTrp-rjuznHwaJEwVIv3rqJPpzPqowP7cOD9h9oHAsh1_vQB-AXlPSd_LYpMnAKS6lLlBzcppiytL7-D3dPpA34N2DR9bL7VBtjYrakSPTGf4Gi-ksWhDPYND_R9vF1gfNC6oTvOKyZNfbGWGN0flInMV2FLJtyZTV7TAhBMEY_i9lTJlkL-cOM3uzIVJFU0dUxIfgPplVLZytGS1eklKqk0DvzIHmU67n3t5UHb1W-HZkpy7FHtLCfWqVFpu_AllrwSVSpWZq_SwlDW3pkljZlAMkNn6uKim7OhhV6oXYS865Et4kYTx6VQsm2d4Z1PihqNP_GBiVz2HX_a4fywuvrhdQMjhF_L-i2nY3mkXZd_X8ukOrhCR7_-mO2eL4Q6sCLweH_2wJ7RRtYP630eALZ4hh3arJLwQPuCWHUHPyWfm-BTEi9R3FBwyRD7um8M2AUQ1HNx3CQcFhgWdJkT-zJzzAy6hef8EbwGoIpDAREXBZZOzKwVxTNxSXOWhTjONq5JDO-YLIGKs0_0ZMDsgB-cuINVy8qF19JoO1VDmid4HeW5Ld2w5DEIWQMHLJTWAspBXmTvwJF2_pEz3iuPcniDBnUN1avRRyxBOp7LIlc502NCD0vasPIw37EOMD7sut94eAMDKxwUYclb52qcfNyQP3g5Cj7IwukQ-W0JWdBpXybFqOJSUn-UKkb_TGhVNas-cszopJDMvN0a4fQyMlHsibySuuWAsDawJkYI-fk8GmJsLbuDVlDSEcT5ZuyIOwKWfmUeOqSDbjuBhKjskVXIa88I66Y-E2J--C5a-XfLZGpSB0PYTaSGQgqhoxpaWKQeeEk-g5xnkLjAta4mBEJyUUToKBMT-v-NneZOpdv5gIzbEJ1LQa4TSui97KHqhMdJL_t27u3nkjj3BOX8XTdhBnFAJLFj35mRWGs8YU85exAptoqCBSV1SvZ_NiEYjykswQ6bcpkngxIW-xCMQQAH7Qi0xPQqg_tysNwDbHUZmtRV3P4Ey1SK_EeyJ5dNP9mp0vWyecDDMNSRfSS-3fweum7_spovL8DPzYiBzrdB2C5ICg9KoLwPTaYMshQ7IhO5lXGGcxo5wN56YsrV-HGJR55mCcQibMXHOcMWQz1baBreZOJGYnbx5HhUxVnkIqC4jMqeNeeVYJFuNFLOnn1McAbS-ZkfCnQHAtI1CJuKekhfUUoleN5PV_Gdpl8YWXDJuersA_dPHAPwag3IOz73sez5hm2P7TLgHWx9A6gy_wscepciPjyKicuUDJjdhFvf7hhLaT6pp7fgxeDxSq190oeSA9JAFcHsLfDeJTQdXpkJt97xTfWNxxZolbdVug09gqETT04Tx9ssmA7khmENFFXGeBF0rSw5OujfQUdeBLkW145R60f40f_8L2o36R1oYmipmlppUpWoQI8obvhT-J3OQBpohw6U-TnCuTYjRdHL4eFILDA4n_biWMYG53HgUvU6PubT8uonkGPbaimDxiRzmC-BgzmyNH52oQ--h5z21dDKixUIYSM4WqeVVqYDnz62rfjLdVowIKAWGq_2-ihU6rqYrMebsIdEoOF2BjotUHmXH1rF_waUtnwvfo-Ssiv7W7c1eOQck86XRw8FmfySoeNdgb9QmNfwqkVCCgiK1-sIX2fElw944gSulPMhuad_bo4ivBidNvJmMg9ROm2wPIUjf68CIrWbnr11XFIS9El32qOEVEsnOkypVb0L3qzS6DlfyEhEpKbU4W3VawNOdEpFQ3llOobKO60j1e6WIa7RvYSF5klxfu0PZ0Xx1wwjuI2PWZaaTe9z7Fik9HXuSq8m9XZ91q9xkAzZ2tJaK7sKoKjfcrinRqDCve7BhcHKblfkjKCXfgbupaIpEBIdLXPRQI_9SGq3iEj1-pDNYXiXa432vEli9SQV4xpb-BStKFu2u98w_uT7YJlUXst1-vEU5RiyWt7z1PMNVgR7X5_H2gHD8xaMNfxaLyqus5c8sHYp4ugOEbjfcrUABMRC-wZ5SujFCUaL0K5rNylGESFJPxCCfaSpVak0XcpUrO3bOiEZI7wWpxrdEebBFUqWZa_ZIrACIH78EeURQq14YpElHrUV5bJG7MJOSWn8Y1nj0FE4KttBONBpaNrDa7WV2ZW3hXJFJ_kba7zYPaOtBwGjnXauI8wZj2mLu3aDQVsat23uVSEkXEtl5kEcVEZiywHGwOmT0wzwsguNbJAQ9hrFB-2qBLvGtI_F4FI9mXKzERCoOO4s6AlG1KtYP3E-Zw9xzg0Db_MOA9fmBI_vSOkXxaASDu8EVHbhye1X9RCaUCuuxat0lkFhIZ78FQzrxli5-BQsnZ6ZsOmjU79WcqLrg0uCrUFYQ7D9OAd1lDz9QkH4rZCv5RIuv5H4PrGkgrg4nK_0hwdncTDsa4q1awCZgWxika4eKESfoxjKw4c9jfQN3K37eSXrsLbwjjjWtY89_tD0fDAOzaJjr7wu5sIVFbvVcvgQ0rCS2nTNz6SA8o8acelr10VAbV-I7nU5VC3Eu3pwdd1LEs0N8G3-H691WAV0qq-gXzbkNebpD8mCG8grftnvh_osJkuZVCFLD5SPiDjcZNFFR5wasylYICOQNmuHkKvYp2bSo8Sy-R_8L4CMXxImN8J2IofSWkCetnk7t0t5i8DjLD-G6KKe1eswApZ3iAdqPZD9M7zVO_9nyzmuKPc5jKD7HAGVV1r-bqmNwWrgA_AOYCSEspe8exZKnlUeQkH6PEJMfnWt3CNPTGGyvcTlUYPQlv4VW_aE1E3KV6gML4hxYye7EYGbgdmx1xtW_VoRPG87eeV4DUP_gl46qlr_LIueoIxHrhwMEy8cO99Lgd1Xu8v0rK95X8UgkDHtH2XX2rX6u__hpv_OxbppmyV6xrq_ztJd_K37zXkVKJuOR74pkxHA7hCpp4iM5pGeXiL-f1bgQtr7x6u2UUIClB18M-jXmMdFJcNl7D0faWPHG52DufF3RLDoTRkUlgC4uS2uJ1vQgD7NHZJ8WJ_KfVFkD47dVAcTg9dUd_a4U3r4X4klZtDHgWe-q_v_UUZd-HLXh9h75XYWdgd2tNFy-vVB47mFJ_ou8kzggx6SQYWpb3JtXAGkI-Cz5tefUBjw3YpiHgyOMwkvvHek86FEfSPhJoR5N73uIZArPjRvYWwcUCLx9okC61REtCJOiOgbYDmsiQo2W9KRdze1my5JeojRWE6c-bquB5s7324E3P-wFMzsKPdAlTeL5x_0Nuhv0Jb5U7orSbiwO5FL2eDdbg4hdiwJjZqjaa3lY7DNjkjythSY1xrlGpt8GpRiGiBz8dYU8kZ1iC-z5bbDIrW1SVWa4gY_Xg7bi3qSVXCOXdOAjRymChNw-VTpgrgImcqFM7S1xvzPX9Nh1x-zzcywDw2N-jGrPboIbSbuuznUQu4Yur2iBdwHadMZmkPUZgVh3m-Yg3pASgpljMLThJkiaLAIdPiPlJSkpKAIgVW1s8yVU2koBN0VUF-rljMRbrYjOyQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+        "format": "openai-responses-v1",
+        "id": "rs_05fde2af38c05193016b2d6044ea4487d187e839b69d6e13cc",
+        "index": 0
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4458,
+    "completion_tokens": 1777,
+    "total_tokens": 6235,
+    "cost": 0.0289135,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 4455,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 4455
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0289135,
+     "upstream_inference_prompt_cost": 0.0111435,
+     "upstream_inference_completions_cost": 0.01777
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 331,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+]
