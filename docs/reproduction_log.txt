@@ -1,13 +1,13 @@
 python 3.13.18 on Linux x86_64; numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2
 mode: full
-study.py: exit 0, 44 s
-check_model.py: exit 0, 10 s
-robustness.py: exit 0, 327 s
-studies2.py: exit 0, 202 s
-studies3.py: exit 0, 47 s
+study.py: exit 0, 49 s
+check_model.py: exit 0, 13 s
+robustness.py: exit 0, 380 s
+studies2.py: exit 0, 235 s
+studies3.py: exit 0, 60 s
 cases_dg.py: exit 0, 0 s
-analyze_models.py: exit 0, 0 s
-studies4.py: exit 0, 43 s
+analyze_models.py: exit 0, 1 s
+studies4.py: exit 0, 57 s
 check_studies4.py: exit 0, 0 s
 caps 14.91538326740703 154.1119151997941 313.96303203467124
 1z 8.14 0.0977 0.0
@@ -20,8 +20,8 @@ census_result.py: exit 0, 1 s
 audit_589.py: exit 0, 0 s
 analyze_589.py: exit 0, 1 s
 studies7.py: exit 0, 2 s
-benchmark.py: exit 0, 8 s
-studies6.py: exit 0, 44 s
+benchmark.py: exit 0, 10 s
+studies6.py: exit 0, 52 s
 make_numbers.py: exit 0, 2 s
 make_figures.py: exit 0, 2 s
 benchmark.json: equal

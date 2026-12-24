@@ -6,10 +6,12 @@ H=os.environ.get('C2PF_HOME') or os.path.dirname(os.path.dirname(os.path.abspath
 admissible=lambda rlo,k=5:[i for i in range(3) if (1-U[i])**k>=rlo/100-1e-12]
 def nodes(n,i):
     n=np.asarray(n); z=Z[i]; return n.astype(int) if z==1 else -(-np.maximum(n,z)*z//(z-1))
+def fewest(n,i):                                            # smallest plan with a node per zone that keeps n when one zone is lost
+    n=np.asarray(n); z=Z[i]; return n.astype(int) if z==1 else np.maximum(z,-(-n*z//(z-1)))
 def min_class(n,rlo,k=5):
     A=admissible(rlo,k)
     return (np.full(np.shape(n),A[0]),nodes(n,A[0])) if A else None
-def min_nodes(n,rlo,k=5):
+def min_nodes(n,rlo,k=5,nodes=nodes):
     A=admissible(rlo,k)
     if not A: return None
     P=np.stack([nodes(n,i) for i in A]); j=P.argmin(0)      # argmin keeps the first of a tie
@@ -27,7 +29,10 @@ if __name__=='__main__':
             R['plans'].append({'rlo':rlo,'variant':name,'nodes':float(P.mean()),'rev':q(0),'zone_ok':q(1),'by_class':{CL[i]:float((c==i).mean()) for i in range(3)},'above_bound':float((P>np.array(BOUND)[c]).mean()),'max':int(P.max())})
     Q=[float(x['request']) for x in csv.DictReader(open(H+'/data/objectives_DG.csv')) if x['request']]; mean={(x['rlo'],x['variant']):x['nodes'] for x in R['plans']}
     for v in ('MinClass','MinNodes'): R['portfolio'][v]=float(np.mean([mean[(q,v)] for q in Q]))
+    R['minimal']={}                                          # amendment 1 of PROTOCOL10.md
+    for rlo in (99.,99.9):
+        c,P=min_nodes(n,rlo,nodes=fewest); z=np.array(Z)[c]; nt=need(e*1.26*np.exp(.2*s_)); R['minimal'][str(rlo)]={'nodes':float(P.mean()),'zone_ok':float((nt<=P-(-(-P//z))).mean()),'three_zones':float((z==3).mean())}
     R['test_n8']={'MinClass':[CL[int(min_class(np.array([8]),99)[0][0])],int(min_class(np.array([8]),99)[1][0])],'MinNodes':[CL[int(min_nodes(np.array([8]),99)[0][0])],int(min_nodes(np.array([8]),99)[1][0])]}
     json.dump(R,open(H+'/results/studies6.json','w'),indent=1)
     for x in R['plans']: print(x)
-    print(R['portfolio'],R['test_n8'])
+    print(R['portfolio'],R['test_n8'],R['minimal'])

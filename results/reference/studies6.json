@@ -225,6 +225,18 @@
   "MinClass": 13.462906538461539,
   "MinNodes": 12.68344865384615
  },
+ "minimal": {
+  "99.0": {
+   "nodes": 12.42718,
+   "zone_ok": 0.90339,
+   "three_zones": 1.0
+  },
+  "99.9": {
+   "nodes": 12.42718,
+   "zone_ok": 0.90339,
+   "three_zones": 1.0
+  }
+ },
  "test_n8": {
   "MinClass": [
    "medium",

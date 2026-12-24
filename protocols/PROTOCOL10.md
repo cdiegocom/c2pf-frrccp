@@ -10,3 +10,8 @@ Test of the implementation: with n = 8 and an RLO of 99%, MinClass gives medium 
 Same loads, errors and seed as PROTOCOL.md. RLO in {95, 99, 99.5, 99.9, 99.95}%. Measures: mean nodes, revised, withstands zone loss (a plan in one zone never does), share of plans by class, share above the upper node bound of the class (2, 8, 16), and the mean nodes over the 52 request targets of cases D to G.
 Expected: the two coincide at 99.9% and above; below, MinNodes picks three zones except for the smallest loads.
 All results are reported.
+
+## Amendment 1 (2026-12-24, written after its result was seen)
+A check of the smallest cases showed that the formula of the anchored nodes asks for more nodes than the loss of a zone requires when n < z, since it raises n to z before adding the reserve. With n = 2 and three zones it gives 5, and 3 are enough. The formula stays as fixed above, and the paper now says so.
+Added as a sensitivity check: the smallest plan with one node per zone that keeps n nodes when a zone is lost, max(z, ceil(n z/(z-1))). With it MinNodes at 99% takes three zones in all plans, instead of 86%, and equals the conventional policy with the same formula. The difference between MinNodes and that policy at 99% therefore comes from the floor.
+Our tests had not shown this. One began at n = z, and another had the values of the floor as expected. Both were corrected.

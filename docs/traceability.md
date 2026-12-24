@@ -39,6 +39,7 @@ Every number in the text is a macro of `numbers.tex`, written by `make_numbers.p
 | availability model with exact marginals | 7, 11 part C | `studies7.py` |
 | failover | 8 | `studies5.py` |
 | MinClass and MinNodes | 10 | `studies6.py` |
+| Plans without the floor of equation 2 | 10, amendment 1 | `studies6.py`, key `minimal` |
 
 The results of RQ1 on simulations and trace, and those of RQ2 and RQ3, do not use the classification of commits.
 

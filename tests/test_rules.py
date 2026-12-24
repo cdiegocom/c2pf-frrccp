@@ -6,12 +6,14 @@ CL=('small','medium','large')
 class Rules(unittest.TestCase):
     def test_eight_nodes(self):                      # section 3.2 of the paper
         a,b=min_class(np.array([8]),99),min_nodes(np.array([8]),99); self.assertEqual((CL[a[0][0]],a[1][0]),('medium',16)); self.assertEqual((CL[b[0][0]],b[1][0]),('large',12))
-    def test_one_zone_and_fewer_nodes_than_zones(self):
+    def test_floor_when_n_is_smaller_than_z(self):   # by hand: n is raised to z, so 2*2/1 = 4 and ceil(3*3/2) = 5
         self.assertEqual(nodes([1,5],0).tolist(),[1,5]); self.assertEqual(nodes([1,2],1).tolist(),[4,4]); self.assertEqual(nodes([1,2,3],2).tolist(),[5,5,5])
-    def test_plan_survives_and_is_smallest(self):    # equation 2
+    def test_plan_survives_and_when_it_is_smallest(self):    # equation 2, from the smallest n
+        from studies6 import fewest
         for i,z in ((1,2),(2,3)):
-            for n in range(z,400):
-                N=int(nodes(n,i)); left=lambda U:U-math.ceil(U/z); self.assertGreaterEqual(left(N),n); self.assertLess(left(N-1),n)
+            for n in range(1,400):
+                N=int(nodes(n,i)); left=lambda U:U-math.ceil(U/z); self.assertGreaterEqual(left(N),n); best=next(U for U in range(z,3*n+9) if left(U)>=n)
+                self.assertEqual(int(fewest(n,i)),best); (self.assertEqual if n>=z else self.assertGreater)(N,best)
     def test_no_class(self): self.assertEqual(admissible(99.99),[]); self.assertIsNone(min_nodes(np.array([3]),99.99))
     def test_ties_go_to_the_smaller_class(self):
         for n in range(1,60):

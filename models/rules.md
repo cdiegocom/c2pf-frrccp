@@ -16,7 +16,7 @@ M/M/c with 2 servers per node, t = 0.5 s, target 0.90. The fraction takes its li
 | Anchored, MinNodes | equation 2 with the admissible class that gives fewest nodes for that service; ties go to the smaller class | of the class | `studies6.py` |
 | Conventional | equation 2 with three zones, whatever the RLO | 3 | `studies4.py` |
 
-Equation 2: n = need(1.5 estimate). N = n for one zone. N = ceil(max(n, z) z / (z-1)) for z >= 2. When n < z, n is raised to z. The node bounds of the class do not limit N.
+Equation 2: n = need(1.5 estimate). N = n for one zone. N = ceil(max(n, z) z / (z-1)) for z >= 2. When n < z, n is raised to z, a floor of one demand-bearing node per zone that asks for more nodes than the loss of a zone requires. The smallest plan is max(z, ceil(n z / (z-1))), and `studies6.json`, key `minimal`, has the results with it. The node bounds of the class do not limit N.
 Admissible by reliability: (1-u)^k >= RLO, with k = 5 unless stated.
 Withstands zone loss: need(true load) <= N - ceil(N/z). One zone never does.
 In `studies4.json`, "fewest" chooses one class for all loads by the mean number of nodes. It was replaced by MinNodes of PROTOCOL10, which chooses for each service, and is not used in the paper.

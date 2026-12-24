@@ -93,7 +93,7 @@ w3=next(x for x in E_ if x['rlo']=='99.9%' and base(x))['anchored']; assert abs(
 rg4=lambda v:f"{100*v[1]:.0f}--{100*v[2]:.0f}"
 t+='\\midrule\n'+f"None & Conventional, three zones & {c3['nodes']:.1f} & {100*c3['rev'][0]:.1f} & {rg4(c3['rev'])} & {100*c3['zone_ok'][0]:.1f} & {rg4(c3['zone_ok'])} \\\\\n"
 c0=s4['policies']['conv3_no_reserve']; m('bareNodes',f"{c0['nodes']:.1f}"); m('bareHold',f"{100*c0['zone_ok'][0]:.0f}\\%")
-m('portFirst',f"{s6['portfolio']['MinClass']:.1f}"); m('portFew',f"{s6['portfolio']['MinNodes']:.1f}"); assert abs(s6['portfolio']['MinClass']-pf['5']['first']['nodes'])<1e-9 and s6['test_n8']=={'MinClass':['medium',16],'MinNodes':['large',12]}; assert all(p6[(a,'MinNodes')]['nodes']==p6[(a,'MinClass')]['nodes'] for a in (99.9,99.95)); m('minNodes',f"{w6['nodes']:.1f}"); m('minNodesThree',f"{100*w6['by_class']['large']:.0f}\\%"); m('aboveBound',f"{100*p6[(99.9,'MinClass')]['above_bound']:.0f}\\%")
+m('portFirst',f"{s6['portfolio']['MinClass']:.1f}"); m('portFew',f"{s6['portfolio']['MinNodes']:.1f}"); assert abs(s6['portfolio']['MinClass']-pf['5']['first']['nodes'])<1e-9 and s6['test_n8']=={'MinClass':['medium',16],'MinNodes':['large',12]}; assert all(p6[(a,'MinNodes')]['nodes']==p6[(a,'MinClass')]['nodes'] for a in (99.9,99.95)); m('minNodes',f"{w6['nodes']:.1f}"); m('minNodesThree',f"{100*w6['by_class']['large']:.0f}\\%"); assert s6['minimal']['99.0']['three_zones']==1 and s6['minimal']['99.0']['nodes']==s6['minimal']['99.9']['nodes']; m('fewNodes',f"{s6['minimal']['99.0']['nodes']:.1f}"); m('aboveBound',f"{100*p6[(99.9,'MinClass')]['above_bound']:.0f}\\%")
 m('largeSpare',f"{((1-.0001)**5-.9995)*365.25*86400:.0f}")
 AV={(x['k'],x['b'],x['m']):x for x in s4['availability']}; FO={(x['k'],x['q']):x for x in s5['classes']}; row=lambda x:' & '.join(str(x[c]) for c in ('small','medium','large','none'))
 assert len({row(AV[(k,0,1)]) for k in (2,3,4,5)})==1 and row(FO[(5,1)])==row(AV[(5,0,1)])
@@ -106,7 +106,7 @@ m('senAll',f7('all candidates as sizing changes')); m('senThousand',f7('both det
 bm=json.load(open(H+'/results/benchmark.json')); m('bmCases',bm['cases']); m('bmHalf',bm['combined']['tp']+bm['combined']['fn']); assert bm['cases']==2*(bm['combined']['tp']+bm['combined']['fn'])
 for a,k in (('One','first'),('Two','combined')): m('bmTp'+a,bm[k]['tp']); m('bmFp'+a,bm[k]['fp']); m('bmPre'+a,f"{100*bm[k]['precision']:.0f}\\%"); m('bmRec'+a,f"{100*bm[k]['recall']:.0f}\\%")
 m('bmOps',len(bm['operators']))
-m9=json.load(open(H+'/results/models_589.json')); assert len(m9['used'])==3 and m9['common']==589
+m9=json.load(open(H+'/results/models_589.json')); assert len(m9['used'])==3 and m9['common']==589; q9=[m9['positives'][k]['share'] for k in m9['positives']]; assert len(q9)==3; m('mnSpan',f'{100*(max(q9)-min(q9)):.2f}'); c9=json.load(open(H+'/results/census_result.json'))['rate_ci']; assert c9[0]<m9['positives']['at least two']['share']<c9[1]
 m('mnAgree',f"{100*m9['raw_agreement']:.0f}\\%"); m('mnKappa',f"{m9['fleiss'][0]:.2f}"); m('mnKappaCI',f"{m9['fleiss'][1]:.2f}--{m9['fleiss'][2]:.2f}")
 for a,k in (('All','all three'),('Maj','at least two'),('Any','at least one')): m('mn'+a,m9['positives'][k]['changes']); m('mnRate'+a,f"{100*m9['positives'][k]['share']:.1f}\\%")
 import csv as _c
